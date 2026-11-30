@@ -1,527 +1,545 @@
-generated_at: '2026-11-29T11:10:46.270949+00:00'
+generated_at: '2026-11-30T11:14:37.854986+00:00'
 tiles:
 - id: general-tech
   title: General Tech
   items:
-  - title: Attention Kmart shoppers – music played over the store PA
-    url: https://www.attentionshoppers.net/
-    summary: 'Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400
-      Points: 312 # Comments: 79'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-11-29T02:24:23+00:00'
-    dupe_count: 0
-  - title: Almost every great Black Friday deal is still available
-    url: https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas
-    summary: Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of
-      the same deals from yesterday are still available, but some retailers plan to end theirs once the
-      clock turns to early Sunday morning. True, expired d
+  - title: US county court is now paper-only following cybersecurity incident
+    url: https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings
+    summary: The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations
+      after a cybersecurity incident knocked its case management system offline. The move to manually
+      process "all case types" is in effect from Monday
     source: The Verge
     weight: 1
-    published_at: '2026-11-29T00:29:18+00:00'
+    published_at: '2026-11-30T10:35:46+00:00'
     dupe_count: 0
-  - title: Iran reportedly used Starlink in military operations against U.S.
-    url: https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/
+  - title: The best Cyber Monday deals we’ve found so far
+    url: https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas
+    summary: Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one
+      final round of offers. Only a few of the best deals expired over the course of the last few days,
+      though in most cases, it’s simply a case of one ret
+    source: The Verge
+    weight: 1
+    published_at: '2026-11-30T10:05:52+00:00'
+    dupe_count: 0
+  - title: India’s Astrobase raises $75M to build SpaceX-style reusable rockets
+    url: https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/
+    summary: The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered
+      by an engine using the same combustion cycle as SpaceX's Raptor.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-11-30T00:00:00+00:00'
+    dupe_count: 0
+  - title: Claude and I found a dwarf planet candidate
+    url: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
+    summary: 'https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649
+      Points: 384 # Comments: 151'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-11-29T23:39:37+00:00'
+    dupe_count: 0
+  - title: Banned from Google?
+    url: https://bannedfromgoogle.com/
+    summary: 'Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315
+      Points: 612 # Comments: 307'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-11-29T23:02:27+00:00'
+    dupe_count: 0
+  - title: The best Cyber Monday deals you can already shop
+    url: https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas
+    summary: 'Editor’s note: Cyber Monday is now happening, but we’re not celebrating on this page. We’ve
+      moved location to a new post where we’re adding and subtracting deals live, so head over there to
+      keep up with the latest. We’ll no longer update th'
+    source: The Verge
+    weight: 1
+    published_at: '2026-11-29T22:21:43+00:00'
+    dupe_count: 0
+  - title: From smart contact lenses to smart bandages, tech is getting closer to the human body
+    url: https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/
+    summary: Two startups are exploring the next frontier of wearable technology, bringing electronics
+      directly onto the human eye and skin.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-11-29T21:54:57+00:00'
+    dupe_count: 0
+  - title: Jensen Huang scheduled to testify before Congress this week
+    url: https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week
+    summary: Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this
+      week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees
+      in a closed-door session on Wednesday. On
+    source: The Verge
+    weight: 1
+    published_at: '2026-11-29T21:43:48+00:00'
+    dupe_count: 0
+  - title: Whatever you do with AI, don’t use it to secretly record your dates
+    url: https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/
+    summary: A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly
+      recorded his dates.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-11-29T21:29:31+00:00'
+    dupe_count: 0
+  - title: Lip Critic’s Theft World is a thrilling blast of electro-punk
+    url: https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review
+    summary: I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped
+      in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip
+      Critic. Their 2024 album, Hex Dealer, is a cha
+    source: The Verge
+    weight: 1
+    published_at: '2026-11-29T21:01:01+00:00'
+    dupe_count: 0
+  - title: My Frame TV died on Black Friday, so I bought a Hisense instead
+    url: https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday
+    summary: It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers
+      for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida
+      State battle it out at the start of college footbal
+    source: The Verge
+    weight: 1
+    published_at: '2026-11-29T20:30:00+00:00'
+    dupe_count: 0
+  - title: Is the newsletter business slowing down?
+    url: https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/
+    summary: Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business,
+      and AI.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-11-29T20:20:12+00:00'
+    dupe_count: 0
+  - title: RuneScape breached, dev says change your password ASAP
+    url: https://www.theverge.com/tech/1045947/runescape-breach
+    summary: RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized
+      access to its systems. It later confirmed a breach that exposed millions of player email addresses
+      and potentially hashed passwords and aut
+    source: The Verge
+    weight: 1
+    published_at: '2026-11-29T20:02:26+00:00'
+    dupe_count: 0
+  - title: Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday
+    url: https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale
+    summary: Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals
+      for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads.
+      As always, you can also try out the streaming s
+    source: The Verge
+    weight: 1
+    published_at: '2026-11-29T20:00:00+00:00'
+    dupe_count: 0
+  - title: Anthropic has made a major breakthrough in theoretical cryptanalysis
+    url: https://twitter.com/AndrewCurran_/status/2127127873802911864
+    summary: 'Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL:
+      https://news.ycombinator.com/item?id=50691466 Points: 462 # Comments: 400'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-11-29T19:54:02+00:00'
+    dupe_count: 0
+  - title: These are some of our favorite Cyber Monday deals under $100
+    url: https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026
+    summary: Between holiday travel, gifts, and the rising cost of just about everything, expenses can
+      quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings
+      to take advantage of some of the better Cyber Mon
+    source: The Verge
+    weight: 1
+    published_at: '2026-11-29T19:48:46+00:00'
+    dupe_count: 0
+  - title: SpaceX denies that Starlink was used by Iranian military against U.S.
+    url: https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/
     summary: Sounds like SpaceX CEO Elon Musk was not happy when he found out.
     source: TechCrunch
     weight: 1
-    published_at: '2026-11-28T22:28:01+00:00'
+    published_at: '2026-11-29T19:46:59+00:00'
     dupe_count: 0
-  - title: PocketBase has moved off GitHub
-    url: https://github.com/pocketbase/pocketbase/issues/7872
-    summary: 'Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659
-      Points: 335 # Comments: 144'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-11-28T22:12:15+00:00'
-    dupe_count: 0
-  - title: The importance of understanding what the fuck is going on
-    url: https://blog.jsbarretto.com/post/understanding
-    summary: 'Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381
-      Points: 413 # Comments: 282'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-11-28T21:41:36+00:00'
-    dupe_count: 0
-  - title: Govee’s smart outdoor lights are 30 percent off just in time for the holidays
-    url: https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale
-    summary: 'If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights
-      2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their
-      lowest price to date. If you need a longer strand, '
-    source: The Verge
-    weight: 1
-    published_at: '2026-11-28T21:15:00+00:00'
-    dupe_count: 0
-  - title: Anthropic denies that Claude is ‘trained to sabotage work’
-    url: https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
-    summary: Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging
-      certain types of work.
+  - title: Trump-backed crypto token takes another dive
+    url: https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/
+    summary: The WLFI token has fallen more than 90% from its all-time high.
     source: TechCrunch
     weight: 1
-    published_at: '2026-11-28T20:45:00+00:00'
+    published_at: '2026-11-29T18:38:49+00:00'
     dupe_count: 0
-  - title: 'Show HN: I made a tiny live replica of SFO'
-    url: https://tinysfo.com/
-    summary: Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in
-      the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter
-      eggs! I grew up in the bay area and have spent a lot of
+  - title: Why I can't sell you a €1 email inbox
+    url: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/
+    summary: 'Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL:
+      https://news.ycombinator.com/item?id=50690685 Points: 861 # Comments: 387'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-11-28T20:19:37+00:00'
+    published_at: '2026-11-29T18:35:02+00:00'
     dupe_count: 0
-  - title: A tech girlie’s Black Friday guide to fabulous nails
-    url: https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday
-    summary: 'You may have noticed some chic press-on nails in The Verge’s product photography over the
-      last few years. I say this because some of you have commented on posts asking where I get these
-      nails. The answer: I buy them in bulk on various shopp'
-    source: The Verge
+  - title: 'Review: VisionQuest is a satisfying end to WandaVision trilogy'
+    url: https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/
+    summary: Clever production design, wry humor, and stellar performances make this a worthy MCU addition.
+    source: Ars Technica
     weight: 1
-    published_at: '2026-11-28T20:15:00+00:00'
-    dupe_count: 0
-  - title: Gmail "Send as" ends January 2027
-    url: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
-    summary: 'Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments
-      URL: https://news.ycombinator.com/item?id=50681509 Points: 446 # Comments: 242'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-11-28T20:07:37+00:00'
-    dupe_count: 0
-  - title: People are pissed about Shrek 5’s new look
-    url: https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look
-    summary: A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the
-      tweaks to the characters' classic looks. People had already been grumbling about the more modern
-      animation style when a teaser dropped in June. But t
-    source: The Verge
-    weight: 1
-    published_at: '2026-11-28T20:04:57+00:00'
-    dupe_count: 0
-  - title: Birdbuddy’s latest smart feeders are still at their low Black Friday prices
-    url: https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale
-    summary: If you’ve been wondering which winged visitors have been frequenting your backyard, wonder
-      no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including
-      the recently released Nook and Home models. You have
-    source: The Verge
-    weight: 1
-    published_at: '2026-11-28T19:15:00+00:00'
-    dupe_count: 0
-  - title: Samsung is testing a feature that changes the angle of photos you’ve already taken
-    url: https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera
-    summary: 'Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose
-      that might let you change the angle of a photo after you''ve taken it. The code is part of Samsung''s
-      Photo Editor app and builds on the existing '
-    source: The Verge
-    weight: 1
-    published_at: '2026-11-28T18:54:58+00:00'
-    dupe_count: 0
-  - title: You can save $20 on Nimble’s splittable 10,000mAh power bank right now
-    url: https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale
-    summary: 'Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger
-      is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest
-      price we’ve seen for the clever charging gadget. The '
-    source: The Verge
-    weight: 1
-    published_at: '2026-11-28T18:15:00+00:00'
-    dupe_count: 0
-  - title: OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
-    url: https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
-    summary: After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-11-28T17:46:47+00:00'
-    dupe_count: 0
-  - title: You can get a Pixel 11 Pro for what flagship phones used to cost
-    url: https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale
-    summary: Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days
-      are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend
-      double that on a phone that folds in half. But
-    source: The Verge
-    weight: 1
-    published_at: '2026-11-28T17:15:00+00:00'
-    dupe_count: 0
-  - title: This new sports app is designed specifically for women’s sports
-    url: https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/
-    summary: A new sports app is looking to change the way fans engage with women’s sports — without real-money
-      gambling.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-11-28T16:43:39+00:00'
-    dupe_count: 0
-  - title: Here’s what other Verge readers bought during Black Friday
-    url: https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday
-    summary: We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but
-      readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the
-      holidays, some people care more about novelty above a
-    source: The Verge
-    weight: 1
-    published_at: '2026-11-28T16:17:05+00:00'
-    dupe_count: 0
-  - title: Police reportedly turn water cannons on protesters outside Meta offices in India
-    url: https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices
-    summary: Police in the Indian state of Haryana turned water cannons on protesters from the opposition
-      Congress party outside Meta's offices, according to Reuters. The protests are just the latest from
-      the party's youth wing, which has accused Meta o
-    source: The Verge
-    weight: 1
-    published_at: '2026-11-28T16:04:47+00:00'
-    dupe_count: 0
-  - title: Silently degrading the model's capabilities is sabotage
-    url: https://twitter.com/TimSweeneyEpic/status/2126682647862862063
-    summary: 'Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL:
-      https://news.ycombinator.com/item?id=50678901 Points: 852 # Comments: 347'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-11-28T15:55:54+00:00'
+    published_at: '2026-11-29T18:23:27+00:00'
     dupe_count: 0
 - id: quantum-computing
   title: Quantum Computing
   items:
-  - title: USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin-Selective Orbit
-      Qubits
-    url: https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubits/
-    summary: Researchers at the University of Science and Technology of China (USTC) have developed a
-      123-qubit ultracold-atom optical lattice processor. This processor utilizes rubidium-87 atoms and
-      encodes qubits in their spatial positions, rather tha
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-11-29T04:05:24+00:00'
-    dupe_count: 0
-  - title: University of Bristol Proposes Ancilla-Assisted Dispersive Readout to Cut Transmon Measurement
-      Times by 40%
-    url: https://quantumcomputingreport.com/university-of-bristol-proposes-ancilla-assisted-dispersive-readout-to-cut-transmon-measurement-times-by-40/
-    summary: Researchers at the University of Bristol have developed a new method for measuring superconducting
-      transmon qubits faster. Their "ancilla-assisted dispersive readout" uses a second transmon qubit
-      coupled to the same resonator, effectively d
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-11-29T03:57:04+00:00'
-    dupe_count: 0
-  - title: IIT Jodhpur Researcher Introduces Physics-Based Zero-Day Attack Monitor for Quantum Key Distribution
-    url: https://quantumcomputingreport.com/iit-jodhpur-researcher-introduces-physics-based-zero-day-attack-monitor-for-quantum-key-distribution/
-    summary: IIT Jodhpur researcher developed Q-TRACE, a physics-based monitoring framework, to detect
-      known and zero-day attacks on quantum key distribution (QKD) links. It outperforms existing methods
-      by analyzing receiver telemetry against expected o
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-11-29T03:39:13+00:00'
-    dupe_count: 0
-  - title: Fraunhofer IKS and Munich Researchers Quantify End-to-End Crossover Limits for Quantum-Enhanced
-      Neural Network Training
-    url: https://quantumcomputingreport.com/fraunhofer-iks-and-munich-researchers-quantify-end-to-end-crossover-limits-for-quantum-enhanced-neural-network-training/
-    summary: New research quantifies the viability of quantum-enhanced neural network training, finding
-      that while isolated quantum solvers show promise, practical applications are hindered by the overhead
-      of state preparation, readout, and classical gr
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-11-29T02:47:06+00:00'
-    dupe_count: 0
-  - title: University of Waterloo Delivers Quantum Photon Sources to Canadian Space Agency for QEYSSat
-      Mission
-    url: https://quantumcomputingreport.com/university-of-waterloo-delivers-quantum-photon-sources-to-canadian-space-agency-for-qeyssat-mission/
-    summary: The Institute for Quantum Computing (IQC) at the University of Waterloo has provided the
-      Canadian Space Agency (CSA) with two quantum light sources for the QEYSSat mission. These sources,
-      a Weak Coherent Pulse Source and an Entangled Photon
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-11-29T02:41:38+00:00'
-    dupe_count: 0
-  - title: U.S. Naval Research Laboratory and BlueQubit Demonstrate Multigrid Carleman Linearization Workflow
-      for Nonlinear Fluid Dynamics on IBM Hardware
-    url: https://quantumcomputingreport.com/u-s-naval-research-laboratory-and-bluequbit-demonstrate-multigrid-carleman-linearization-workflow-for-nonlinear-fluid-dynamics-on-ibm-hardware/
-    summary: 'Researchers from the U.S. Naval Research Laboratory and BlueQubit successfully developed
-      and benchmarked a variational quantum workflow to solve the nonlinear one-dimensional Burgers''
-      equation. Their method utilizes Carleman linearization, '
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-11-29T02:31:29+00:00'
-    dupe_count: 0
-  - title: Qedma, IBM, RIKEN, and BlueQubit Resolve Prethermal Floquet Dynamics on 74 Qubits Beyond Classical
-      Convergence Limits
-    url: https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-convergence-limits/
-    summary: 'Researchers from Qedma, IBM, RIKEN, and BlueQubit successfully observed long-lived magnetization
-      oscillations in a 74-qubit quantum system, surpassing classical simulation limits. They used error-mitigation
-      techniques on IBM and Quantinuum '
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-11-29T02:21:34+00:00'
-    dupe_count: 0
-  - title: Duke, Virginia Tech, IonQ, BlueQubit, and Caltech Probe Holographic Backreaction and Wormhole
-      Signatures on Trapped-Ion Hardware
-    url: https://quantumcomputingreport.com/duke-virginia-tech-ionq-bluequbit-and-caltech-probe-holographic-backreaction-and-wormhole-signatures-on-trapped-ion-hardware/
-    summary: Researchers from multiple institutions, including Duke and Caltech, utilized IonQ's trapped-ion
-      quantum processor to experimentally realize holographic quantum error-correcting codes. They observed
-      entropy signatures analogous to gravitatio
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-11-29T02:07:46+00:00'
-    dupe_count: 0
-  - title: BlueQubit Selects Eight Research Teams for $150,000 Quantum Flywheel Grant Program
-    url: https://quantumcomputingreport.com/bluequbit-selects-eight-research-teams-for-150000-quantum-flywheel-grant-program/
-    summary: 'BlueQubit has awarded $150,000 in Quantum Flywheel compute grants to eight international
-      research teams, supported by IBM, AWS, and NVIDIA. Over 160 proposals were submitted from 29 countries.
-      The grants, ranging from $10,000 to $40,000 in '
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-11-29T01:54:04+00:00'
-    dupe_count: 0
-  - title: The Investor’s Guide to Quantum Computing, Part 1
-    url: https://quantumcomputingreport.com/the-investors-guide-to-quantum-computing-part-1/
-    summary: Explains fundamentals, modalities, architectures, and the vendor ecosystem. The post The
-      Investor’s Guide to Quantum Computing, Part 1 appeared first on Quantum Computing Report .
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-11-28T23:32:54+00:00'
-    dupe_count: 0
-  - title: Gyeonggi Province Holds Forum on Quantum and Semiconductor Industry Cooperation
-    url: https://thequantuminsider.com/2026/11/27/gyeonggi-province-quantum-industry-development-forum/
-    summary: Insider Brief PRESS RELEASE — The ‘Gyeonggi Quantum Innovation Forum and 2026 Gyeonggi Quantum-Semiconductor
-      Convergence Industry Networking Day’, hosted by Gyeonggi Province and the Gyeonggi Business and
-      Science Accelerator and organised b
+  - title: 'French National Quantum Update: November 2026'
+    url: https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026/
+    summary: Executive Summary France’s quantum sector made several steps to move plans forward for larger
+      quantum computers in November, with Alice & Bob raising its target for error-corrected qubits and
+      a government-backed consortium taking on the wir
     source: The Quantum Insider
     weight: 1
-    published_at: '2026-11-27T16:07:06+00:00'
+    published_at: '2026-11-30T09:25:58+00:00'
     dupe_count: 0
-  - title: Equal1 Selected to Advance in EIC STEP Scale Up Program For Potential Equity Investment of
-      up to €30 Million
-    url: https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/
-    summary: Insider Brief PRESS RELEASE — Equal1 today announced it has been selected to advance to the
-      due-diligence phase with the European Innovation Council (EIC) Fund under the Strategic Technologies
-      for Europe Platform (STEP) Scale Up program. Th
+  - title: Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project
+    url: https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/
+    summary: Insider Brief PRESS RELEASE — Thales Alenia Space, the joint venture between Thales (67%)
+      and Leonardo (33%), has signed two contract amendments with the European Space Agency (ESA), as
+      prime contractor for the TeQuantS[1] project, aimed at
     source: The Quantum Insider
     weight: 1
-    published_at: '2026-11-27T15:13:24+00:00'
+    published_at: '2026-11-30T09:25:36+00:00'
     dupe_count: 0
-  - title: 'Guest Post: The Encryption Upgrade Needs a Backup Plan'
-    url: https://thequantuminsider.com/2026/11/27/encryption-upgrade-needs-backup-plan/
-    summary: Guest Post By Companies preparing for quantum computers may have to confront a threat that
-      requires no quantum computer at all. For the operators of critical infrastructure, from electric
-      utilities and water systems to hospitals and telecom
+  - title: Laser Heating Reveals Stress in Silicon Nanowires That Could Host Qubits
+    url: https://thequantuminsider.com/2026/11/30/laser-heating-reveals-stress-in-silicon-nanowires-that-could-host-qubits/
+    summary: Insider Brief PRESS RELEASE — Silicon nanowires are promising building blocks for semiconductor
+      quantum devices because of their small dimensions, their compatibility with established silicon
+      manufacturing technologies, and the ability to c
     source: The Quantum Insider
     weight: 1
-    published_at: '2026-11-27T13:27:38+00:00'
+    published_at: '2026-11-30T08:22:42+00:00'
     dupe_count: 0
-  - title: Wellington Community Foundation Receives $20,000 Quantum Foundation Grant
-    url: https://thequantuminsider.com/2026/11/27/wellington-community-foundation-20000-quantum-foundation-grant/
-    summary: Insider Brief The Wellington Community Foundation (WCF) received a $20,000 grant at the sixth
-      annual Quantum in the Community Breakfast on Tuesday, Nov. 17, the Town-Crier reported. The foundation
-      was one of the nonprofit organizations reco
-    source: The Quantum Insider
-    weight: 1
-    published_at: '2026-11-27T11:04:00+00:00'
+  - title: 'HDH: A Python Library for Hypergraph-Based Distributed Quantum Computing Partitioning'
+    url: https://arxiv.org/abs/2611.35078
+    summary: 'arXiv:2611.35078v1 Announce Type: new Abstract: Today''s quantum computers are limited by
+      how many qubits a single device can hold. Distributed quantum computing (DQC) works around this
+      by linking multiple smaller devices together so they ca'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: Ethereum Plans Shift to Hash-Based Signatures for Post-Quantum Security
-    url: https://thequantuminsider.com/2026/11/27/ethereum-shift-hash-based-signatures-post-quantum-security/
-    summary: Insider Brief Ethereum’s core developers are preparing to phase out the elliptic-curve cryptography
-      that secures the network and switch to hash-based signatures, a change meant to protect against
-      attacks powered by quantum computers or by a
-    source: The Quantum Insider
-    weight: 1
-    published_at: '2026-11-27T10:51:41+00:00'
+  - title: How to train quantum models with a single shot per state
+    url: https://arxiv.org/abs/2611.35093
+    summary: 'arXiv:2611.35093v1 Announce Type: new Abstract: Quantum linear regression models, in which
+      features obtained by measuring a fixed quantum device are combined through linear classical postprocessing,
+      are a promising class of non-variational '
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: Bank of England Urges Firms to Move Faster on Quantum Security
-    url: https://thequantuminsider.com/2026/11/27/bank-of-england-urges-firms-to-move-faster-on-quantum-security/
-    summary: 'Insider Brief The Bank of England urged financial firms with the greatest impact on the
-      stability of the U.K. financial system to move faster than the national timetable for adopting quantum-resistant
-      cryptography, warning that delays at a '
-    source: The Quantum Insider
-    weight: 1
-    published_at: '2026-11-27T09:12:21+00:00'
+  - title: Coherence-driven quantum active systems
+    url: https://arxiv.org/abs/2611.35103
+    summary: 'arXiv:2611.35103v1 Announce Type: new Abstract: Starting from a classical diffusive process,
+      the introduction of coherent hopping gives rise to active-like motion, with quantum coherence acting
+      as a "fuel" for activity. An exact hierarchy o'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: SAP and planqc Expand Quantum Computing Partnership, Plan Hardware Tests in 2027
-    url: https://thequantuminsider.com/2026/11/26/sap-and-planqc-expand-quantum-computing-partnership-plan-hardware-tests-in-2027/
-    summary: 'Insider Brief PRESS RELEASE — SAP and planqc are expanding their collaboration in quantum
-      computing. At the Quantum Day Munich by SAP, the two companies demonstrated the first live integration
-      of a planqc neutral-atom quantum computer into '
-    source: The Quantum Insider
-    weight: 1
-    published_at: '2026-11-26T14:30:00+00:00'
+  - title: Scaling and optimal preparation of spin-squeezed states with engineered gap protection
+    url: https://arxiv.org/abs/2611.35113
+    summary: 'arXiv:2611.35113v1 Announce Type: new Abstract: Spatially nonuniform interactions generate
+      noncollective excitations that compete with and limit the achievable collective spin squeezing.
+      Heisenberg interactions suppress these excitations wh'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: Stanford Physicist Uses AI to Tackle Quantum Gravity Problem
-    url: https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/
-    summary: 'Insider Brief A Stanford physicist has proposed a quantum theory of gravity that uses the
-      paths of light to get a finite answer for a calculation that can otherwise run to infinity. If the
-      approach holds up, it could help reconcile quantum '
-    source: The Quantum Insider
-    weight: 1
-    published_at: '2026-11-26T12:32:21+00:00'
+  - title: Nonequilibrium dynamics in competing quantum-classical quasiperiodic systems
+    url: https://arxiv.org/abs/2611.35114
+    summary: 'arXiv:2611.35114v1 Announce Type: new Abstract: A particle subject to competing coherent
+      and dissipative hopping displays active-like transport "fuelled" by quantum coherence: its mean-square
+      displacement crosses over from diffusion to a su'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: European Quantum Community Reacts to New Quantum Strategy
-    url: https://thequantuminsider.com/2026/11/26/european-quantum-community-reacts-to-new-quantum-strategy/
-    summary: The European Commission proposed a Quantum Act yesterday to commercialize European quantum
-      research, strengthen supply chains and coordinate the transition to post-quantum cryptography. The
-      proposal would bring EU and national programs toge
-    source: The Quantum Insider
-    weight: 1
-    published_at: '2026-11-26T09:40:04+00:00'
+  - title: Learning quantum functions using tensor cross interpolation
+    url: https://arxiv.org/abs/2611.35116
+    summary: 'arXiv:2611.35116v1 Announce Type: new Abstract: We consider the problem of learning efficient
+      classical representations of quantum functions, which provide an abstract representation of a wide
+      variety of classically controlled quantum proce'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: Global Investors to Explore Australia’s Quantum Industry at 2027 Conference
-    url: https://thequantuminsider.com/2026/11/26/global-investors-explore-australia-quantum-industry-2027-conference/
-    summary: Insider Brief PRESS RELEASE — The foundation behind Ozempic and an early Canva backer are
-      expected to join a growing lineup of international investment heavyweights heading to Sydney to
-      scout Australia’s quantum industry for investment oppo
-    source: The Quantum Insider
-    weight: 1
-    published_at: '2026-11-26T09:21:40+00:00'
+  - title: Quadrupole-induced alignment and sensing with Meissner-levitated micromagnets
+    url: https://arxiv.org/abs/2611.35125
+    summary: 'arXiv:2611.35125v1 Announce Type: new Abstract: Micromagnets levitated above superconductors
+      are promising probes of weak forces, torques, and magnetic fields. Here, we present a comprehensive
+      theoretical description of the coupled translat'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
+    dupe_count: 0
+  - title: Vacuum diffraction and locality for relativistic quantum fields
+    url: https://arxiv.org/abs/2611.35128
+    summary: 'arXiv:2611.35128v1 Announce Type: new Abstract: We expand the field operator of a charged
+      relativistic scalar field in terms of localized wavepackets. Each wavepacket is characterized by
+      its mean position and momentum, which serve as phase '
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
+    dupe_count: 0
+  - title: Perfect Single-Excitation Mirroring in Long-Range Spin Chains
+    url: https://arxiv.org/abs/2611.35131
+    summary: 'arXiv:2611.35131v1 Announce Type: new Abstract: Long-range interacting systems are naturally
+      present within quantum and classical systems alike. In quantum information processing, communication
+      channels between distant processing units can '
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
+    dupe_count: 0
+  - title: Typical volume-law entanglement between particle species
+    url: https://arxiv.org/abs/2611.35170
+    summary: 'arXiv:2611.35170v1 Announce Type: new Abstract: We calculate the typical bipartite entanglement
+      entropy $\langle S_A\rangle_N$ for subsystems of different particle species of any reasonable kind,
+      as a function of the fixed total particle nu'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
+    dupe_count: 0
+  - title: Entanglement asymmetry and quantum Mpemba effect in string-dressed long-range spin chains
+    url: https://arxiv.org/abs/2611.35178
+    summary: 'arXiv:2611.35178v1 Announce Type: new Abstract: The quantum Mpemba effect has been studied
+      in short-range integrable systems and separately, in the long-range non-integrable systems. We bridge
+      the two ends of the interaction range with a st'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
+    dupe_count: 0
+  - title: Performance Comparison of Neural Network Approaches for Electric Potential Field Generation
+      in Surface Ion Traps
+    url: https://arxiv.org/abs/2611.35188
+    summary: 'arXiv:2611.35188v1 Announce Type: new Abstract: Quantum computing is now one of the most
+      promising areas in modern computational science. Trapped ions are considered one of the best candidates
+      for qubits because they have long coherence tim'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
+    dupe_count: 0
+  - title: Coherent control of optically addressable gallium-vacancy centers in diamond
+    url: https://arxiv.org/abs/2611.35209
+    summary: 'arXiv:2611.35209v1 Announce Type: new Abstract: Spin-1 defects with optical addressability
+      and long spin coherence offer attractive platforms for quantum networks and sensing applications.
+      In this work, we report a novel color center contai'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
+    dupe_count: 0
+  - title: Favard's Theorem on \texorpdfstring{$\mathrm{SU}(2)$}{SU(2)} and Quantum Computing
+    url: https://arxiv.org/abs/2611.35211
+    summary: 'arXiv:2611.35211v1 Announce Type: new Abstract: We determine the sharp uniform error of
+      linear approximation for the mean response of a quantum circuit as a single-qubit rotation varies.
+      Using our sharp Favard-type estimates on \(S^3\) and '
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
+    dupe_count: 0
+  - title: Demonstration of Logical Gates on a Fault-Tolerantly Encoded Logical Qutrit
+    url: https://arxiv.org/abs/2611.35242
+    summary: 'arXiv:2611.35242v1 Announce Type: new Abstract: Quantum computing is one of the most anticipated
+      technologies of the current decade. Yet, most quantum processors today still use binary information
+      encoding, while the underlying hardware alm'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
+    dupe_count: 0
+  - title: 'A Quantum Capon Beamformer for TomoSAR: Super-Resolution Retrieval of Forest Vertical Structure
+      via Quantum Singular Value Transformation'
+    url: https://arxiv.org/abs/2611.35299
+    summary: 'arXiv:2611.35299v1 Announce Type: new Abstract: Synthetic aperture radar tomography (TomoSAR)
+      reconstructs the vertical distribution of backscattered power within each resolution cell, enabling
+      the separation of ground and canopy returns th'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
+    dupe_count: 0
+  - title: Clifford Ergotropy -- determining the energetic cost of generating quantum magic
+    url: https://arxiv.org/abs/2611.35309
+    summary: 'arXiv:2611.35309v1 Announce Type: new Abstract: The core resource required to achieve quantum
+      advantage has been dubbed quantum magic. However, quantum thermodynamics dictates that no informational
+      resources are for free and that their crea'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
 - id: ai-and-llms
   title: AI & LLMs
   items:
-  - title: How to build and maintain an agentic evaluation
-    url: https://huggingface.co/blog/agentic-evals
-    summary: ''
-    source: Hugging Face Blog
-    weight: 1
-    published_at: '2026-11-23T00:00:00+00:00'
+  - title: 'Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems'
+    url: https://arxiv.org/abs/2611.35150
+    summary: 'arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central
+      part of many systems, from software development to autonomous vehicles. They are most useful for
+      data-dependent tasks, where external untrusted data'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: November 29, 2026
-    url: https://openrouter.ai/docs/changelog#november-29-2026
-    summary: New schemas OutputItemToolSearchCall * [`GET /batches/{id}`](/api/api-reference/batch/get-a-batch)
-      * [`GET /batches/{id}/results`](/api/api-reference/batch/get-batch-results) * [`POST /batches`](/api/api-reference/batch/create-a-batch)
-      * [`
-    source: OpenRouter Changelog
-    weight: 1
-    published_at: '2026-11-29T05:28:29+00:00'
+  - title: Automating Domain Model Generation and Refinements for LLM-Symbolic Planning via Semantic-Enriched
+      Agentic Framework
+    url: https://arxiv.org/abs/2611.36182
+    summary: 'arXiv:2611.36182v1 Announce Type: new Abstract: Symbolic planning is a solid AI research
+      and application field, which relies on well-defined domain models typically represented in the PDDL
+      planning domain definition language. Automatic cons'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: November 27, 2026
-    url: https://openrouter.ai/docs/changelog#november-27-2026
-    summary: 'New schemas ChatAnnotation Used by GET /batches/{id} , GET /batches/{id}/results , POST
-      /batches ChatFileAnnotation Used by GET /batches/{id} , GET /batches/{id}/results , POST /batches
-      ChatUrlCitationAnnotation Used by GET /batches/{id} , '
-    source: OpenRouter Changelog
-    weight: 1
-    published_at: '2026-11-27T20:20:45+00:00'
+  - title: 'Ambar: Memory Management for Agentic AI Sandboxes at Scale'
+    url: https://arxiv.org/abs/2611.35212
+    summary: 'arXiv:2611.35212v1 Announce Type: cross Abstract: Agentic AI creates growing demand for
+      datacenter CPUs to execute tools inside sandboxes. Our characterization of open-source agentic AI
+      benchmarks and our sandbox workloads shows that memory'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon
-    url: https://huggingface.co/blog/ggml-org/llamacpp-amd-bench
-    summary: ''
-    source: Hugging Face Blog
-    weight: 1
-    published_at: '2026-11-26T11:37:17+00:00'
+  - title: 'StudioBench: Benchmarking Agentic Multimodal Large Language Models for Productive Audiovisual
+      Creation'
+    url: https://arxiv.org/abs/2611.28902
+    summary: 'arXiv:2611.28902v2 Announce Type: replace Abstract: Video generators can now render convincing
+      short clips, yet complete audiovisual works require coordinating visuals, sound, and editing across
+      multiple stages. Existing benchmarks focus on'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: 'Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems'
-    url: https://huggingface.co/blog/training-swarms
-    summary: ''
-    source: Hugging Face Blog
-    weight: 1
-    published_at: '2026-11-26T00:00:00+00:00'
+  - title: 'Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation'
+    url: https://arxiv.org/abs/2611.34249
+    summary: 'arXiv:2611.34249v2 Announce Type: replace Abstract: Vision-and-Language Navigation (VLN)
+      with general-purpose multimodal large language models (MLLMs) offers a flexible alternative to task-specific
+      navigation policies, while reliable long-h'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: Where scientists draw the line on AI agents
-    url: https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents
-    summary: ''
-    source: Hugging Face Blog
-    weight: 1
-    published_at: '2026-11-25T18:52:55+00:00'
+  - title: 'Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control
+      in the Attention Economy'
+    url: https://arxiv.org/abs/2611.34407
+    summary: 'arXiv:2611.34407v2 Announce Type: replace Abstract: We formalize Agentic Waterfall Feed,
+      a new problem of personalized information discovery in which users actively direct recommendations
+      and the system adapts to evolving needs inferred fro'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: An Indic Voice Agent with CUGA
-    url: https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga
-    summary: ''
-    source: Hugging Face Blog
-    weight: 1
-    published_at: '2026-11-25T10:22:09+00:00'
+  - title: 'A-Train: Agentic End-to-End Optimization for Efficient ML Training'
+    url: https://arxiv.org/abs/2611.35680
+    summary: 'arXiv:2611.35680v1 Announce Type: new Abstract: General purpose ML training frameworks separate
+      systems engineering from the learning algorithm, leaving large speedups unrealized while manual
+      specialization across shifting models, devices, '
+    source: arXiv cs.LG
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: November 25, 2026
-    url: https://openrouter.ai/docs/changelog#november-25-2026
-    summary: 'Modified endpoints GET /videos/models : response schema updated GET /batches : description
-      updated POST /batches : description updated DELETE /batches/{id} : description updated GET /batches/{id}
-      : description updated GET /batches/{id}/resu'
-    source: OpenRouter Changelog
-    weight: 1
-    published_at: '2026-11-25T01:06:18+00:00'
+  - title: From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions
+    url: https://arxiv.org/abs/2611.35233
+    summary: 'arXiv:2611.35233v1 Announce Type: new Abstract: Constructing helper assertions is a major
+      challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain
+      unresolved even if running the engine for months, a'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: 'v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 skinny GEMM plans (#69529)'
-    url: https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0
-    summary: 'Signed-off-by: Johnsonms lizhaofu@gmail.com Co-authored-by: vllm-agent claw@inferact.ai'
-    source: vLLM Releases
-    weight: 1
-    published_at: '2026-11-24T06:01:41+00:00'
+  - title: An agentic system for automated evidence-grounded echocardiography interpretation
+    url: https://arxiv.org/abs/2611.35311
+    summary: 'arXiv:2611.35311v1 Announce Type: new Abstract: Echocardiography is performed millions of
+      times each year to monitor valvular disease, heart failure and ventricular function. Its interpretation
+      is a demanding multi-step process requiring ye'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: November 24, 2026
-    url: https://openrouter.ai/docs/changelog#november-24-2026
-    summary: 'New endpoints GET /batches/{id}/results : Get batch results Modified endpoints GET /byok
-      : response schema updated POST /byok : response schema updated GET /byok/{id} : response schema
-      updated PATCH /byok/{id} : response schema updated POST'
-    source: OpenRouter Changelog
-    weight: 1
-    published_at: '2026-11-24T01:38:46+00:00'
+  - title: 'GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects'
+    url: https://arxiv.org/abs/2611.35635
+    summary: 'arXiv:2611.35635v1 Announce Type: new Abstract: As LLM-based coding agents become increasingly
+      capable of generating visual interactive applications, the bottleneck shifts from code generation
+      to verification. Accordingly, verification move'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: How iFood scales coding agents across 15,000 repositories
-    url: https://openai.com/business/customer-stories/ifood
-    summary: ''
-    source: OpenAI News
-    weight: 1
-    published_at: '2026-11-24T00:00:00+00:00'
+  - title: 'LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control'
+    url: https://arxiv.org/abs/2611.35645
+    summary: 'arXiv:2611.35645v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly
+      capable of multi-step decision-making, yet their ability to sustain long-horizon control in real-world
+      dynamic systems has received limited s'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: November 23, 2026
-    url: https://openrouter.ai/docs/changelog#november-23-2026
-    summary: 'Modified endpoints POST /images : request schema updated; response schema updated DELETE
-      /scim/group-mappings/{id} : description updated New schemas MessagesToolSearchToolReference Used
-      by POST /messages , POST /presets/{slug}/messages Mess'
-    source: OpenRouter Changelog
-    weight: 1
-    published_at: '2026-11-23T19:20:56+00:00'
+  - title: 'TIMA: Test-Time Internalization for Agentic Memory'
+    url: https://arxiv.org/abs/2611.35707
+    summary: 'arXiv:2611.35707v1 Announce Type: new Abstract: Agentic memory is critical for accumulating
+      and reusing experience in LLM agents across long interaction horizons and related tasks. While latent-memory
+      approaches offer a compact representati'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: Richpanel helps companies automate 50% of support in 30 days
-    url: https://openai.com/business/customer-stories/richpanel-ai-customer-support
-    summary: Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and
-      procedures, and GPT-6 Luna for their conversations.
-    source: OpenAI News
-    weight: 1
-    published_at: '2026-11-23T08:00:00+00:00'
+  - title: 'DeltaScience: Benchmarking AI Agents on Real Scientific Problems'
+    url: https://arxiv.org/abs/2611.35868
+    summary: 'arXiv:2611.35868v1 Announce Type: new Abstract: AI agents are moving from static recall
+      toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets and
+      cannot verify whether deliverables pass scientific acc'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: November 21, 2026
-    url: https://openrouter.ai/docs/changelog#november-21-2026
-    summary: 'Modified endpoints DELETE /scim/group-mappings/{id} : deprecated property_removed; description
-      updated; response schema updated PATCH /scim/group-mappings/{id} : deprecated property_removed;
-      description updated; response schema updated POST'
-    source: OpenRouter Changelog
-    weight: 1
-    published_at: '2026-11-21T23:42:10+00:00'
+  - title: 'SudoBench: A Contextual Authorization Benchmark for LLM Agents'
+    url: https://arxiv.org/abs/2611.35886
+    summary: 'arXiv:2611.35886v1 Announce Type: new Abstract: LLM agents act for users on content that
+      other parties wrote. To act correctly, an agent must know who gave an instruction and what that
+      party may do. However, the OpenClaw-lineage agent runti'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: November 20, 2026
-    url: https://openrouter.ai/docs/changelog#november-20-2026
-    summary: 'Breaking changes Workspace : required default_image_model property removedAction required
-      * [`GET /workspaces`](/api/api-reference/workspaces/list-workspaces) * [`GET /workspaces/{id}`](/api/api-reference/workspaces/get-a-workspace)
-      * [`PAT'
-    source: OpenRouter Changelog
-    weight: 1
-    published_at: '2026-11-20T22:19:54+00:00'
+  - title: A Semantic Agent Architecture for Sensor Fusion in Multi-Sensor Space Debris Tracking
+    url: https://arxiv.org/abs/2611.35964
+    summary: 'arXiv:2611.35964v1 Announce Type: new Abstract: Space debris tracking requires robust sensor
+      fusion and data association methods capable of handling sensor degradation, uncertainty, and ambiguous
+      object interactions. This paper presents a s'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: November 19, 2026
-    url: https://openrouter.ai/docs/changelog#november-19-2026
-    summary: 'Breaking changes ImageGenerationResponse.data : required b64_json property removedAction
-      required Used by POST /images CreatePrivateEndpointRequest.declared_parameters : maxItems changed
-      from 25 to 26 No action needed Used by POST /private-'
-    source: OpenRouter Changelog
-    weight: 1
-    published_at: '2026-11-19T15:23:57+00:00'
+  - title: Building Conversational Digital Twins of Natural Ecosystems with Reactive Artificial Intelligence
+    url: https://arxiv.org/abs/2611.36169
+    summary: 'arXiv:2611.36169v1 Announce Type: new Abstract: A framework for building a conversational
+      digital twin of a natural ecosystem (DTE) is presented. Its reactive architecture uses semantic
+      routing and predefined analytical workflows to separat'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: 'Taking Trainium3 to the Track: Generating Videos with LTX-2.5'
-    url: https://huggingface.co/blog/video-trainium3
-    summary: ''
-    source: Hugging Face Blog
-    weight: 1
-    published_at: '2026-11-27T00:00:00+00:00'
+  - title: 'AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations'
+    url: https://arxiv.org/abs/2611.36217
+    summary: 'arXiv:2611.36217v1 Announce Type: new Abstract: Agricultural AI assistants are increasingly
+      expected to support plant health consultation. Current agricultural benchmarks mainly evaluate agricultural
+      knowledge understanding or consultation '
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: 'Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference'
-    url: https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin
-    summary: ''
-    source: Hugging Face Blog
-    weight: 1
-    published_at: '2026-11-26T05:05:36+00:00'
+  - title: Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks
+    url: https://arxiv.org/abs/2611.36322
+    summary: 'arXiv:2611.36322v1 Announce Type: new Abstract: LLM agents solve a wide range of digital
+      tasks, and benchmarks now report high success on requests that span several applications and many
+      steps. However, much of that work is repetitive: a us'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000
-    url: https://huggingface.co/blog/inkling-2-mini-inference-hillclimb
-    summary: ''
-    source: Hugging Face Blog
-    weight: 1
-    published_at: '2026-11-25T00:00:00+00:00'
+  - title: 'EnRealWorld: 4D World Creation as Agentic Engineering'
+    url: https://arxiv.org/abs/2611.36327
+    summary: 'arXiv:2611.36327v1 Announce Type: new Abstract: Interactive 4D worlds provide controllable
+      environments for Physical AI, but visual realism and successful demonstration replay do not ensure
+      reliable behavior under sustained interaction or e'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
-  - title: GPT-6 models demonstrate intrinsic protein-design capabilities
-    url: https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
-    summary: GPT-6 models design protein structures and sequences using reasoning and code. Lab tests
-      found evidence of binding across five targets.
-    source: OpenAI News
-    weight: 1
-    published_at: '2026-11-24T13:00:00+00:00'
+  - title: 'BlenderFaceBench: Evaluating Multimodal Coding Agents on Interactive Fine-Grained 3D Head
+      Reconstruction'
+    url: https://arxiv.org/abs/2611.36353
+    summary: 'arXiv:2611.36353v1 Announce Type: new Abstract: We introduce BlenderFaceBench, an interactive
+      benchmark for evaluating the fine-grained 3D geometry reconstruction capabilities of multimodal
+      coding agents. The benchmark contains 130 canonica'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-11-30T05:00:00+00:00'
     dupe_count: 0
 - id: claude-and-anthropic
   title: Claude & Anthropic
@@ -543,15 +561,6 @@ tiles:
     source: Claude Code Releases
     weight: 1
     published_at: '2026-11-20T22:32:56+00:00'
-    dupe_count: 0
-  - title: sdk-v1.11.0
-    url: https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.11.0
-    summary: 'Features api: add Claude Code managed settings to the Admin API api: add the sandbox_egress_restricted
-      error to Admin API plugin methods Performance Improvements client: speed up streaming of large events
-      Chores docs: explain how the input-'
-    source: Anthropic SDK (TypeScript) Releases
-    weight: 1
-    published_at: '2026-11-19T19:23:16+00:00'
     dupe_count: 0
   - title: Claude Code GitHub Action v1.0
     url: https://github.com/anthropics/claude-code-action/releases/tag/v1
@@ -680,20 +689,4 @@ tiles:
     source: Anthropic SDK (Python) Releases
     weight: 1
     published_at: '2026-11-20T15:56:21+00:00'
-    dupe_count: 3
-  - title: v1.0.284
-    url: https://github.com/anthropics/claude-code-action/releases/tag/v1.0.284
-    summary: 'Full Changelog : v1.0.283...v1.0.284'
-    source: Claude Code Action Releases
-    weight: 1
-    published_at: '2026-11-19T22:17:34+00:00'
-    dupe_count: 0
-  - title: v2.1.329
-    url: https://github.com/anthropics/claude-code/releases/tag/v2.1.329
-    summary: What's changed Added a trust dialog warning that says where a folder's hooks are declared
-      Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks
-      in managed settings fail to load Added this session
-    source: Claude Code Releases
-    weight: 1
-    published_at: '2026-11-19T22:14:41+00:00'
-    dupe_count: 0
+    dupe_count: 1
