@@ -1,550 +1,555 @@
-generated_at: '2026-12-02T11:18:01.703077+00:00'
+generated_at: '2026-12-03T11:16:18.112497+00:00'
 tiles:
 - id: general-tech
   title: General Tech
   items:
-  - title: Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus
-    url: https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor
-    summary: Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today
-      with a newly developed 40.2-megapixel sensor that uses a color filter featuring white pixels. Adding
-      pixels that are simultaneously sensitive to g
+  - title: This geothermal startup is betting lasers can slash drilling costs 95%
+    url: https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/
+    summary: Superhot rock geothermal could end debates about data center power, and TerraWave says its
+      lasers could cut drilling costs by 20x.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-03T11:00:00+00:00'
+    dupe_count: 0
+  - title: Amazon just broke its own record for the largest launch contract in history
+    url: https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/
+    summary: Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.
+    source: Ars Technica
+    weight: 1
+    published_at: '2026-12-03T10:31:08+00:00'
+    dupe_count: 0
+  - title: Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption
+    url: https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement
+    summary: An alliance of major US tech giants is calling for organizations to swiftly adopt advanced
+      encryption standards across their systems, backing US government ‌guidance for bolstering protections
+      in light of evolving threats posed by AI. The j
     source: The Verge
     weight: 1
-    published_at: '2026-12-02T10:00:00+00:00'
+    published_at: '2026-12-03T10:28:30+00:00'
     dupe_count: 0
-  - title: Europe’s Planet A looks beyond climate tech with new $215M fund
-    url: https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/
-    summary: Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest
-      in early stage European startups working on tech that are good for society as well as the planet.
+  - title: Tiger Global in talks to back India’s BharatPe at a steep valuation cut
+    url: https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/
+    summary: BharatPe is seeking around $100 million in fresh funding at different valuations for existing
+      and new investors.
     source: TechCrunch
     weight: 1
-    published_at: '2026-12-02T07:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: 'The unfolding Jensen Huang scandal: a timeline'
-    url: https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
-    summary: Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation
-      and reinstatement.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-01T23:45:58+00:00'
-    dupe_count: 0
-  - title: You can now use Claude by talking to your Apple Watch
-    url: https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/
-    summary: A new dedicated Claude app for Apple Watch means users can connect with their chatbot through
-      simple verbal commands.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-01T23:25:16+00:00'
-    dupe_count: 0
-  - title: Warren Buffett has died
-    url: https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html
-    summary: 'https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet...
-      Comments URL: https://news.ycombinator.com/item?id=50722317 Points: 1887 # Comments: 712'
+  - title: Joint statement on transition to post-quantum cryptography
+    url: https://openai.com/index/joint-statement-post-quantum-cryptography/
+    summary: 'Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/ Comments
+      URL: https://news.ycombinator.com/item?id=50740554 Points: 358 # Comments: 326'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-01T23:04:12+00:00'
+    published_at: '2026-12-03T03:58:00+00:00'
     dupe_count: 0
-  - title: Tariffs and taxes push battery prices up, but maybe not for long
-    url: https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/
-    summary: Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend
-      that has reshaped energy markets worldwide.
+  - title: Nvidia’s head lawyer just made Jensen Huang look even worse
+    url: https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview
+    summary: Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders
+      seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they
+      got only seemed to raise more questions about Nvid
+    source: The Verge
+    weight: 1
+    published_at: '2026-12-03T02:27:25+00:00'
+    dupe_count: 0
+  - title: OpenAI reverses Cursor cutoff after new deal with SpaceX
+    url: https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/
+    summary: Despite the long and rocky history of the leaders of these two companies, OpenAI has decided
+      not to ditch Cursor after all.
     source: TechCrunch
     weight: 1
-    published_at: '2026-12-01T23:00:00+00:00'
+    published_at: '2026-12-03T02:10:36+00:00'
     dupe_count: 0
-  - title: Congress passed a giant infrastructure bill
-    url: https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers
-    summary: 'A sweeping bill that overhauls how the US builds energy infrastructure just cleared the
-      House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability
-      and Jobs Act (BAAJA) is designed to fast-track '
-    source: The Verge
+  - title: AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up
+      trend
+    url: https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/
+    summary: AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which
+      raised a Series A in April, has bought a 14-year-old, established New York law firm.
+    source: TechCrunch
     weight: 1
-    published_at: '2026-12-01T22:59:01+00:00'
+    published_at: '2026-12-03T01:44:59+00:00'
     dupe_count: 0
-  - title: Jensen Huang’s congressional gauntlet is just getting started
-    url: https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill
-    summary: Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos.
-      As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the
-      hall and waiting for his arrival, shouting questio
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-01T22:53:54+00:00'
-    dupe_count: 0
-  - title: FAA's root cause analysis of nationwide ground stop may neglect bigger problem
-    url: https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/
-    summary: The FAA head flagged a tech issue without committing to a better process.
+  - title: Here's what we know about China's recent test of a space weapon
+    url: https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/
+    summary: The test unfolded several hundred miles above Earth in late October.
     source: Ars Technica
     weight: 1
-    published_at: '2026-12-01T22:51:08+00:00'
+    published_at: '2026-12-03T00:54:35+00:00'
     dupe_count: 0
-  - title: Itch.io announces indie game festival after Steam cancellation
-    url: https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest
-    summary: Indie game platform Itch.io is going to host a festival for unreleased games in late February,
-      an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest
-      event. Steam Next Fest events are often a major m
+  - title: GameStop is auctioning off the ‘Game Informer Vault’
+    url: https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction
+    summary: 'GameStop, which shut down Game Informer in 2024 (though the magazine has since returned
+      under new ownership), announced today that it''s auctioning off the "Game Informer Vault," a collection
+      that the company says includes "more than 14,000 '
     source: The Verge
     weight: 1
-    published_at: '2026-12-01T22:30:58+00:00'
+    published_at: '2026-12-02T23:27:44+00:00'
     dupe_count: 0
-  - title: Google will allow you to opt out of AI training without losing your search history
-    url: https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history
-    summary: Google is rolling out a new setting that lets you block its AI models from training on your
-      activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal
-      of a policy change from earlier this year, whic
+  - title: The iPhone Duo might have more hinge issues
+    url: https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs
+    summary: Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to
+      a hinge problem, with Apple acknowledging an "issue" impacting the inner display and recommending
+      that affected users contact Apple for a replacement
     source: The Verge
     weight: 1
-    published_at: '2026-12-01T22:15:33+00:00'
+    published_at: '2026-12-02T23:04:30+00:00'
     dupe_count: 0
-  - title: Bolt moves in as Bird pulls scooters from dozens of cities
-    url: https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/
-    summary: Bolt, the Estonian transportation company, appears to be stepping in and taking over some
-      of Bird's permits in several U.S. cities.
+  - title: Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores
+    url: https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/
+    summary: The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement
+      parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and
+      continues to gain traction in the foldables market.
     source: TechCrunch
     weight: 1
-    published_at: '2026-12-01T21:34:28+00:00'
+    published_at: '2026-12-02T22:44:41+00:00'
     dupe_count: 0
-  - title: Best Buy is selling physical movies in stores again
-    url: https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores
-    summary: After dropping physical movies from its stores in 2024, Best Buy is selling them from its
-      retail locations once again, as reported by Media Play News. In November, Ars Technica reported
-      that Best Buy had started selling Blu-ray films like T
+  - title: Google Meet’s new ‘Capturing’ badge shows a call is being recorded
+    url: https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed
+    summary: 'Google is adding a big new "Capturing" badge to Meet calls to indicate when features like
+      recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting
+      is being captured, Google Meet on the web is intr'
     source: The Verge
     weight: 1
-    published_at: '2026-12-01T21:33:49+00:00'
+    published_at: '2026-12-02T22:02:39+00:00'
     dupe_count: 0
-  - title: SpaceX is planning to launch $19 billion of chips into space every year
-    url: https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/
-    summary: SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-01T21:31:12+00:00'
-    dupe_count: 0
-  - title: German company sets its sights on super heavy rocket after historic launch
-    url: https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/
-    summary: European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach
-      the launch pad.
+  - title: Our 24 favorite Michael Caine performances
+    url: https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/
+    summary: The beloved actor and two-time Oscar winner died at the age of 93.
     source: Ars Technica
     weight: 1
-    published_at: '2026-12-01T21:21:33+00:00'
+    published_at: '2026-12-02T21:59:12+00:00'
     dupe_count: 0
-  - title: Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous
-      bidder
-    url: https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/
-    summary: Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing
-      that the buyer would not be obligated to honor the chatbot's privacy policy.
+  - title: Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed
+    url: https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/
+    summary: The famed founder didn't divulge details on the products Discover Loop hopes to sell, but
+      did say the team built all of its own infrastructure from scratch using agents.
     source: TechCrunch
     weight: 1
-    published_at: '2026-12-01T21:21:29+00:00'
+    published_at: '2026-12-02T21:42:03+00:00'
     dupe_count: 0
-  - title: Xerox printers’ QR codes send UK users to Chinese porn
-    url: https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/
-    summary: Xerox is making new QR code stickers for the affected devices in the UK.
+  - title: Independent testing shows Army detonation didn’t spread lead through Iowa
+    url: https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/
+    summary: The EPA said all of its data also shows no evidence of lead deposition.
     source: Ars Technica
     weight: 1
-    published_at: '2026-12-01T21:10:04+00:00'
+    published_at: '2026-12-02T21:41:40+00:00'
     dupe_count: 0
-  - title: Anthropic seemed poised to end privacy — then its research dropped
-    url: https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped
-    summary: For days, the AI world's rumor mill has been running rampant - not about alleged Chinese
-      spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators
-      feared an internal Anthropic AI model had cracked 20
+  - title: Waymo is opening its robotaxi services to teens in 6 more cities
+    url: https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/
+    summary: Teens can now hail Waymo robotaxis in eight cities total.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-02T21:41:32+00:00'
+    dupe_count: 0
+  - title: Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+    url: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
+    summary: 'Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments
+      URL: https://news.ycombinator.com/item?id=50736464 Points: 831 # Comments: 181'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-02T21:26:00+00:00'
+    dupe_count: 0
+  - title: Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects
+    url: https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale
+    summary: Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself.
+      The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags,
+      stickers, water bottles, bookmarks, cards, and other p
     source: The Verge
     weight: 1
-    published_at: '2026-12-01T21:07:43+00:00'
+    published_at: '2026-12-02T21:00:00+00:00'
     dupe_count: 0
-  - title: Making cement in seconds just needs a really big microwave
-    url: https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/
-    summary: Approach can also recycle material from ground-up concrete.
-    source: Ars Technica
-    weight: 1
-    published_at: '2026-12-01T21:01:18+00:00'
-    dupe_count: 0
-  - title: There’s a lot of open-source robotics data all of a sudden
-    url: https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/
-    summary: 'One nugget of data stood out from Hugging Face''s semi-annual State of Open Source report:
-      a giant rise in people sharing data from their robots.'
+  - title: Someone made a website to help you find your Spotify Wrapped Audio Twin
+    url: https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/
+    summary: Thousands of Spotify listeners are already using an unofficial matchmaking tool to track
+      down their musical soulmates.
     source: TechCrunch
     weight: 1
-    published_at: '2026-12-01T20:50:04+00:00'
+    published_at: '2026-12-02T20:53:33+00:00'
     dupe_count: 0
 - id: quantum-computing
   title: Quantum Computing
   items:
-  - title: Sparrow Quantum Demonstrates High-Fidelity Spin-Photon Entanglement on Demand
-    url: https://thequantuminsider.com/2026/12/02/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand/
-    summary: Insider Brief PRESS RELEASE — Sparrow Quantum, together with the Niels Bohr Institute and
-      Ruhr-Universität Bochum, has demonstrated a spin-photon interface that delivers entangled light
-      on demand at a quality not previously reached by any s
+  - title: Silent Waves Secures €8 Million to Expand Production Capacity
+    url: https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/
+    summary: Insider Brief PRESS RELEASE — Silent Waves, a leading provider of cryogenic amplification
+      and integrated readout solutions for quantum computing, today announces an €8 million funding round
+      to expand its industrial manufacturing capabilitie
     source: The Quantum Insider
     weight: 1
-    published_at: '2026-12-02T09:37:42+00:00'
+    published_at: '2026-12-03T10:08:31+00:00'
     dupe_count: 0
-  - title: Shining Quantum Light on The Molecule’s Hidden World
-    url: https://thequantuminsider.com/2026/12/02/shining-quantum-light-on-the-molecules-hidden-world/
-    summary: Insider Brief PRESS RELEASE — Whether they’re part of a material, a chemical reaction or
-      a biological system, molecules are constantly interacting with their surroundings. Those interactions
-      can change how molecules behave, sometimes on tim
+  - title: Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography
+    url: https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/
+    summary: Insider Brief Eight technology companies backed a U.S. government call to speed the adoption
+      of quantum-resistant security standards after federal officials warned that advances in artificial
+      intelligence could put some cryptographic protec
     source: The Quantum Insider
     weight: 1
-    published_at: '2026-12-02T09:24:44+00:00'
+    published_at: '2026-12-03T09:49:50+00:00'
     dupe_count: 0
-  - title: Austri­a’s Univer­si­ties Get Access to a Trapped-Ion Quantum Computer
-    url: https://thequantuminsider.com/2026/12/02/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/
-    summary: Insider Brief On November 30, a commer­cial trapped-ion quantum computer was offi­cially
-      put into oper­a­tion at the Univer­sity of Inns­bruck. Researchers and students from all disci­plines
-      and all Austrian univer­si­ties can use the syste
+  - title: EQT-Managed Fund Co-Leads planqc’s Series B as it Pushes Toward Industrial Scale
+    url: https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/
+    summary: Insider Brief An EQT-managed fund is co-leading a financing round for German quantum computing
+      company planqc as it prepares to manufacture its machines at industrial scale and expand overseas.
+      The Scaleup Europe Fund is co-leading the Seri
     source: The Quantum Insider
     weight: 1
-    published_at: '2026-12-02T09:16:07+00:00'
+    published_at: '2026-12-03T09:09:25+00:00'
     dupe_count: 0
-  - title: Allianz CXTT, Multiverse Computing, and IQM Benchmark Unsupervised Quantum Kernels on Real
-      Malware Traffic
-    url: https://quantumcomputingreport.com/allianz-cxtt-multiverse-computing-and-iqm-benchmark-unsupervised-quantum-kernels-on-real-malware-traffic/
-    summary: A research collaboration between Allianz CXTT, Multiverse Computing, and IQM Quantum Computers
-      established a benchmark for unsupervised quantum machine learning in detecting malware. They introduced
-      a label-free Pareto optimization framewor
-    source: Quantum Computing Report
+  - title: Alice & Bob Joins HPE-Led Quantum Scaling Alliance
+    url: https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/
+    summary: Insider Brief PRESS RELEASE — Alice & Bob, leader in fault-tolerant quantum computing, today
+      announced it has joined the Quantum Scaling Alliance (QSA). Launched by HPE in 2025, the coalition
+      brings together leaders from industry, academia,
+    source: The Quantum Insider
     weight: 1
-    published_at: '2026-12-02T06:50:08+00:00'
+    published_at: '2026-12-03T08:01:59+00:00'
     dupe_count: 0
-  - title: Standard Chartered Expands Quantum Computing Research Programme with Oxford Quantum Circuits,
-      Quantinuum, Rigetti, and Qubitra
-    url: https://quantumcomputingreport.com/standard-chartered-expands-quantum-computing-research-programme-with-oxford-quantum-circuits-quantinuum-rigetti-and-qubitra/
-    summary: Standard Chartered is expanding its quantum computing research program, collaborating with
-      Oxford Quantum Circuits, Quantinuum, Rigetti, and Qubitra. The program focuses on evaluating quantum
-      hardware, simulation tools, and hybrid workflows
-    source: Quantum Computing Report
+  - title: CleanStart Introduces PQC Readiness Capabilities for Containerized Software
+    url: https://thequantuminsider.com/2026/12/03/cleanstart-pqc-readiness-containerized-software/
+    summary: Insider Brief PRESS RELEASE — CleanStart, a provider of verified software artifacts for modern
+      software supply chains, today announced new post-quantum cryptography (PQC) readiness capabilities
+      for containerized software. The capabilities c
+    source: The Quantum Insider
     weight: 1
-    published_at: '2026-12-02T06:31:34+00:00'
+    published_at: '2026-12-03T07:41:06+00:00'
     dupe_count: 0
-  - title: EuroHPC JU Selects 16 European Quantum Startups for €4 Million ($4.34 Million USD) Quantum
-      Computing Grand Challenge
-    url: https://quantumcomputingreport.com/eurohpc-ju-selects-16-european-quantum-startups-for-e4-million-4-34-million-usd-quantum-computing-grand-challenge/
-    summary: The EuroHPC JU has selected 16 European quantum computing startups for Phase 1 of its Quantum
-      Computing Grand Challenge, providing €4 million in funding to validate prototypes and prepare for
-      integration into European supercomputing infrast
-    source: Quantum Computing Report
+  - title: CDimension Launches CHub and Venus MOCVD System for 2D Materials
+    url: https://thequantuminsider.com/2026/12/03/cdimension-chub-venus-mocvd-system-2d-materials/
+    summary: Insider Brief PRESS RELEASE — CDimension, a semiconductor company advancing two-dimensional
+      (2D) integrated circuits and related technology, today launched CHub, a dedicated business unit
+      built to supply 2D materials and deposition tools to
+    source: The Quantum Insider
     weight: 1
-    published_at: '2026-12-02T06:12:12+00:00'
-    dupe_count: 1
-  - title: Quantum Machines Releases End-to-End Latency Telemetry for OPX1000 and NVIDIA CUDA-Q QEC Decoding
-      Over NVQLink
-    url: https://quantumcomputingreport.com/quantum-machines-releases-end-to-end-latency-telemetry-for-opx1000-and-nvidia-cuda-q-qec-decoding-over-nvqlink/
-    summary: Quantum Machines has demonstrated impressive end-to-end latency telemetry for its OPX1000
-      controller and NVIDIA CUDA-Q QEC decoding over NVQLink. A single compiled program can execute 10,000-shot
-      surface-code memory workloads with mid-circu
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-12-02T05:30:36+00:00'
+    published_at: '2026-12-03T07:32:00+00:00'
     dupe_count: 0
-  - title: Entropic uncertainty for three, four and five bases of the Brierley-Weigert-Bengtsson family
-      in dimension four
-    url: https://arxiv.org/abs/2612.00039
-    summary: 'arXiv:2612.00039v1 Announce Type: new Abstract: Brierley, Weigert and Bengtsson showed that
-      every set of mutually unbiased bases (MUBs) in $\mathbb{C}^4$ is equivalent to a subset of a triple
-      $\{I, F_4(x), H_4(y,z)\}$ or of a complete set $'
+  - title: How to Recall Using Stochastic Quantum Spiking Neural Networks
+    url: https://arxiv.org/abs/2612.02535
+    summary: 'arXiv:2612.02535v1 Announce Type: new Abstract: Quantum spiking neurons keep state information
+      between time steps: QLIF [1] neurons store memory in the measured qubit, while SQS [2] neurons use
+      dedicated unmeasured qubits. This note introdu'
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: Photonic implementation of the coexistence between Hardy nonlocality and KCBS contextuality
-      enabled by local compatibility
-    url: https://arxiv.org/abs/2612.00049
-    summary: 'arXiv:2612.00049v1 Announce Type: new Abstract: Hardy nonlocality and Klyachko-Can-Binicio\u{g}lu-Shumovsky
-      (KCBS) contextuality represent two distinct forms of quantum nonclassicality, and their possible
-      coexistence in a single physical sy'
+  - title: TM photonic crystal cavities in silicon-carbide-on-insulator with engineered outcoupling for
+      remote entanglement
+    url: https://arxiv.org/abs/2612.02583
+    summary: 'arXiv:2612.02583v1 Announce Type: new Abstract: The performance of quantum network nodes
+      based on colour centers depends on the rate, the success probability and the fidelity of remote
+      entanglement generation. Photonic crystal cavities (PhC'
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: Conditional detection times are local observables in quantum field theory
-    url: https://arxiv.org/abs/2612.00097
-    summary: 'arXiv:2612.00097v1 Announce Type: new Abstract: A recent note by Anastopoulos and Savvidou,
-      focusing on time of arrival or detection time observables, recalls and extends a no-go theorem restricting
-      `local quantum coordinates''. We present a'
+  - title: 'Solving quench dynamics one sweep at a time: an efficient algorithm for computing expectation
+      values'
+    url: https://arxiv.org/abs/2612.02594
+    summary: 'arXiv:2612.02594v1 Announce Type: new Abstract: We present an efficient algorithm for computing
+      time-dependent expectation values of local observables after a global quench in finite and infinite
+      one-dimensional quantum many-body systems. W'
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: Depth-3 volume-law entanglement in many-body dynamics on graphs
-    url: https://arxiv.org/abs/2612.00128
-    summary: 'arXiv:2612.00128v1 Announce Type: new Abstract: We consider how fast volume-law and stronger
-      levels of entanglement can emerge in random unitary quantum circuits and linear optical networks.
-      We show that for $2$-local independent Haar rando'
+  - title: 'Comment on "$L$ Entropy: A New Genuine Multipartite Entanglement Measure'''''
+    url: https://arxiv.org/abs/2612.02612
+    summary: 'arXiv:2612.02612v1 Announce Type: new Abstract: Latent entropy ($L$ entropy) was proposed
+      as a genuine multipartite entanglement measure that is monotone under local operations and classical
+      communication (LOCC) on average [Phys. Rev. Lett.'
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: Probing Rydberg-state energy shifts beyond the standard quantum limit using a one-step entanglement
-      protocol
-    url: https://arxiv.org/abs/2612.00139
-    summary: 'arXiv:2612.00139v1 Announce Type: new Abstract: We present a quantum-sensing protocol for
-      measuring the energy shift of a Rydberg state in a neutral-atom array using entangled many-body
-      states of $N$ two-level atoms. The protocol is based o'
+  - title: Nested resource theories of entanglement and fermionic non-gaussianity
+    url: https://arxiv.org/abs/2612.02613
+    summary: 'arXiv:2612.02613v1 Announce Type: new Abstract: The resource theory of entanglement (${\rm
+      ET}$) and those for fermionic non-Gaussianity, both at fixed particle number (${\rm FPNG}$) and
+      without this restriction (${\rm NG}$), are generally '
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: Trace distance as the unique extension of total variation distance
-    url: https://arxiv.org/abs/2612.00150
-    summary: 'arXiv:2612.00150v1 Announce Type: new Abstract: Extensions of classical distance measures
-      to quantum states are not unique in general, typically yielding broad families of divergences that
-      do not single out a unique quantum equivalent. In p'
+  - title: Frozen modes and instance-dependent lower bounds for Hamiltonian learning from Gibbs states
+    url: https://arxiv.org/abs/2612.02620
+    summary: 'arXiv:2612.02620v1 Announce Type: new Abstract: Hamiltonian perturbations that leave a ground
+      state unchanged can still be distinguished through thermal excitations. For a fixed finite-dimensional
+      Hamiltonian with a unique ground state, we '
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: Hydrodynamics of measurement records
-    url: https://arxiv.org/abs/2612.00186
-    summary: 'arXiv:2612.00186v1 Announce Type: new Abstract: Monitored quantum many-body dynamics generate
-      measurement records that, unlike the entanglement of single trajectories, are accessible without
-      postselection. While the trajectory-averaged stat'
+  - title: Adaptive Quantum Kernels for Small-Data Classification
+    url: https://arxiv.org/abs/2612.02666
+    summary: 'arXiv:2612.02666v1 Announce Type: new Abstract: In this work, we propose a quantum machine
+      learning approach based on adaptive quantum kernels and evaluate its classification performance
+      on five small, real-world datasets. The training proc'
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: CXL Is All You Need for Real-Time Quantum Error Correction
-    url: https://arxiv.org/abs/2612.00193
-    summary: 'arXiv:2612.00193v1 Announce Type: new Abstract: Quantum error correction turns a quantum
-      computer into a distributed real-time system: every 1.0-3.2 $\mu$s round, hundreds of controllers
-      send syndromes to a set of decoders, and at a feed-fo'
+  - title: Strain susceptibility of vanadium in silicon carbide
+    url: https://arxiv.org/abs/2612.02669
+    summary: 'arXiv:2612.02669v1 Announce Type: new Abstract: The substitutional vanadium (V4+) defect
+      in silicon carbide has recently attracted significant attention as a promising spin-photon interface
+      for quantum networking due to its bright telecom w'
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: Theory of Randomized Block Encoding
-    url: https://arxiv.org/abs/2612.00219
-    summary: 'arXiv:2612.00219v1 Announce Type: new Abstract: We develop a theory and explore the application
-      of randomized block-encoding (RBE), a scheme that incorporates classical randomness into block-encoding
-      based on a linear combination of unitari'
+  - title: Decoherence of a molecule in an optical cavity through numerically exact methods
+    url: https://arxiv.org/abs/2612.02759
+    summary: 'arXiv:2612.02759v1 Announce Type: new Abstract: Hybridizing light and matter has emerged
+      as a powerful route to create light-dressed molecules and materials whose effective properties can
+      differ markedly from those of pristine matter. Here,'
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: 'Full characterization of classicality in minimal no-input causal network: A noise-robust witness'
-    url: https://arxiv.org/abs/2612.00261
-    summary: 'arXiv:2612.00261v1 Announce Type: new Abstract: A central challenge in quantum foundations
-      is to identify the simplest causal structures for which no classical model can reproduce the observed
-      quantum correlations. The minimal no-input caus'
+  - title: Cluster truncated Wigner approximation for open quantum spin systems
+    url: https://arxiv.org/abs/2612.02819
+    summary: 'arXiv:2612.02819v1 Announce Type: new Abstract: We develop a dissipative cluster truncated
+      Wigner approximation (dctwa) for open quantum spin systems described by a Lindblad master equation.
+      Existing open-system truncated Wigner methods are'
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: Raising the Bar for IQP-based Experimental Quantum Advantage
-    url: https://arxiv.org/abs/2612.00268
-    summary: 'arXiv:2612.00268v1 Announce Type: new Abstract: Sparse instantaneous quantum polynomial
-      (IQP) circuits have been proposed as a simpler, square-grid-friendly approach for demonstrating
-      quantum advantage using the well-established linear cros'
+  - title: Quantum Spin Dynamics as Geometry
+    url: https://arxiv.org/abs/2612.02830
+    summary: 'arXiv:2612.02830v1 Announce Type: new Abstract: Spin dynamics is conventionally described
+      by the phenomenological Landau-Lifshitz (LL) and Landau-Lifshitz-Gilbert (LLG) equations, formulated
+      within a classical framework. Quantum analogs of '
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: Relating Work Definitions in Quantum Thermodynamics
-    url: https://arxiv.org/abs/2612.00287
-    summary: 'arXiv:2612.00287v1 Announce Type: new Abstract: While the energy of a quantum system is
-      well defined, its split into work and heat depends on the theoretical framework and is constrained
-      mainly by consistency with the laws of thermodynamics'
+  - title: Agent-resolved certification of quantum teleportation
+    url: https://arxiv.org/abs/2612.02934
+    summary: 'arXiv:2612.02934v1 Announce Type: new Abstract: Quantum teleportation can exhibit nonclassical
+      input--output performance without specifying which supplied resources were operationally used by
+      the designated teleporting agents. We formulate '
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: Outerplanarity decides all-versus-nothing proofs of contextuality
-    url: https://arxiv.org/abs/2612.00315
-    summary: 'arXiv:2612.00315v1 Announce Type: new Abstract: Record the contexts of $\pm 1$-valued observables,
-      each lying in exactly two contexts, as the vertices of a multigraph H and the observables as its
-      edges. Arkhipov showed that a state-independ'
+  - title: Probabilistic Conversion and Distillation of Block Coherent States under Strictly Block-Incoherent
+      Operations
+    url: https://arxiv.org/abs/2612.02964
+    summary: 'arXiv:2612.02964v1 Announce Type: new Abstract: Block coherence extends standard quantum
+      coherence to a block structure composed of orthogonal subspaces, and is an important resource in
+      quantum information processing. We study the probabili'
     source: arXiv quant-ph
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
+    dupe_count: 0
+  - title: Decoherence-resilient distributed quantum sensing beyond the standard quantum limit
+    url: https://arxiv.org/abs/2612.02966
+    summary: 'arXiv:2612.02966v1 Announce Type: new Abstract: Distributed quantum sensing exploits entangled
+      states to estimate global functions of physical quantities with enhanced sensitivity beyond the
+      standard quantum limit (SQL). In practice, howeve'
+    source: arXiv quant-ph
+    weight: 2
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
 - id: ai-and-llms
   title: AI & LLMs
   items:
-  - title: 'TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks'
-    url: https://arxiv.org/abs/2611.22115
-    summary: 'arXiv:2611.22115v3 Announce Type: replace Abstract: We present Xing 4, a series of large
-      language models that extends the TeleChat lineage through coordinated advances in model architecture
-      and training infrastructure on Ascend. This report'
+  - title: 'PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation'
+    url: https://arxiv.org/abs/2612.03735
+    summary: 'arXiv:2612.03735v1 Announce Type: new Abstract: Earth Observation (EO) workflows require
+      agents to retrieve heterogeneous data, coordinate specialised tools, execute multi-step analyses,
+      and interpret scientific outputs. Yet existing benchm'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: 'AUTOEMBED: Can Coding Agents Train Text Embedding Models?'
-    url: https://arxiv.org/abs/2612.01133
-    summary: 'arXiv:2612.01133v1 Announce Type: new Abstract: Can coding agents autonomously train useful
-      text embedding models? We introduce \textsc{AutoEmbed}, a configurable framework and benchmark for
-      developing and evaluating embedding models under '
+  - title: 'Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context'
+    url: https://arxiv.org/abs/2612.02844
+    summary: 'arXiv:2612.02844v1 Announce Type: new Abstract: LLMs are regularly evaluated on static benchmarks
+      or within evaluation harnesses that give them agentic capabilities. However, these evaluation methodologies
+      try to be as context agnostic as p'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
-    dupe_count: 0
-  - title: 'Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches'
-    url: https://arxiv.org/abs/2612.01746
-    summary: 'arXiv:2612.01746v1 Announce Type: cross Abstract: Large language models (LLMs) have given
-      rise to digital agents that plan, call tools and reflect on their own outputs. A growing number
-      of robot frameworks transfer this pattern to long-hori'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
-    dupe_count: 0
-  - title: 'SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire'
-    url: https://arxiv.org/abs/2610.12596
-    summary: 'arXiv:2610.12596v2 Announce Type: replace Abstract: Agentic large language models now tackle
-      complex tasks, yet strategic reasoning over long horizons is under-studied: most agentic benchmarks
-      are short and episodic, and performance on long'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
-    dupe_count: 2
-  - title: Knowledge or Capability? Choosing the Model and Its Document as One Decision
-    url: https://arxiv.org/abs/2612.00339
-    summary: 'arXiv:2612.00339v1 Announce Type: new Abstract: Efficiency is the key to making agentic
-      systems built on large language models (LLMs) affordable at scale. In this paper, we tackle a combination
-      that is crucial to this goal: routing each req'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
-    dupe_count: 0
-  - title: Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot
-    url: https://arxiv.org/abs/2612.00384
-    summary: 'arXiv:2612.00384v1 Announce Type: new Abstract: How can we transform an existing scientific
-      laboratory into an autonomous one without the need to replace all current equipment and restructure
-      the physical space? Most established laboratorie'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
-    dupe_count: 0
-  - title: Benchmarking Continual Learning in Orchestration Agents
-    url: https://arxiv.org/abs/2612.00604
-    summary: 'arXiv:2612.00604v1 Announce Type: new Abstract: Enterprise LLM agents complete requests
-      by orchestrating across services that different teams own. Many of those requests repeat a similar
-      workflow with different inputs, so an agent that cont'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
-    dupe_count: 0
-  - title: Agentic Group Evolution For Frontier Scientific Discovery
-    url: https://arxiv.org/abs/2612.00750
-    summary: 'arXiv:2612.00750v1 Announce Type: new Abstract: We introduce Group Evolution, a multi-agent
-      system for frontier scientific discovery via peer review: every agent proposes results and reviews
-      its peers'', and one proposed result must pass a m'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
-    dupe_count: 0
-  - title: 'Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture
-      for Governing AI'
-    url: https://arxiv.org/abs/2612.00874
-    summary: 'arXiv:2612.00874v1 Announce Type: new Abstract: Generative AI is moving from assisting individuals
-      to exercising delegated decision authority within organizations. This transition creates an opportunity
-      to turn distributed knowledge into co'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
-    dupe_count: 0
-  - title: 'SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations'
-    url: https://arxiv.org/abs/2612.00963
-    summary: 'arXiv:2612.00963v1 Announce Type: new Abstract: Industrial LLM agents are increasingly evaluated
-      as tool-using systems, but current benchmarks underrepresent maintenance workflows where decisions
-      require coordinated reasoning across diverse'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 1
-  - title: 'CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology'
-    url: https://arxiv.org/abs/2612.01018
-    summary: 'arXiv:2612.01018v1 Announce Type: new Abstract: Deep learning-based image classification
-      and cytological finding generation have been investigated to support pulmonary cytology diagnosis.
-      We propose CytoAgent, an AI agent system integrating'
+  - title: 'MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation'
+    url: https://arxiv.org/abs/2612.03341
+    summary: 'arXiv:2612.03341v1 Announce Type: new Abstract: We present MATSIM-AGENTS, an open-source
+      agentic AI framework for atomistic materials investigation on leadership-class HPC systems. The
+      framework integrates LLM, MLIP, and first-principles si'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: 'BioAVNav: Emulating Biological Multisensory Integration in a Hierarchical Framework for Audio-Visual
-      Navigation'
-    url: https://arxiv.org/abs/2612.01439
-    summary: 'arXiv:2612.01439v1 Announce Type: new Abstract: Audio--visual navigation in multi-source
-      environments requires an embodied agent to determine whether auditory and visual observations refer
-      to the target, reject salient distractors, and retr'
+  - title: AgenticRei:A Holistic Security Framework for Agentic AI Systems
+    url: https://arxiv.org/abs/2612.04095
+    summary: 'arXiv:2612.04095v1 Announce Type: new Abstract: Agentic AI systems that invoke tools can
+      be induced, for example by injected content, to take actions outside of their intended authority.
+      However, prompt-level safeguards rely on the agent to'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: 'GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation'
-    url: https://arxiv.org/abs/2612.01798
-    summary: 'arXiv:2612.01798v1 Announce Type: new Abstract: Long, coherent multi-shot audio-video generation
-      requires more than independently generating and concatenating short clips. Each realized shot may
-      introduce identity, action, dialogue, or audi'
+  - title: Understanding the Evolution of Quantum Circuits via Agentic Systems
+    url: https://arxiv.org/abs/2612.02678
+    summary: 'arXiv:2612.02678v1 Announce Type: cross Abstract: Evolutionary quantum architecture search
+      can discover parameterized quantum circuits that outperform hand-designed templates, yet the search
+      process itself remains largely opaque. A single r'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
+    dupe_count: 1
+  - title: 'Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal
+      Safety-Critical Driving Scenario Generation'
+    url: https://arxiv.org/abs/2612.02878
+    summary: 'arXiv:2612.02878v1 Announce Type: cross Abstract: Scenario-based testing of automated driving
+      systems must cover safety-critical corner cases, which are difficult to collect on real roads and
+      laborious to script in simulation. Existing meth'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: 'EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability'
-    url: https://arxiv.org/abs/2612.01881
-    summary: 'arXiv:2612.01881v1 Announce Type: new Abstract: Most AI agent benchmarks test agents in
-      single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise
-      systems behave differently. An agent can satisfy a '
+  - title: Visa Agentic Commerce Benchmark
+    url: https://arxiv.org/abs/2612.03215
+    summary: 'arXiv:2612.03215v1 Announce Type: cross Abstract: Shopping assistants that search, compare,
+      and buy on a person''s behalf are now part of how people shop, and they do not always shop well.
+      They choose a product without asking what the person'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation
-    url: https://arxiv.org/abs/2612.02084
-    summary: 'arXiv:2612.02084v1 Announce Type: new Abstract: Assistants for everyday life and scientific
-      work must engage with users in real time while carrying out tasks that can take substantially longer
-      than a conversational response. We present Sage'
+  - title: Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems
+    url: https://arxiv.org/abs/2612.04118
+    summary: 'arXiv:2612.04118v1 Announce Type: cross Abstract: Teams build agentic systems on a frontier
+      language model, then move to a smaller and cheaper one for production. Performance drops, and neither
+      benchmark scores nor raw execution traces tell'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: 'The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice'
-    url: https://arxiv.org/abs/2612.02409
-    summary: 'arXiv:2612.02409v1 Announce Type: new Abstract: Large language models (LLMs) increasingly
-      act as strategic advisers in social and professional settings, creating a safety risk poorly captured
-      by benchmarks focused on direct model-to-user ma'
+  - title: 'Context Kubernetes: Declarative Orchestration of Enterprise Knowledge for Agentic AI Systems'
+    url: https://arxiv.org/abs/2604.11623
+    summary: 'arXiv:2604.11623v4 Announce Type: replace Abstract: Context Kubernetes is an architecture
+      for governing how organizational knowledge reaches AI agents. It adapts the declarative manifest
+      and reconciliation loop of container orchestration an'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
-    dupe_count: 2
-  - title: 'Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents'
-    url: https://arxiv.org/abs/2612.02456
-    summary: 'arXiv:2612.02456v1 Announce Type: new Abstract: Agentic search enables agents to discover
-      relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end
-      evaluations combine these abilities, making fail'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: Bounded Autonomy and Verifiable Safety for Agentic AI Enabled Automation
-    url: https://arxiv.org/abs/2610.08815
-    summary: 'arXiv:2610.08815v1 Announce Type: cross Abstract: Agentic AI-enabled automation cannot be
-      safely deployed in high-stakes environments on probabilistic reasoning alone. A recurring risk is
-      epistemic drift: as reasoning deepens, system behavi'
+  - title: 'K-Bench: A Benchmark for LLM Unlearning in Agentic Deployments'
+    url: https://arxiv.org/abs/2609.12808
+    summary: 'arXiv:2609.12808v3 Announce Type: replace Abstract: Unlearning benchmarks such as TOFU and
+      MUSE certify forgetting by reading the model''s final answer, where a model that refuses to answer
+      already counts as having forgotten. We show that th'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: 'AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing'
-    url: https://arxiv.org/abs/2611.41298
-    summary: 'arXiv:2611.41298v1 Announce Type: cross Abstract: Code-based audio-video editing offers
-      precise control over visual and audio content, enabling flexible modifications across extended timelines.
-      Advances in multimodal agents have made such e'
+  - title: Agentic Framework for Political Biography Extraction
+    url: https://arxiv.org/abs/2603.18010
+    summary: 'arXiv:2603.18010v2 Announce Type: replace-cross Abstract: The production of large-scale
+      political datasets typically demands extracting structured facts from vast piles of unstructured
+      documents or web sources, a task that traditionally rel'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
+    dupe_count: 1
+  - title: 'RustMizan: A Compilable, Contamination-Aware Benchmarking Framework for Rust Vulnerabilities'
+    url: https://arxiv.org/abs/2607.04729
+    summary: 'arXiv:2607.04729v2 Announce Type: replace-cross Abstract: LLM agents are increasingly applied
+      to vulnerability analysis, but existing benchmarks have not kept pace. They typically rely on small
+      non-compilable snippets, focus on binary class'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
-  - title: 'Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks'
-    url: https://arxiv.org/abs/2612.00105
-    summary: 'arXiv:2612.00105v1 Announce Type: cross Abstract: Chain-of-Thought (CoT) monitoring is a
-      prominent method for AI oversight. However, it remains a concern that a model could carry out an
-      unprompted or unapproved computation while leaving no '
+  - title: 'Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents'
+    url: https://arxiv.org/abs/2612.02758
+    summary: 'arXiv:2612.02758v1 Announce Type: new Abstract: Small Language Models (SLMs) are a natural
+      component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding
+      per-token cloud costs. Standard pass/fail ben'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-02T05:00:00+00:00'
+    published_at: '2026-12-03T05:00:00+00:00'
+    dupe_count: 0
+  - title: 'EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents'
+    url: https://arxiv.org/abs/2612.02770
+    summary: 'arXiv:2612.02770v1 Announce Type: new Abstract: Agentic discovery systems choose experiments
+      and revise hypotheses, making it difficult to tell whether a claim was tested on evidence that influenced
+      its formulation. While e-processes allow '
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-12-03T05:00:00+00:00'
+    dupe_count: 0
+  - title: 'CUAnything: Turning Programmatic Workflows into Computer-Use Environments'
+    url: https://arxiv.org/abs/2612.02927
+    summary: 'arXiv:2612.02927v1 Announce Type: new Abstract: Programmatic benchmarks provide executable
+      tasks for agents that use APIs or structured tools. Evaluating screenshot-based agents on these
+      tasks requires graphical interfaces that preserve the'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-12-03T05:00:00+00:00'
+    dupe_count: 0
+  - title: 'AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship'
+    url: https://arxiv.org/abs/2612.03028
+    summary: 'arXiv:2612.03028v1 Announce Type: new Abstract: Review of positive blood cultures for treatment
+      advice and antimicrobial stewardship (AMS) requires clinicians to combine microbiology findings
+      with longitudinal patient records and clinical g'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-12-03T05:00:00+00:00'
+    dupe_count: 0
+  - title: 'AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering
+      on Ascend NPUs'
+    url: https://arxiv.org/abs/2612.03065
+    summary: 'arXiv:2612.03065v1 Announce Type: new Abstract: We introduce a task construction method
+      for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the
+      model workload, required computation, state transitio'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-12-03T05:00:00+00:00'
+    dupe_count: 0
+  - title: 'From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning'
+    url: https://arxiv.org/abs/2612.03069
+    summary: 'arXiv:2612.03069v1 Announce Type: new Abstract: Recent advances in self-correction (SC)
+      and recursive self-improvement (RSI) offer new ways to improve large language models'' reasoning.
+      A natural approach is to accumulate correction experien'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-12-03T05:00:00+00:00'
+    dupe_count: 0
+  - title: '$\rho$-bench: Evaluating Goal-Directed Initiative in Role-Based Agents'
+    url: https://arxiv.org/abs/2612.03181
+    summary: 'arXiv:2612.03181v1 Announce Type: new Abstract: As language agents become more capable,
+      do they also become better at deciding what is worth doing? We introduce $\rho$-bench, a benchmark
+      of goal-directed initiative with 150 task families ac'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-12-03T05:00:00+00:00'
+    dupe_count: 0
+  - title: 'DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous
+      Diagnostic Inquiry to Verified Order Execution'
+    url: https://arxiv.org/abs/2612.03266
+    summary: 'arXiv:2612.03266v1 Announce Type: new Abstract: In clinical practice, a physician''s primary
+      cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic
+      order encodes a clinical hypothesis. Existing medica'
+    source: arXiv cs.AI
+    weight: 2
+    published_at: '2026-12-03T05:00:00+00:00'
     dupe_count: 0
 - id: claude-and-anthropic
   title: Claude & Anthropic
   items:
+  - title: v2.1.335
+    url: https://github.com/anthropics/claude-code/releases/tag/v2.1.335
+    summary: What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector
+      from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor ,
+      /tui and /color arguments; in these and the /plugi
+    source: Claude Code Releases
+    weight: 1
+    published_at: '2026-12-03T00:17:36+00:00'
+    dupe_count: 0
   - title: v2.1.332
     url: https://github.com/anthropics/claude-code/releases/tag/v2.1.332
     summary: What's changed Added skills from MCP servers (beta). They show as server:skill in the / menu;
@@ -561,7 +566,14 @@ tiles:
       simplicity, flexibility, and power to AI-assisted dev
     source: Claude Code Action Releases
     weight: 1
-    published_at: '2026-12-01T22:20:17+00:00'
+    published_at: '2026-12-03T00:20:57+00:00'
+    dupe_count: 0
+  - title: v1.0.293
+    url: https://github.com/anthropics/claude-code-action/releases/tag/v1.0.293
+    summary: 'Full Changelog : v1.0.292...v1.0.293'
+    source: Claude Code Action Releases
+    weight: 1
+    published_at: '2026-12-03T00:20:42+00:00'
     dupe_count: 0
   - title: v1.0.292
     url: https://github.com/anthropics/claude-code-action/releases/tag/v1.0.292
@@ -694,22 +706,4 @@ tiles:
     source: Claude Code Action Releases
     weight: 1
     published_at: '2026-11-23T21:37:51+00:00'
-    dupe_count: 0
-  - title: v2.1.331
-    url: https://github.com/anthropics/claude-code/releases/tag/v2.1.331
-    summary: What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's
-      Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude
-      apps gateway, to read groups from the matchi
-    source: Claude Code Releases
-    weight: 1
-    published_at: '2026-11-23T21:34:41+00:00'
-    dupe_count: 0
-  - title: sdk-v1.13.0
-    url: https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.13.0
-    summary: 'Features api: add an error code to Message Batches creation api: add External Storage to
-      the Admin API beta api: add webhook events for external storage failure and recovery Bug Fixes api:
-      type beta batch request params as message create pa'
-    source: Anthropic SDK (TypeScript) Releases
-    weight: 1
-    published_at: '2026-11-23T18:35:09+00:00'
     dupe_count: 0
