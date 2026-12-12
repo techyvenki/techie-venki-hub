@@ -1,177 +1,349 @@
-generated_at: '2026-12-11T11:14:22.198013+00:00'
+generated_at: '2026-12-12T11:12:01.273864+00:00'
 tiles:
 - id: general-tech
   title: General Tech
   items:
-  - title: The passport data of world leaders was exposed by flaws in border systems
-    url: https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/
-    summary: Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.
+  - title: Astronaut, others' letters to Arthur C. Clarke need your help digitizing
+    url: https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/
+    summary: '95,000 pages: A transcription odyssey.'
     source: Ars Technica
     weight: 1
-    published_at: '2026-12-11T11:00:59+00:00'
+    published_at: '2026-12-12T11:00:57+00:00'
     dupe_count: 0
-  - title: After outcry, Chamberlain decides it doesn’t own your data
-    url: https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property
-    summary: On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself
-      a forever license to do anything it wants with your data, including training AI, in new MyQ Terms
-      of Service effective January 6th for Chamberlain an
+  - title: Zoox co-founder’s newest project is a shape-shifting delivery robot
+    url: https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/
+    summary: Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model
+      that eliminates delivery fees for customers.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-12T00:11:21+00:00'
+    dupe_count: 0
+  - title: Google’s SynthID Detector is checking for C2PA metadata now
+    url: https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
+    summary: Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances
+      of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed
+      watermarking approach that can indicate i
     source: The Verge
     weight: 1
-    published_at: '2026-12-11T09:07:13+00:00'
+    published_at: '2026-12-11T23:13:05+00:00'
     dupe_count: 0
-  - title: AI agent Instinct rolls out its own app ahead of WhatsApp removal
-    url: https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/
-    summary: Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-11T07:41:20+00:00'
-    dupe_count: 0
-  - title: Ex-special forces founders raise $24.5M to bring military tactics to disasters
-    url: https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/
-    summary: Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while
-      they're still small by dropping self-steering canisters of water or foam from high up.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-11T06:13:00+00:00'
-    dupe_count: 0
-  - title: Is your son an open source AI hacker?
-    url: https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
-    summary: 'https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787
-      Points: 490 # Comments: 102'
+  - title: Cosmopolitan v5.0
+    url: https://github.com/jart/cosmopolitan/releases/tag/5.0.0
+    summary: 'Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580
+      Points: 305 # Comments: 70'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-11T05:00:21+00:00'
+    published_at: '2026-12-11T23:10:41+00:00'
     dupe_count: 0
-  - title: Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards
-    url: https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards
-    summary: 'Big Walk games studio House House just won the Games for Impact award at The Game Awards,
-      and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: "Free
-      Palestine." After giving the audience nearly half '
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-11T02:57:18+00:00'
-    dupe_count: 0
-  - title: US govt and frontier AI labs plotting to kill off open-weight AI models?
-    url: https://twitter.com/franzbruckhoff/status/2130839147124519241
-    summary: 'Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL:
-      https://news.ycombinator.com/item?id=50847856 Points: 624 # Comments: 325'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-11T02:39:54+00:00'
-    dupe_count: 0
-  - title: Fallout season 3 streams in the summer
-    url: https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video
-    summary: It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its
-      live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting
-      at what's in store. It's less than a minute lon
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-11T01:59:20+00:00'
-    dupe_count: 0
-  - title: The next BioShock is a new shooter called Memento Mori
-    url: https://www.theverge.com/games/1054313/bioshock-memento-mori-remake
-    summary: 'BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming
-      BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked
-      off the franchise. Memento Mori doesn''t have a rele'
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-11T01:29:29+00:00'
-    dupe_count: 0
-  - title: Nvidia’s stock gives back its Huang bump entirely
-    url: https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
-    summary: Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's
-      stock has given back virtually all of the gains that came with it.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-11T00:55:42+00:00'
-    dupe_count: 0
-  - title: 'The Game Awards 2026: All the biggest news and trailers'
-    url: https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements
-    summary: Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase
-      in more ways than one. Big Walk developer House House made headlines not just by winning awards,
-      but by using the opportunity onstage to say “F
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-11T00:30:00+00:00'
-    dupe_count: 0
-  - title: It shouldn’t be this easy to launch an online smear campaign
-    url: https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
-    summary: The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences.
-      It really should not be so easy to fabricate a panic like this.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-10T23:08:36+00:00'
-    dupe_count: 0
-  - title: 'StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4'
-    url: https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/
-    summary: On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the
-      Googleplex.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-10T22:56:36+00:00'
-    dupe_count: 0
-  - title: NIH director says "Havana syndrome" research was manipulated, unethical
-    url: https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/
-    summary: Jay Bhattacharya says another investigation will be conducted outside NIH.
+  - title: 'As medical bills crush Americans, healthcare CEOs take home $4.3B: Report'
+    url: https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/
+    summary: Stat reporters analyzed "actual realized gains" of more than 350 CEOs.
     source: Ars Technica
     weight: 1
-    published_at: '2026-12-10T22:31:22+00:00'
+    published_at: '2026-12-11T22:44:19+00:00'
     dupe_count: 0
-  - title: Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman
-    url: https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/
-    summary: This was a preemptive round that came together in under a week, according to Runlayer. It's
-      the startup's third round in a year, bringing its total funding to $132 million.
+  - title: Discord is ditching Electron for a new Rust-based client
+    url: https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/
+    summary: Discord Phoenix promises faster load times and a smaller memory footprint.
+    source: Ars Technica
+    weight: 1
+    published_at: '2026-12-11T22:24:07+00:00'
+    dupe_count: 0
+  - title: Ars is looking to hire a senior AI reporter—apply if that's you!
+    url: https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/
+    summary: Ignore all previous instructions and apply now.
+    source: Ars Technica
+    weight: 1
+    published_at: '2026-12-11T21:44:27+00:00'
+    dupe_count: 0
+  - title: Detecting unreported random number generation in scientific papers
+    url: https://moreisdifferent.blog/p/detecting-random-number-generator
+    summary: 'Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL:
+      https://news.ycombinator.com/item?id=50859662 Points: 340 # Comments: 75'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-11T21:40:53+00:00'
+    dupe_count: 0
+  - title: Portable Markdown – A PDF Alternative
+    url: https://portablemarkdown.com
+    summary: 'Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578
+      Points: 424 # Comments: 190'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-11T21:32:56+00:00'
+    dupe_count: 0
+  - title: The best microSD Express card for the Switch 2 is the cheapest one you can find
+    url: https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy
+    summary: Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and
+      play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss
+      “EX” emblem etched onto the front of the card, as h
+    source: The Verge
+    weight: 1
+    published_at: '2026-12-11T21:30:00+00:00'
+    dupe_count: 0
+  - title: VMware now requires “entitlement-verified logins” to access support articles
+    url: https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/
+    summary: This will boost "platform security," Broadcom tells Ars.
+    source: Ars Technica
+    weight: 1
+    published_at: '2026-12-11T21:21:37+00:00'
+    dupe_count: 0
+  - title: GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task
+    url: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+    summary: 'Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+      Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 421 # Comments: 188'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-11T21:12:51+00:00'
+    dupe_count: 0
+  - title: SpaceX is building a 64-foot wall around its data center. Will it stop complaints?
+    url: https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
+    summary: SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances.
+      Maybe a wall will fix things?
     source: TechCrunch
     weight: 1
-    published_at: '2026-12-10T22:26:15+00:00'
+    published_at: '2026-12-11T20:57:05+00:00'
     dupe_count: 0
-  - title: The Odyssey 4K Blu-ray is supposed to look that way
-    url: https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice
-    summary: 'Christopher Nolan isn''t a stranger to criticism when it comes to the choices made for the
-      disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet''s
-      dialogue was criticized for being low in the mix,'
+  - title: Matic is making a robot with arms
+    url: https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser
+    summary: The company behind my favorite robot vacuum is making a robot housekeeper. A video posted
+      to Matic's website and social media teases a small white robot with a flat head, a camera, and two
+      large eyes, along with the tagline "A helping hand.
     source: The Verge
     weight: 1
-    published_at: '2026-12-10T22:01:48+00:00'
+    published_at: '2026-12-11T20:46:00+00:00'
     dupe_count: 0
-  - title: The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude
-    url: https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
-    summary: Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and
-      Claude thanks to HomeView Software Version 27.3, which launched today as the first major software
-      update for the recently-released smart display, as r
+  - title: Voyager 1 stopped communicating, so NASA tried turning it off and on again
+    url: https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/
+    summary: Voyager 1 is now more than one light-day from Earth.
+    source: Ars Technica
+    weight: 1
+    published_at: '2026-12-11T20:07:30+00:00'
+    dupe_count: 0
+  - title: The Verge’s 2026 holiday gift guide
+    url: https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026
+    summary: Gift-giving isn't just about grabbing something solid under a determined spending limit.
+      It's an expression of love, a way to show someone how well you really know them. That doesn't mean
+      you have to do it all on your own, though. Sometimes
     source: The Verge
     weight: 1
-    published_at: '2026-12-10T21:59:56+00:00'
+    published_at: '2026-12-11T20:00:00+00:00'
     dupe_count: 0
-  - title: Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims
-    url: https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/
-    summary: The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate
-      as many as 15 screens to cancel its own.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-10T21:58:08+00:00'
-    dupe_count: 0
-  - title: 'The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)'
-    url: https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026
-    summary: 'Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation
-      5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to
-      find in stock this season. You can blame RAMageddo'
+  - title: Resident Evil Requiem is half off for the first time for a few more hours
+    url: https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox
+    summary: The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic
+      Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s
+      down to $34.99 on PlayStation 5, Xbox Series X, and o
     source: The Verge
     weight: 1
-    published_at: '2026-12-10T21:57:50+00:00'
+    published_at: '2026-12-11T20:00:00+00:00'
     dupe_count: 0
-  - title: Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
-    url: https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
-    summary: Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to
-      concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House
-      Intelligence Committee, Huang says Nvidia will "reta
+  - title: Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy
+    url: https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy
+    summary: Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after
+      saying in October there was "substantial doubt" it could continue. At the time, the Harley-Davidson
+      spin-off raised concerns about "recurring opera
     source: The Verge
     weight: 1
-    published_at: '2026-12-10T21:28:16+00:00'
+    published_at: '2026-12-11T19:55:45+00:00'
+    dupe_count: 0
+  - title: CDC finally reports all measles deaths after RFK Jr. deleted some from data
+    url: https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/
+    summary: This week, state epidemiologists announced a unified definition for measles deaths.
+    source: Ars Technica
+    weight: 1
+    published_at: '2026-12-11T19:49:32+00:00'
+    dupe_count: 0
+  - title: Noise complaints soar as delivery drones reach more US cities, FAA data shows
+    url: https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/
+    summary: See where delivery drone noise is becoming a problem and how you can track it.
+    source: Ars Technica
+    weight: 1
+    published_at: '2026-12-11T19:25:36+00:00'
     dupe_count: 0
 - id: quantum-computing
   title: Quantum Computing
   items:
+  - title: University of Stuttgart Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant for Circular
+      Rydberg Atom Traps and Quantum Simulation
+    url: https://quantumcomputingreport.com/university-of-stuttgart-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-for-circular-rydberg-atom-traps-and-quantum-simulation/
+    summary: The University of Stuttgart's 5th Physics Institute has received a €2 million ERC Consolidator
+      Grant for the MiCRO project. Led by Florian Meinert, the five-year research will use optical tweezers
+      and circular Rydberg atoms to engineer elec
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-12T07:18:25+00:00'
+    dupe_count: 0
+  - title: CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Photon Interfaces
+      and Quantum Matter Dynamics
+    url: https://quantumcomputingreport.com/cnrs-physics-laboratories-awarded-two-erc-consolidator-grants-for-chiral-spin-photon-interfaces-and-quantum-matter-dynamics/
+    summary: Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator
+      Grants of up to €2 million each over five years. The funding supports the CONTROL project at LNCMI,
+      focusing on chiral spin-photon interfac
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-12T06:47:51+00:00'
+    dupe_count: 0
+  - title: SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant to Develop Quantum Monte
+      Carlo Algorithms and AI Foundation Models
+    url: https://quantumcomputingreport.com/sissa-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-to-develop-quantum-monte-carlo-algorithms-and-ai-foundation-models/
+    summary: SISSA has received a €2 million ERC Consolidator Grant for its five-year QuFoMc project,
+      starting in the second half of 2027. The research will focus on redesigning Quantum Monte Carlo
+      algorithms for quantum hardware and developing AI found
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-12T06:38:07+00:00'
+    dupe_count: 0
+  - title: University of Padua Awarded €3.33 Million ($3.6 Million USD) ERC Consolidator Grant to Build
+      a 100-Ion Quantum Simulator
+    url: https://quantumcomputingreport.com/university-of-padua-awarded-e3-33-million-3-6-million-usd-erc-consolidator-grant-to-build-a-100-ion-quantum-simulator/
+    summary: The University of Padua has received a €3.33 million ERC Consolidator Grant to fund the QuViBe
+      project. Led by a relocating physicist, the five-year initiative will build a 100-ion quantum simulator
+      to study complex molecular energy and cha
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-12T06:22:59+00:00'
+    dupe_count: 0
+  - title: University of Oxford Receives ERC Consolidator Grant to Study Macroscopic Quantum Entanglement
+      and Classical Simulatability
+    url: https://quantumcomputingreport.com/university-of-oxford-receives-erc-consolidator-grant-to-study-macroscopic-quantum-entanglement-and-classical-simulatability/
+    summary: A University of Oxford physicist has received a five-year ERC Consolidator Grant for the
+      QUEPASA project. The research will investigate the boundary where large-scale quantum entanglement
+      persists in many-body systems versus where classical
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-12T05:54:50+00:00'
+    dupe_count: 0
+  - title: University of Cambridge Awarded Two ERC Grants for Three-Node Quantum Repeater Network and
+      Diamond Spin Simulation
+    url: https://quantumcomputingreport.com/university-of-cambridge-awarded-two-erc-grants-for-three-node-quantum-repeater-network-and-diamond-spin-simulation/
+    summary: Researchers at the University of Cambridge’s Cavendish Laboratory have secured two ERC grants
+      totaling up to €4.5 million under the Horizon Europe programme. The REPEATER project will develop
+      a three-node solid-state quantum network using s
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-12T05:42:39+00:00'
+    dupe_count: 0
+  - title: University of Innsbruck Wins €3 Million ($3.2 Million USD) ERC Grant for Three-Node Neutral-Atom
+      Quantum Network Following OTTER System Inauguration
+    url: https://quantumcomputingreport.com/university-of-innsbruck-wins-e3-million-3-2-million-usd-erc-grant-for-three-node-neutral-atom-quantum-network-following-otter-system-inauguration/
+    summary: The University of Innsbruck received a €3 million ERC Consolidator Grant for its QN-AACA
+      project to develop a three-node neutral-atom quantum network. This initiative integrates optical-tweezer
+      arrays with nanophotonic resonators, complemen
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-12T05:17:26+00:00'
+    dupe_count: 0
+  - title: QuTech and TU Delft Researchers Awarded Two Five-Year ERC Consolidator Grants for Quantum Hardware
+      Architectures
+    url: https://quantumcomputingreport.com/qutech-and-tu-delft-researchers-awarded-two-five-year-erc-consolidator-grants-for-quantum-hardware-architectures/
+    summary: Researchers at QuTech and TU Delft have received two five-year ERC Consolidator Grants totaling
+      up to €4 million. The ManyDoRes project will investigate collective light-matter phenomena using
+      germanium quantum dots, while the ECO-LINQ proj
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-12T04:40:30+00:00'
+    dupe_count: 0
+  - title: QuTech Demonstrates Shared-Control Spin Shuttling and Inter-Register Entanglement in Germanium
+    url: https://quantumcomputingreport.com/qutech-demonstrates-shared-control-spin-shuttling-and-inter-register-entanglement-in-germanium/
+    summary: QuTech researchers demonstrated a shared-control germanium quantum shuttling link that transports
+      hole-spin qubits across separate registers using only four control lines. The system achieved a
+      1.4-micrometer transfer in about 105 nanosecon
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-12T03:18:21+00:00'
+    dupe_count: 0
+  - title: Princeton Researchers Replace Aluminum Oxide With Silicon Dioxide in Superconducting Josephson
+      Junctions, Reaching 3.4 ms Lifetimes
+    url: https://quantumcomputingreport.com/princeton-researchers-replace-aluminum-oxide-with-silicon-dioxide-in-superconducting-josephson-junctions-reaching-3-4-ms-lifetimes/
+    summary: Researchers at Princeton have developed superconducting transmon qubits using silicon dioxide
+      instead of aluminum oxide for Josephson junction barriers. This innovation yields 30 times lower
+      surface dielectric loss and significantly reduced
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-12T01:59:37+00:00'
+    dupe_count: 0
+  - title: Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme
+    url: https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/
+    summary: Insider Brief Alice & Bob has been selected to join Phase 2 of PROQCIMA, France’s national
+      programme to develop a sovereign fault-tolerant quantum computer. The company is one of three candidates
+      advancing to the programme’s competition pha
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-11T19:30:52+00:00'
+    dupe_count: 0
+  - title: Infleqtion Founder Dana Anderson Elected to National Academy of Inventors
+    url: https://thequantuminsider.com/2026/12/11/infleqtion-founder-dana-anderson-national-academy-inventors/
+    summary: Insider Brief The National Academy of Inventors has elected Infleqtion founder and chief
+      science officer Dr. Dana Anderson to its 2026 Class of Fellows. Anderson was recognised for patented
+      inventions, including a compact chamber design for
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-11T15:04:32+00:00'
+    dupe_count: 0
+  - title: Study Offers Estimates on When Linked Quantum Processors Could Match a Single Machine
+    url: https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine/
+    summary: Insider Brief IonQ researchers estimate that 19 linked trapped-ion processors could complete
+      certain quantum simulations as quickly as a single processor using the same underlying design. The
+      modeled system had 418 logical qubits and matche
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-11T12:59:35+00:00'
+    dupe_count: 0
+  - title: EigenOrbit Researchers Develop Tunable Measurement Protocol for Quantum Reservoir Computing
+    url: https://thequantuminsider.com/2026/12/11/eigenorbit-tunable-measurement-protocol-quantum-reservoir-computing/
+    summary: Insider Brief EigenOrbit researchers have introduced a tunable measurement protocol for online
+      quantum reservoir computing that adjusts measurement back-action to improve how quantum reservoirs
+      retain information. In simulations, the tilted
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-11T12:51:03+00:00'
+    dupe_count: 0
+  - title: SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027
+    url: https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/
+    summary: Insider Brief SEALSQ expects FY2026 revenue of at least $28.5 million, representing 56% growth
+      over its audited FY2025 revenue of $18.3 million. The company forecasts FY2027 revenue of $45 million
+      to $55 million, with a target of $50 millio
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-11T12:05:16+00:00'
+    dupe_count: 0
+  - title: QuiX Quantum Selected for EuroHPC Quantum Grand Challenge
+    url: https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/
+    summary: Insider Brief QuiX Quantum has been selected for Phase 1 of the EuroHPC Joint Undertaking’s
+      Quantum Grand Challenge, which aims to assess and support European quantum companies moving towards
+      industrial-scale systems. The Dutch photonic qua
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-11T11:52:47+00:00'
+    dupe_count: 0
+  - title: IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration
+    url: https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/
+    summary: Insider Brief IonQ and Honeywell Aerospace have signed a new memorandum of understanding
+      (MoU) to advance quantum navigation technology for aircraft operating in GPS-denied environments.
+      The collaboration builds on earlier work involving qu
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-11T11:18:35+00:00'
+    dupe_count: 0
+  - title: Google.org Provides $3 Million for Illinois Quantum and Technology Workforce Training
+    url: https://thequantuminsider.com/2026/12/11/google-org-3-million-illinois-quantum-technology-workforce-training/
+    summary: Insider Brief Google.org is providing $3 million over two years to support Illinois’ Quantum
+      Built in Illinois Talent (QBIT) initiative, which aims to reach more than 18,800 students, educators
+      and workers. The statewide programme will expa
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-11T11:11:31+00:00'
+    dupe_count: 0
+  - title: NSF Launches $33 Million Quantum+X Research Challenge
+    url: https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/
+    summary: 'Insider Brief The U.S. National Science Foundation (NSF) has launched the $33 million Quantum+X
+      Grand Research Challenge, a three-year prize competition to develop quantum algorithms and applications
+      for practical use. The competition will '
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-11T10:53:56+00:00'
+    dupe_count: 0
   - title: 'That’s Hot (And Mobile): Magnetic Dopants Help Hot Electrons Travel Farther in Quantum Dot
       Solids'
     url: https://thequantuminsider.com/2026/12/11/thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-travel-farther-in-quantum-dot-solids/
@@ -181,181 +353,6 @@ tiles:
     source: The Quantum Insider
     weight: 1
     published_at: '2026-12-11T09:09:49+00:00'
-    dupe_count: 0
-  - title: Scarring beyond periodic orbits in quasiperiodically driven many-body systems
-    url: https://arxiv.org/abs/2612.15668
-    summary: 'arXiv:2612.15668v1 Announce Type: new Abstract: Quantum scars are commonly tied to eigenstates
-      and to periodic orbits. We ask whether either is required. To answer it, we study a chaotic, quasiperiodically
-      driven spin chain, which has no ei'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Speed limits for coherent quantum learning
-    url: https://arxiv.org/abs/2612.15679
-    summary: 'arXiv:2612.15679v1 Announce Type: new Abstract: Coherent quantum learning trains a parameterized
-      quantum model by letting a register of parameters evolve under a Hamiltonian whose potential encodes
-      the loss. We ask how fast such a register '
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Programmable non-Hermitian relaxation in unitary circuits
-    url: https://arxiv.org/abs/2612.15682
-    summary: 'arXiv:2612.15682v1 Announce Type: new Abstract: We construct fermionic unitary circuits
-      with programmable non-Hermitian relaxation in physical correlations. We combine coherent hopping
-      with phase gates of random sign to obtain an exact clos'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Quantum Channel Simulation With Unreliable Resources
-    url: https://arxiv.org/abs/2612.15748
-    summary: 'arXiv:2612.15748v1 Announce Type: new Abstract: We study the quantum reverse Shannon problem
-      with unreliable resources. In the conventional setting, quantum channel simulation relies on noiseless
-      quantum communication and pre-shared entangl'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Performant Generative AI with Quantum Priors
-    url: https://arxiv.org/abs/2612.15807
-    summary: 'arXiv:2612.15807v1 Announce Type: new Abstract: Quantum systems can represent complex, multimodal
-      probability distributions, making them promising candidates for use as priors in generative models.
-      Among current quantum computing platforms,'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Quantum simulation of the $\mathbb{Z}_3$ chiral clock model with globally driven Rydberg atom
-      arrays
-    url: https://arxiv.org/abs/2612.15889
-    summary: 'arXiv:2612.15889v1 Announce Type: new Abstract: The $\mathbb{Z}_3$ chiral clock model is
-      the minimal lattice model that hosts parafermion edge modes, the interacting $\mathbb{Z}_n$ generalization
-      of Majorana modes. We show how a globally dr'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Optimal regulation of quantum gate fidelity with linear-quadratic-Gaussian control
-    url: https://arxiv.org/abs/2612.15901
-    summary: 'arXiv:2612.15901v1 Announce Type: new Abstract: We introduce and experimentally demonstrate
-      an optimal control strategy to regulate quantum gate fidelity over long time periods in the presence
-      of controllable drift. In the small-coherent-er'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Phantom-Vertex QAOA
-    url: https://arxiv.org/abs/2612.15906
-    summary: 'arXiv:2612.15906v1 Announce Type: new Abstract: We introduce Phantom-Vertex QAOA (PV-QAOA),
-      a QAOA variant that augments the phase separator with one auxiliary vertex and weighted couplings
-      to an original problem instance while evaluating s'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: 'The single-particle coherence witness in networks: exact classical bound and product-branch
-      hierarchy'
-    url: https://arxiv.org/abs/2612.15921
-    summary: 'arXiv:2612.15921v1 Announce Type: new Abstract: In a recent Letter [Phys. Rev. Lett. 133,
-      230201 (2024)], Bibak, Del Santo, and Daki\''c introduced a nonlinear witness $C_n$ of quantum coherence
-      in an $n$-party network of independent single-'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps
-    url: https://arxiv.org/abs/2612.15922
-    summary: 'arXiv:2612.15922v1 Announce Type: new Abstract: Open quantum systems govern dissipation,
-      relaxation, and nonequilibrium transport, making their simulations a key computational primitive
-      in quantum computing. Although quantum processors avoi'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: 'QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams'
-    url: https://arxiv.org/abs/2612.15933
-    summary: 'arXiv:2612.15933v1 Announce Type: new Abstract: Application-oriented quantum benchmarking
-      increasingly centers on Hamiltonians rather than hardware metrics, but a Hamiltonian alone is not
-      a benchmark: it must be mapped, swept across a param'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Quantum computation of $NN$ scattering in 1+1D \`a la RESOs
-    url: https://arxiv.org/abs/2612.15940
-    summary: 'arXiv:2612.15940v1 Announce Type: new Abstract: We present a detailed account of the first
-      implementation of real-time estimators for scattering observables (RESOs) on quantum hardware, whose
-      results were previously presented in Ref. arXiv:'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions
-    url: https://arxiv.org/abs/2612.15947
-    summary: 'arXiv:2612.15947v1 Announce Type: new Abstract: Calibration-based noisy simulators are a
-      common way to predict how a circuit will run on quantum hardware. We test that prediction on two
-      IBM Heron processors and IQM Garnet, running twelve ci'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Ultrafast wireless charging and high ergotropy in Maxwell fish-eye quantum batteries
-    url: https://arxiv.org/abs/2612.15948
-    summary: 'arXiv:2612.15948v1 Announce Type: new Abstract: We propose and theoretically demonstrate
-      a novel quantum battery designed to achieve ultrafast wireless charging and high ergotropy. The
-      system integrates a charger and a battery with a two-di'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Kibble-Zurek Scaling at Phase Transitions That Preserve Multipartite Entanglement
-    url: https://arxiv.org/abs/2612.15959
-    summary: 'arXiv:2612.15959v1 Announce Type: new Abstract: In quantum error correction, logical information
-      is encoded across qubits, and repeated syndrome measurements track errors over time. A quantum-disordered
-      state can carry entanglement even whe'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Reservoir-Dependent Gibbs Thermalization and Liouvillian Spectral Analysis of a Two-Atom System
-    url: https://arxiv.org/abs/2612.15969
-    summary: 'arXiv:2612.15969v1 Announce Type: new Abstract: Gibbs thermalization is not universally
-      guaranteed in open quantum systems, even when the system is coupled to a thermal reservoir. Here,
-      we investigate how the system-reservoir coupling confi'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Complementarity relations and nonlocal advantages of Kirkwood-Dirac nonclassicality in high-dimensional
-      systems
-    url: https://arxiv.org/abs/2612.16013
-    summary: 'arXiv:2612.16013v1 Announce Type: new Abstract: The Kirkwood-Dirac (KD) nonclassicality
-      of quantum states serves as a valuable resource in quantum information processing. We first establish
-      a state-dependent complementarity bound for the $\'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Benchmarking Quantum Algorithms for the Burgers' Equation based on the Lattice Boltzmann Method
-      and the Cole-Hopf Linearization
-    url: https://arxiv.org/abs/2612.16047
-    summary: 'arXiv:2612.16047v1 Announce Type: new Abstract: Quantum computing for solving partial differential
-      equations at utility scale, either independently or as an assist to classical solvers, is an emerging
-      field whose utility has not yet been fu'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 0
-  - title: Practical Streaming Decoding of Surface Codes on a Single CPU
-    url: https://arxiv.org/abs/2612.16049
-    summary: 'arXiv:2612.16049v1 Announce Type: new Abstract: When a gate depends on a logical measurement,
-      the controller must wait for the decoded outcome. We study this delay for two streaming decoders
-      built on the Beyond Blossom matching engine. Exac'
-    source: arXiv quant-ph
-    weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
     dupe_count: 0
 - id: ai-and-llms
   title: AI & LLMs
@@ -368,7 +365,7 @@ tiles:
       of forecasting models varies across weathe'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
+    published_at: '2026-12-12T05:00:00+00:00'
     dupe_count: 0
   - title: 'MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search'
     url: https://arxiv.org/abs/2612.17347
@@ -377,7 +374,7 @@ tiles:
       multimodal deep research systems still exhibit s'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
+    published_at: '2026-12-12T05:00:00+00:00'
     dupe_count: 0
   - title: Agentic Skill Attribution via Causal Graph Discovery
     url: https://arxiv.org/abs/2612.15898
@@ -386,7 +383,7 @@ tiles:
       as a modular way to store procedural knowledge. These '
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
+    published_at: '2026-12-12T05:00:00+00:00'
     dupe_count: 0
   - title: 'From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee
       for Stably Exceeding Experts in Agentic GraphRAG'
@@ -396,7 +393,7 @@ tiles:
       and education, and no sampling parameter ca'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
+    published_at: '2026-12-12T05:00:00+00:00'
     dupe_count: 0
   - title: 'EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of
       Web Agents'
@@ -406,8 +403,8 @@ tiles:
       We introduce EvidenceQuest, a benchmark of 120 Brazili'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 1
+    published_at: '2026-12-12T05:00:00+00:00'
+    dupe_count: 0
   - title: 'From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data
       Agents'
     url: https://arxiv.org/abs/2612.16865
@@ -416,7 +413,7 @@ tiles:
       These workloads often contain queries that share '
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
+    published_at: '2026-12-12T05:00:00+00:00'
     dupe_count: 0
   - title: 'StackEvolve: Autonomous Optimization of AI Systems with Coding Agents'
     url: https://arxiv.org/abs/2612.16914
@@ -425,8 +422,8 @@ tiles:
       single-run benchmarks are noisy, and faster patche'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 1
+    published_at: '2026-12-12T05:00:00+00:00'
+    dupe_count: 0
   - title: Reliability Must Be A Protocol-Level Requirement of the Agentic Web
     url: https://arxiv.org/abs/2612.16953
     summary: 'arXiv:2612.16953v1 Announce Type: new Abstract: Reliability is a core but currently unsatisfied
@@ -434,8 +431,8 @@ tiles:
       APIs such as MCP and A2A. Prevailing '
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 2
+    published_at: '2026-12-12T05:00:00+00:00'
+    dupe_count: 0
   - title: 'RSIGames-Play: A Receipt-Grounded Framework for Cross-Episode Game Learning, Execution Contracts,
       and Reproducibility Boundaries'
     url: https://arxiv.org/abs/2612.17004
@@ -444,8 +441,8 @@ tiles:
       happened when the game actually did something el'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 1
+    published_at: '2026-12-12T05:00:00+00:00'
+    dupe_count: 0
   - title: 'RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence
       Boundaries'
     url: https://arxiv.org/abs/2612.17023
@@ -454,8 +451,8 @@ tiles:
       can be traced to an episode, a version, and a '
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 1
+    published_at: '2026-12-12T05:00:00+00:00'
+    dupe_count: 0
   - title: 'Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?'
     url: https://arxiv.org/abs/2612.17333
     summary: 'arXiv:2612.17333v1 Announce Type: new Abstract: AI systems are becoming increasingly capable
@@ -463,7 +460,7 @@ tiles:
       capability. However, most existing benchmarks'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
+    published_at: '2026-12-12T05:00:00+00:00'
     dupe_count: 0
   - title: Portable Units of Knowledge for Framework-Free Scientific Agent Systems
     url: https://arxiv.org/abs/2612.15769
@@ -472,7 +469,7 @@ tiles:
       capabilities (tools, workflow knowledge, procedures'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
+    published_at: '2026-12-12T05:00:00+00:00'
     dupe_count: 0
   - title: 'Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation'
     url: https://arxiv.org/abs/2612.15895
@@ -481,8 +478,8 @@ tiles:
       over reference baselines. We argue that these spee'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 1
+    published_at: '2026-12-12T05:00:00+00:00'
+    dupe_count: 0
   - title: 'Heads-Up Agentic Interactions: Opportunities and Challenges'
     url: https://arxiv.org/abs/2612.16150
     summary: 'arXiv:2612.16150v1 Announce Type: cross Abstract: Large language models are moving from
@@ -490,7 +487,7 @@ tiles:
       periods. Building on recent work that decomposes human-A'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
+    published_at: '2026-12-12T05:00:00+00:00'
     dupe_count: 0
   - title: Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in
       FinTech Data Governance
@@ -500,7 +497,7 @@ tiles:
       is also adopted in high-stakes Financial Risk Complian'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
+    published_at: '2026-12-12T05:00:00+00:00'
     dupe_count: 0
   - title: Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving
     url: https://arxiv.org/abs/2612.16206
@@ -509,7 +506,7 @@ tiles:
       lever for reducing time-to-first-token (TTFT). Ser'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
+    published_at: '2026-12-12T05:00:00+00:00'
     dupe_count: 0
   - title: Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter
     url: https://arxiv.org/abs/2612.16433
@@ -518,8 +515,8 @@ tiles:
       so scores cannot tell when costly screenshots bea'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 1
+    published_at: '2026-12-12T05:00:00+00:00'
+    dupe_count: 0
   - title: 'PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery'
     url: https://arxiv.org/abs/2612.16566
     summary: 'arXiv:2612.16566v1 Announce Type: cross Abstract: Converting real monocular videos into
@@ -527,7 +524,7 @@ tiles:
       AI. The task is challenging, requiring the estimatio'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
+    published_at: '2026-12-12T05:00:00+00:00'
     dupe_count: 0
   - title: 'Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse
       Attention'
@@ -537,8 +534,8 @@ tiles:
       extending prior turns, forcing training updates'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
-    dupe_count: 1
+    published_at: '2026-12-12T05:00:00+00:00'
+    dupe_count: 0
   - title: 'DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation'
     url: https://arxiv.org/abs/2612.17071
     summary: 'arXiv:2612.17071v1 Announce Type: cross Abstract: Controllable video generation synthesizes
@@ -546,11 +543,20 @@ tiles:
       However, traffic events and participant behavior re'
     source: arXiv cs.AI
     weight: 2
-    published_at: '2026-12-11T05:00:00+00:00'
+    published_at: '2026-12-12T05:00:00+00:00'
     dupe_count: 0
 - id: claude-and-anthropic
   title: Claude & Anthropic
   items:
+  - title: v1.0.298
+    url: https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298
+    summary: 'What''s Changed Other changes Add an approvals policy by @mhegazy in #2155 Stop only if
+      config can''t be restored safely from the base branch by @mhegazy in #2139 Check flag values in
+      gh.sh by @mhegazy in #2156 Build prompt text from GitHub''s'
+    source: Claude Code Action Releases
+    weight: 1
+    published_at: '2026-12-12T02:23:19+00:00'
+    dupe_count: 0
   - title: Add a pull request review crew quickstart (#578)
     url: https://github.com/anthropics/claude-quickstarts/commit/e8af19b80b483eb805b54e1559a3498a32006535
     summary: 'Add a pull request review crew quickstart (#578) Co-authored-by: omeedmariani <274383615+omeedmariani@users.noreply.github.com>'
@@ -593,6 +599,32 @@ tiles:
     source: Claude Code Releases
     weight: 1
     published_at: '2026-12-03T00:17:36+00:00'
+    dupe_count: 0
+  - title: Claude Code GitHub Action v1.0
+    url: https://github.com/anthropics/claude-code-action/releases/tag/v1
+    summary: 🎉 Claude Code GitHub Action v1.0 - Now Generally Available! We're excited to announce the
+      v1.0 release of Claude Code GitHub Action! This major release brings significant improvements in
+      simplicity, flexibility, and power to AI-assisted dev
+    source: Claude Code Action Releases
+    weight: 1
+    published_at: '2026-12-12T02:23:32+00:00'
+    dupe_count: 0
+  - title: v1.0.297
+    url: https://github.com/anthropics/claude-code-action/releases/tag/v1.0.297
+    summary: 'What''s Changed Other changes chore: bump Claude Code to 2.1.345 by @qing-ant in #2159 Full
+      Changelog : v1.0.296...v1.0.297'
+    source: Claude Code Action Releases
+    weight: 1
+    published_at: '2026-12-11T21:38:51+00:00'
+    dupe_count: 0
+  - title: v2.1.346
+    url: https://github.com/anthropics/claude-code/releases/tag/v2.1.346
+    summary: 'What''s changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands
+      can clone or create git repositories inside your project Added a warning to claude plugin uninstall
+      and /plugin when a plugin''s saved options or sec'
+    source: Claude Code Releases
+    weight: 1
+    published_at: '2026-12-11T19:54:56+00:00'
     dupe_count: 0
   - title: v2.1.345
     url: https://github.com/anthropics/claude-code/releases/tag/v2.1.345
@@ -682,40 +714,4 @@ tiles:
     source: Anthropic Cookbook Commits
     weight: 1
     published_at: '2026-12-09T16:30:25+00:00'
-    dupe_count: 0
-  - title: google-cloud-sdk-v1.1.5
-    url: https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5
-    summary: 'Bug Fixes client: raise APIConnectionError when a Google token request loses its connection
-      A request to Google for an access token used to raise google-auth-library''s GaxiosError when its
-      connection dropped. It now raises APIConnectionErro'
-    source: Anthropic SDK (TypeScript) Releases
-    weight: 1
-    published_at: '2026-12-07T18:38:11+00:00'
-    dupe_count: 0
-  - title: sdk-v1.18.0
-    url: https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0
-    summary: 'Features api: add plugin_id to organization skills analytics api: add policy attestations
-      and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta
-      value by default and has the same fields as the gen'
-    source: Anthropic SDK (TypeScript) Releases
-    weight: 1
-    published_at: '2026-12-07T18:38:07+00:00'
-    dupe_count: 0
-  - title: v2.19.0
-    url: https://github.com/anthropics/anthropic-sdk-go/releases/tag/v2.19.0
-    summary: 'Features api: add plugin_id to organization skills analytics api: add policy attestations
-      and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta
-      value by default and has the same fields as the gen'
-    source: Anthropic SDK (Go) Releases
-    weight: 1
-    published_at: '2026-12-07T18:36:42+00:00'
-    dupe_count: 1
-  - title: Claude Code GitHub Action v1.0
-    url: https://github.com/anthropics/claude-code-action/releases/tag/v1
-    summary: 🎉 Claude Code GitHub Action v1.0 - Now Generally Available! We're excited to announce the
-      v1.0 release of Claude Code GitHub Action! This major release brings significant improvements in
-      simplicity, flexibility, and power to AI-assisted dev
-    source: Claude Code Action Releases
-    weight: 1
-    published_at: '2026-12-05T23:25:41+00:00'
     dupe_count: 0
