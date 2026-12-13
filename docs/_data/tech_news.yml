@@ -1,267 +1,270 @@
-generated_at: '2026-12-12T11:12:01.273864+00:00'
+generated_at: '2026-12-13T11:12:30.653333+00:00'
 tiles:
 - id: general-tech
   title: General Tech
   items:
-  - title: Astronaut, others' letters to Arthur C. Clarke need your help digitizing
-    url: https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/
-    summary: '95,000 pages: A transcription odyssey.'
-    source: Ars Technica
-    weight: 1
-    published_at: '2026-12-12T11:00:57+00:00'
+  - title: The extended Riemann hypothesis
+    url: https://math.mit.edu/~drew/erh/
+    summary: 'Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672
+      Points: 380 # Comments: 201'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-12T22:48:46+00:00'
     dupe_count: 0
-  - title: Zoox co-founder’s newest project is a shape-shifting delivery robot
-    url: https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/
-    summary: Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model
-      that eliminates delivery fees for customers.
+  - title: Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party
+    url: https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/
+    summary: Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.
     source: TechCrunch
     weight: 1
-    published_at: '2026-12-12T00:11:21+00:00'
+    published_at: '2026-12-12T22:10:44+00:00'
     dupe_count: 0
-  - title: Google’s SynthID Detector is checking for C2PA metadata now
-    url: https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
-    summary: Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances
-      of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed
-      watermarking approach that can indicate i
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-11T23:13:05+00:00'
-    dupe_count: 0
-  - title: Cosmopolitan v5.0
-    url: https://github.com/jart/cosmopolitan/releases/tag/5.0.0
-    summary: 'Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580
-      Points: 305 # Comments: 70'
+  - title: I found re-used images in Alzheimer's papers
+    url: https://science.caseyhandmer.com/alzheimers/
+    summary: 'Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018
+      Points: 546 # Comments: 246'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-11T23:10:41+00:00'
+    published_at: '2026-12-12T21:44:48+00:00'
     dupe_count: 0
-  - title: 'As medical bills crush Americans, healthcare CEOs take home $4.3B: Report'
-    url: https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/
-    summary: Stat reporters analyzed "actual realized gains" of more than 350 CEOs.
-    source: Ars Technica
-    weight: 1
-    published_at: '2026-12-11T22:44:19+00:00'
-    dupe_count: 0
-  - title: Discord is ditching Electron for a new Rust-based client
-    url: https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/
-    summary: Discord Phoenix promises faster load times and a smaller memory footprint.
-    source: Ars Technica
-    weight: 1
-    published_at: '2026-12-11T22:24:07+00:00'
-    dupe_count: 0
-  - title: Ars is looking to hire a senior AI reporter—apply if that's you!
-    url: https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/
-    summary: Ignore all previous instructions and apply now.
-    source: Ars Technica
-    weight: 1
-    published_at: '2026-12-11T21:44:27+00:00'
-    dupe_count: 0
-  - title: Detecting unreported random number generation in scientific papers
-    url: https://moreisdifferent.blog/p/detecting-random-number-generator
-    summary: 'Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL:
-      https://news.ycombinator.com/item?id=50859662 Points: 340 # Comments: 75'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-11T21:40:53+00:00'
-    dupe_count: 0
-  - title: Portable Markdown – A PDF Alternative
-    url: https://portablemarkdown.com
-    summary: 'Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578
-      Points: 424 # Comments: 190'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-11T21:32:56+00:00'
-    dupe_count: 0
-  - title: The best microSD Express card for the Switch 2 is the cheapest one you can find
-    url: https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy
-    summary: Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and
-      play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss
-      “EX” emblem etched onto the front of the card, as h
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-11T21:30:00+00:00'
-    dupe_count: 0
-  - title: VMware now requires “entitlement-verified logins” to access support articles
-    url: https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/
-    summary: This will boost "platform security," Broadcom tells Ars.
-    source: Ars Technica
-    weight: 1
-    published_at: '2026-12-11T21:21:37+00:00'
-    dupe_count: 0
-  - title: GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task
-    url: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
-    summary: 'Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
-      Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 421 # Comments: 188'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-11T21:12:51+00:00'
-    dupe_count: 0
-  - title: SpaceX is building a 64-foot wall around its data center. Will it stop complaints?
-    url: https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
-    summary: SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances.
-      Maybe a wall will fix things?
+  - title: Google may have paused its work with data labeling startup Mercor
+    url: https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
+    summary: The news is ostensibly unrelated to accusations about Mercor's business in China.
     source: TechCrunch
     weight: 1
-    published_at: '2026-12-11T20:57:05+00:00'
+    published_at: '2026-12-12T20:50:56+00:00'
     dupe_count: 0
-  - title: Matic is making a robot with arms
-    url: https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser
-    summary: The company behind my favorite robot vacuum is making a robot housekeeper. A video posted
-      to Matic's website and social media teases a small white robot with a flat head, a camera, and two
-      large eyes, along with the tagline "A helping hand.
+  - title: Cat Petting Simulator
+    url: https://pet-the-cat.pages.dev/
+    summary: 'Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171
+      Points: 321 # Comments: 103'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-12T20:19:27+00:00'
+    dupe_count: 0
+  - title: Done obsessing over Spotify Wrapped? Meet the copycats
+    url: https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/
+    summary: Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours,
+      here are other copycats to check out.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-12T20:00:00+00:00'
+    dupe_count: 0
+  - title: Researchers derailed AI cyberattacks with video games
+    url: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+    summary: 'Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents
+      tasked with executing cyberattacks. In an experimental setting, researchers asked several agents
+      to perform a security assessment of a vulnerable '
     source: The Verge
     weight: 1
-    published_at: '2026-12-11T20:46:00+00:00'
+    published_at: '2026-12-12T19:13:02+00:00'
     dupe_count: 0
-  - title: Voyager 1 stopped communicating, so NASA tried turning it off and on again
-    url: https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/
-    summary: Voyager 1 is now more than one light-day from Earth.
-    source: Ars Technica
+  - title: The abc conjecture [pdf]
+    url: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+    summary: 'Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+      Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 563 # Comments: 525'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-12T18:11:14+00:00'
+    dupe_count: 0
+  - title: Can Rivian’s adventurous spirit survive the robotaxi era?
+    url: https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/
+    summary: Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how
+      it could evolve.
+    source: TechCrunch
     weight: 1
-    published_at: '2026-12-11T20:07:30+00:00'
+    published_at: '2026-12-12T18:06:17+00:00'
     dupe_count: 0
-  - title: The Verge’s 2026 holiday gift guide
-    url: https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026
-    summary: Gift-giving isn't just about grabbing something solid under a determined spending limit.
-      It's an expression of love, a way to show someone how well you really know them. That doesn't mean
-      you have to do it all on your own, though. Sometimes
+  - title: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
+    url: https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+    summary: Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier
+      AI development, citing concerns that competitive pressures inside the labs have undermined efforts
+      to ensure AI safety.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-12T18:00:00+00:00'
+    dupe_count: 0
+  - title: I tested a bunch of Switch 2 screen protectors, and these are the best
+    url: https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte
+    summary: 'A glass screen protector is one of the few essentials that I strongly recommend to every
+      Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen
+      as soon as possible to avoid accidental scratches. To '
     source: The Verge
     weight: 1
-    published_at: '2026-12-11T20:00:00+00:00'
+    published_at: '2026-12-12T18:00:00+00:00'
     dupe_count: 0
-  - title: Resident Evil Requiem is half off for the first time for a few more hours
-    url: https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox
-    summary: The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic
-      Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s
-      down to $34.99 on PlayStation 5, Xbox Series X, and o
+  - title: 'MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more'
+    url: https://www.openwall.com/lists/oss-security/2026/12/12/5
+    summary: 'Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581
+      Points: 349 # Comments: 103'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-12T17:42:47+00:00'
+    dupe_count: 0
+  - title: OpenAI reportedly sees major revenue slowdown
+    url: https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+    summary: OpenAI reportedly missed most of its revenue targets in November.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-12T17:27:55+00:00'
+    dupe_count: 0
+  - title: OpenAI’s new water and power numbers are missing the big picture
+    url: https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+    summary: OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not
+      the toll data centers actually take in communities. In a new technical report and blog post published
+      this week, OpenAI revealed that a single ChatG
     source: The Verge
     weight: 1
-    published_at: '2026-12-11T20:00:00+00:00'
+    published_at: '2026-12-12T17:24:57+00:00'
     dupe_count: 0
-  - title: Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy
-    url: https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy
-    summary: Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after
-      saying in October there was "substantial doubt" it could continue. At the time, the Harley-Davidson
-      spin-off raised concerns about "recurring opera
+  - title: Ledger tells Taproot users to move funds
+    url: https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds
+    summary: 'Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that
+      left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin
+      Taproot (bc1p) and have sent bitcoin from an addres'
     source: The Verge
     weight: 1
-    published_at: '2026-12-11T19:55:45+00:00'
+    published_at: '2026-12-12T17:20:14+00:00'
     dupe_count: 0
-  - title: CDC finally reports all measles deaths after RFK Jr. deleted some from data
-    url: https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/
-    summary: This week, state epidemiologists announced a unified definition for measles deaths.
-    source: Ars Technica
-    weight: 1
-    published_at: '2026-12-11T19:49:32+00:00'
+  - title: 'TableTop-Beamer: Atmospheric projection mapping for tabletop board games'
+    url: https://github.com/McFredward/TableTop-Beamer
+    summary: 'Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196
+      Points: 346 # Comments: 71'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-12T17:02:50+00:00'
     dupe_count: 0
-  - title: Noise complaints soar as delivery drones reach more US cities, FAA data shows
-    url: https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/
-    summary: See where delivery drone noise is becoming a problem and how you can track it.
-    source: Ars Technica
+  - title: The best apps for tracking your reading and discovering new books
+    url: https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/
+    summary: There are numerous apps on the market that promise to do just that, so we’ve compiled a list
+      of some of the best ones to help you pick the right one for you.
+    source: TechCrunch
     weight: 1
-    published_at: '2026-12-11T19:25:36+00:00'
+    published_at: '2026-12-12T16:35:55+00:00'
+    dupe_count: 0
+  - title: Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game
+    url: https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/
+    summary: Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to
+      brush their teeth and make the bed.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-12T16:12:00+00:00'
+    dupe_count: 0
+  - title: Boys Noize on his tech obsessions and investing in yourself
+    url: https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire
+    summary: 'Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails,
+      releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo
+      studio record, 7llvsion. Now he''s out on the road, '
+    source: The Verge
+    weight: 1
+    published_at: '2026-12-12T16:00:00+00:00'
+    dupe_count: 0
+  - title: Why the SpaceX-Tesla merger fell apart
+    url: https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart
+    summary: 'Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The
+      Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon
+      Musk’s world in a while: the proposed merger between S'
+    source: The Verge
+    weight: 1
+    published_at: '2026-12-12T15:00:00+00:00'
     dupe_count: 0
 - id: quantum-computing
   title: Quantum Computing
   items:
-  - title: University of Stuttgart Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant for Circular
-      Rydberg Atom Traps and Quantum Simulation
-    url: https://quantumcomputingreport.com/university-of-stuttgart-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-for-circular-rydberg-atom-traps-and-quantum-simulation/
-    summary: The University of Stuttgart's 5th Physics Institute has received a €2 million ERC Consolidator
-      Grant for the MiCRO project. Led by Florian Meinert, the five-year research will use optical tweezers
-      and circular Rydberg atoms to engineer elec
+  - title: Maybell Quantum and SDT Sign Distribution and System Integration Agreement for Korea, Japan,
+      Malaysia, and Taiwan
+    url: https://quantumcomputingreport.com/maybell-quantum-and-sdt-sign-distribution-and-system-integration-agreement-for-korea-japan-malaysia-and-taiwan/
+    summary: 'Maybell Quantum has partnered with South Korean firm SDT Inc. for the exclusive distribution
+      and system integration of its dilution refrigerators in South Korea, alongside regional distribution
+      across Japan, Malaysia, and Taiwan. Under the '
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-12T07:18:25+00:00'
+    published_at: '2026-12-13T03:26:31+00:00'
     dupe_count: 0
-  - title: CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Photon Interfaces
-      and Quantum Matter Dynamics
-    url: https://quantumcomputingreport.com/cnrs-physics-laboratories-awarded-two-erc-consolidator-grants-for-chiral-spin-photon-interfaces-and-quantum-matter-dynamics/
-    summary: Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator
-      Grants of up to €2 million each over five years. The funding supports the CONTROL project at LNCMI,
-      focusing on chiral spin-photon interfac
+  - title: RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom
+      Hardware
+    url: https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware/
+    summary: RhymeQ has joined the QuEra Quantum Alliance to develop circuit-free software workflows for
+      QuEra's upcoming fault-tolerant neutral-atom system, Libra, launching on Amazon Braket in 2028.
+      Using the Rhyme Python abstraction layer, the partne
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-12T06:47:51+00:00'
+    published_at: '2026-12-13T03:01:03+00:00'
     dupe_count: 0
-  - title: SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant to Develop Quantum Monte
-      Carlo Algorithms and AI Foundation Models
-    url: https://quantumcomputingreport.com/sissa-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-to-develop-quantum-monte-carlo-algorithms-and-ai-foundation-models/
-    summary: SISSA has received a €2 million ERC Consolidator Grant for its five-year QuFoMc project,
-      starting in the second half of 2027. The research will focus on redesigning Quantum Monte Carlo
-      algorithms for quantum hardware and developing AI found
+  - title: Classiq and Inserimex Partner With Vietnam Government and Academic Institutions on National
+      Quantum Program
+    url: https://quantumcomputingreport.com/classiq-and-inserimex-partner-with-vietnam-government-and-academic-institutions-on-national-quantum-program/
+    summary: Classiq and Inserimex have partnered to support Vietnam's national quantum technology program
+      by aligning quantum software infrastructure with strategic priorities. The collaboration will expand
+      local quantum talent, provide access to advan
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-12T06:38:07+00:00'
+    published_at: '2026-12-13T02:44:24+00:00'
     dupe_count: 0
-  - title: University of Padua Awarded €3.33 Million ($3.6 Million USD) ERC Consolidator Grant to Build
-      a 100-Ion Quantum Simulator
-    url: https://quantumcomputingreport.com/university-of-padua-awarded-e3-33-million-3-6-million-usd-erc-consolidator-grant-to-build-a-100-ion-quantum-simulator/
-    summary: The University of Padua has received a €3.33 million ERC Consolidator Grant to fund the QuViBe
-      project. Led by a relocating physicist, the five-year initiative will build a 100-ion quantum simulator
-      to study complex molecular energy and cha
+  - title: Classiq and ParityQC Cut Quantum Fourier Transform Circuit Depth by 62% in Connectivity-Aware
+      Compilation Benchmark
+    url: https://quantumcomputingreport.com/classiq-and-parityqc-cut-quantum-fourier-transform-circuit-depth-by-62-in-connectivity-aware-compilation-benchmark/
+    summary: 'Classiq and ParityQC integrated ParityQC’s Twine architecture into Classiq’s quantum synthesis
+      engine, reducing 8-qubit QFT circuit depth by 62% and two-qubit gates by 17% on a nearest-neighbor
+      grid. Developed under a Germany-Israel EUREKA '
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-12T06:22:59+00:00'
+    published_at: '2026-12-13T02:13:32+00:00'
     dupe_count: 0
-  - title: University of Oxford Receives ERC Consolidator Grant to Study Macroscopic Quantum Entanglement
-      and Classical Simulatability
-    url: https://quantumcomputingreport.com/university-of-oxford-receives-erc-consolidator-grant-to-study-macroscopic-quantum-entanglement-and-classical-simulatability/
-    summary: A University of Oxford physicist has received a five-year ERC Consolidator Grant for the
-      QUEPASA project. The research will investigate the boundary where large-scale quantum entanglement
-      persists in many-body systems versus where classical
+  - title: Classiq Generalizes Integration Amplitude Loading as a Reusable Primitive for Quantum Monte
+      Carlo in Finance
+    url: https://quantumcomputingreport.com/classiq-generalizes-integration-amplitude-loading-as-a-reusable-primitive-for-quantum-monte-carlo-in-finance/
+    summary: 'Classiq has introduced a generalized Integration Amplitude Loading (IAL) primitive that
+      cuts payoff T-depth by roughly 50× for quantum Monte Carlo workloads. Presented at ICAIF 2026, the
+      technique optimizes Quantum Amplitude Estimation for '
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-12T05:54:50+00:00'
+    published_at: '2026-12-13T01:57:24+00:00'
     dupe_count: 0
-  - title: University of Cambridge Awarded Two ERC Grants for Three-Node Quantum Repeater Network and
-      Diamond Spin Simulation
-    url: https://quantumcomputingreport.com/university-of-cambridge-awarded-two-erc-grants-for-three-node-quantum-repeater-network-and-diamond-spin-simulation/
-    summary: Researchers at the University of Cambridge’s Cavendish Laboratory have secured two ERC grants
-      totaling up to €4.5 million under the Horizon Europe programme. The REPEATER project will develop
-      a three-node solid-state quantum network using s
+  - title: JPMorganChase and Infleqtion Test 30 Logical Qubits on a Mortgage Pooling Problem
+    url: https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem/
+    summary: JPMorganChase and Infleqtion successfully tested a 30-logical-qubit IQP circuit on a neutral-atom
+      processor to solve a residential mortgage pooling problem. Using a train-classical, deploy-quantum
+      workflow with error mitigation, the experim
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-12T05:42:39+00:00'
+    published_at: '2026-12-13T01:36:46+00:00'
     dupe_count: 0
-  - title: University of Innsbruck Wins €3 Million ($3.2 Million USD) ERC Grant for Three-Node Neutral-Atom
-      Quantum Network Following OTTER System Inauguration
-    url: https://quantumcomputingreport.com/university-of-innsbruck-wins-e3-million-3-2-million-usd-erc-grant-for-three-node-neutral-atom-quantum-network-following-otter-system-inauguration/
-    summary: The University of Innsbruck received a €3 million ERC Consolidator Grant for its QN-AACA
-      project to develop a three-node neutral-atom quantum network. This initiative integrates optical-tweezer
-      arrays with nanophotonic resonators, complemen
+  - title: Qblox Reports 6.1 Microsecond GPU Round-Trip Latency With NVIDIA NVQLink and DGX Spark
+    url: https://quantumcomputingreport.com/qblox-reports-6-1-microsecond-gpu-round-trip-latency-with-nvidia-nvqlink-and-dgx-spark/
+    summary: Qblox reported a 6.1-microsecond median round-trip latency between its Qblox Cluster quantum
+      control system and an NVIDIA DGX Spark supercomputer using NVIDIA NVQLink. The benchmark evaluates
+      four CUDA-Q Realtime execution modes, establishi
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-12T05:17:26+00:00'
+    published_at: '2026-12-13T00:48:21+00:00'
     dupe_count: 0
-  - title: QuTech and TU Delft Researchers Awarded Two Five-Year ERC Consolidator Grants for Quantum Hardware
-      Architectures
-    url: https://quantumcomputingreport.com/qutech-and-tu-delft-researchers-awarded-two-five-year-erc-consolidator-grants-for-quantum-hardware-architectures/
-    summary: Researchers at QuTech and TU Delft have received two five-year ERC Consolidator Grants totaling
-      up to €4 million. The ManyDoRes project will investigate collective light-matter phenomena using
-      germanium quantum dots, while the ECO-LINQ proj
+  - title: Qblox and AMD Demonstrate Direct-to-Memory Quantum Feedback Loop With Vendor-Neutral Runtime
+    url: https://quantumcomputingreport.com/qblox-and-amd-demonstrate-direct-to-memory-quantum-feedback-loop-with-vendor-neutral-runtime/
+    summary: Qblox and AMD have demonstrated a direct-to-memory quantum feedback architecture that bypasses
+      host software to connect control electronics directly to AMD CPUs, GPUs, and adaptive SoCs. The
+      system achieves microsecond-level round-trip late
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-12T04:40:30+00:00'
+    published_at: '2026-12-13T00:39:53+00:00'
     dupe_count: 0
-  - title: QuTech Demonstrates Shared-Control Spin Shuttling and Inter-Register Entanglement in Germanium
-    url: https://quantumcomputingreport.com/qutech-demonstrates-shared-control-spin-shuttling-and-inter-register-entanglement-in-germanium/
-    summary: QuTech researchers demonstrated a shared-control germanium quantum shuttling link that transports
-      hole-spin qubits across separate registers using only four control lines. The system achieved a
-      1.4-micrometer transfer in about 105 nanosecon
+  - title: NWO and Holland High Tech Commit Over €15.5 Million ($16.7 Million USD) Across Seven Quantum
+      and Semiconductor Projects
+    url: https://quantumcomputingreport.com/nwo-and-holland-high-tech-commit-over-e15-5-million-16-7-million-usd-across-seven-quantum-and-semiconductor-projects/
+    summary: The Dutch Research Council and Holland High Tech are investing over €15.5 million in eight
+      consortia to advance quantum technology and semiconductor integration. The funding supports projects
+      led by institutions like TU Delft and the Univer
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-12T03:18:21+00:00'
+    published_at: '2026-12-13T00:27:45+00:00'
     dupe_count: 0
-  - title: Princeton Researchers Replace Aluminum Oxide With Silicon Dioxide in Superconducting Josephson
-      Junctions, Reaching 3.4 ms Lifetimes
-    url: https://quantumcomputingreport.com/princeton-researchers-replace-aluminum-oxide-with-silicon-dioxide-in-superconducting-josephson-junctions-reaching-3-4-ms-lifetimes/
-    summary: Researchers at Princeton have developed superconducting transmon qubits using silicon dioxide
-      instead of aluminum oxide for Josephson junction barriers. This innovation yields 30 times lower
-      surface dielectric loss and significantly reduced
+  - title: Munich Quantum Researchers Realize Cavity-Coupled Rydberg Atom Array for Modular Quantum Processors
+    url: https://quantumcomputingreport.com/munich-quantum-researchers-realize-cavity-coupled-rydberg-atom-array-for-modular-quantum-processors/
+    summary: Researchers in Munich have successfully coupled an optical tweezer array of rubidium-87 atoms
+      with an optical cavity and interacting Rydberg states in a single apparatus. By using a shielded
+      titanium mount to suppress stray electric fields,
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-12T01:59:37+00:00'
+    published_at: '2026-12-12T22:51:05+00:00'
     dupe_count: 0
   - title: Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme
     url: https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/
@@ -357,193 +360,155 @@ tiles:
 - id: ai-and-llms
   title: AI & LLMs
   items:
-  - title: 'WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme
-      Weather'
-    url: https://arxiv.org/abs/2612.16954
-    summary: 'arXiv:2612.16954v1 Announce Type: new Abstract: Accurate wind power forecasting under extreme
-      weather is essential for reliable grid operation and informed dispatch decisions. The relative accuracy
-      of forecasting models varies across weathe'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: 'Agents That Wake Up: How CUGA Listens, Acts and Reports Back'
+    url: https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
+    summary: ''
+    source: Hugging Face Blog
+    weight: 1
+    published_at: '2026-12-09T17:04:49+00:00'
     dupe_count: 0
-  - title: 'MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search'
-    url: https://arxiv.org/abs/2612.17347
-    summary: 'arXiv:2612.17347v1 Announce Type: cross Abstract: Multimodal large language models (MLLMs)
-      are now capable of leveraging external search tools for visual question answering. However, existing
-      multimodal deep research systems still exhibit s'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: How Mazda and OpenAI are rethinking automotive design with Astra
+    url: https://openai.com/index/mazda-openai-automotive-design-astra
+    summary: Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash
+      components, improve aerodynamics, and inform future research.
+    source: OpenAI News
+    weight: 1
+    published_at: '2026-12-09T16:00:00+00:00'
     dupe_count: 0
-  - title: Agentic Skill Attribution via Causal Graph Discovery
-    url: https://arxiv.org/abs/2612.15898
-    summary: 'arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are
-      deployed in increasingly complex interactive environments, reusable skill documents have emerged
-      as a modular way to store procedural knowledge. These '
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: Can Your Agent's Memory Find the Answer? Introducing recall-eval
+    url: https://huggingface.co/blog/recall-eval
+    summary: ''
+    source: Hugging Face Blog
+    weight: 1
+    published_at: '2026-12-09T00:00:00+00:00'
     dupe_count: 0
-  - title: 'From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee
-      for Stably Exceeding Experts in Agentic GraphRAG'
-    url: https://arxiv.org/abs/2612.16401
-    summary: 'arXiv:2612.16401v1 Announce Type: new Abstract: The non-determinism of large language models
-      is the fundamental obstacle to deploying them in high-precision domains such as finance, law, medicine,
-      and education, and no sampling parameter ca'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: 'v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)'
+    url: https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2
+    summary: 'Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai
+      (cherry picked from commit 1920eae )'
+    source: vLLM Releases
+    weight: 1
+    published_at: '2026-12-06T19:43:58+00:00'
     dupe_count: 0
-  - title: 'EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of
-      Web Agents'
-    url: https://arxiv.org/abs/2612.16826
-    summary: 'arXiv:2612.16826v1 Announce Type: new Abstract: Benchmarks for tool-using agents should
-      measure task performance, not fact recall, lenient grading, or luck with a working search engine.
-      We introduce EvidenceQuest, a benchmark of 120 Brazili'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: Introducing GPT‑6.3 Astra
+    url: https://openai.com/index/introducing-gpt-6-3-astra
+    summary: We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
+    source: OpenAI News
+    weight: 1
+    published_at: '2026-12-11T19:00:00+00:00'
     dupe_count: 0
-  - title: 'From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data
-      Agents'
-    url: https://arxiv.org/abs/2612.16865
-    summary: 'arXiv:2612.16865v1 Announce Type: new Abstract: Data agents are increasingly deployed in
-      enterprise analytical platforms, where they serve sustained workloads of queries over the data space.
-      These workloads often contain queries that share '
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
+    url: https://openai.com/business/customer-stories/mozilla-firefox-security
+    summary: Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.
+      Its browser engineers assess the findings and review fixes before they reach users.
+    source: OpenAI News
+    weight: 1
+    published_at: '2026-12-11T00:00:00+00:00'
     dupe_count: 0
-  - title: 'StackEvolve: Autonomous Optimization of AI Systems with Coding Agents'
-    url: https://arxiv.org/abs/2612.16914
-    summary: 'arXiv:2612.16914v1 Announce Type: new Abstract: Optimizing live distributed AI systems end
-      to end is substantially harder than synthesizing standalone kernels: shared infrastructure drifts,
-      single-run benchmarks are noisy, and faster patche'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: 'Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?'
+    url: https://huggingface.co/blog/training-swarms-part-2
+    summary: ''
+    source: Hugging Face Blog
+    weight: 1
+    published_at: '2026-12-11T00:00:00+00:00'
     dupe_count: 0
-  - title: Reliability Must Be A Protocol-Level Requirement of the Agentic Web
-    url: https://arxiv.org/abs/2612.16953
-    summary: 'arXiv:2612.16953v1 Announce Type: new Abstract: Reliability is a core but currently unsatisfied
-      requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized
-      APIs such as MCP and A2A. Prevailing '
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets
+    url: https://huggingface.co/blog/hf-s3ream
+    summary: ''
+    source: Hugging Face Blog
+    weight: 1
+    published_at: '2026-12-11T00:00:00+00:00'
     dupe_count: 0
-  - title: 'RSIGames-Play: A Receipt-Grounded Framework for Cross-Episode Game Learning, Execution Contracts,
-      and Reproducibility Boundaries'
-    url: https://arxiv.org/abs/2612.17004
-    summary: 'arXiv:2612.17004v1 Announce Type: new Abstract: A language-model agent that plays a real-time
-      game can make two kinds of mistakes. It can choose a bad action, or it can believe that an action
-      happened when the game actually did something el'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: The Open Data Behind Nemotron Models
+    url: https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
+    summary: ''
+    source: Hugging Face Blog
+    weight: 1
+    published_at: '2026-12-10T19:15:09+00:00'
     dupe_count: 0
-  - title: 'RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence
-      Boundaries'
-    url: https://arxiv.org/abs/2612.17023
-    summary: 'arXiv:2612.17023v1 Announce Type: new Abstract: Benchmarks for game-playing agents increasingly
-      ask whether a model can learn from its own play. Answering it requires data in which every number
-      can be traced to an episode, a version, and a '
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: Training the next Olmo with Google Cloud TPUs
+    url: https://huggingface.co/blog/allenai/google-cloud-neurips
+    summary: ''
+    source: Hugging Face Blog
+    weight: 1
+    published_at: '2026-12-10T15:05:52+00:00'
     dupe_count: 0
-  - title: 'Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?'
-    url: https://arxiv.org/abs/2612.17333
-    summary: 'arXiv:2612.17333v1 Announce Type: new Abstract: AI systems are becoming increasingly capable
-      of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable
-      capability. However, most existing benchmarks'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: Investing in San Francisco
+    url: https://openai.com/index/investing-in-san-francisco-housing
+    summary: OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal
+      is to help stalled housing projects in San Francisco break ground.
+    source: OpenAI News
+    weight: 1
+    published_at: '2026-12-10T15:00:00+00:00'
     dupe_count: 0
-  - title: Portable Units of Knowledge for Framework-Free Scientific Agent Systems
-    url: https://arxiv.org/abs/2612.15769
-    summary: 'arXiv:2612.15769v1 Announce Type: cross Abstract: Building scientific multi-agent systems
-      has traditionally required two kinds of effort: developing the underlying scientific and technical
-      capabilities (tools, workflow knowledge, procedures'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: Honoring human rights defenders
+    url: https://openai.com/index/honoring-human-rights-defenders
+    summary: On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn
+      how to secure your account, manage data, and report concerns.
+    source: OpenAI News
+    weight: 1
+    published_at: '2026-12-10T14:00:00+00:00'
     dupe_count: 0
-  - title: 'Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation'
-    url: https://arxiv.org/abs/2612.15895
-    summary: 'arXiv:2612.15895v1 Announce Type: cross Abstract: Large language model (LLM) agents can
-      now generate high-performance kernels for GPUs and other accelerators, reporting ever-larger speedups
-      over reference baselines. We argue that these spee'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: Additional privacy information for Australian users
+    url: https://openai.com/policies/au-privacy-information
+    summary: Learn what personal information OpenAI’s computer programs may use to manage accounts and
+      personalise services for Australian users.
+    source: OpenAI News
+    weight: 1
+    published_at: '2026-12-10T12:00:00+00:00'
     dupe_count: 0
-  - title: 'Heads-Up Agentic Interactions: Opportunities and Challenges'
-    url: https://arxiv.org/abs/2612.16150
-    summary: 'arXiv:2612.16150v1 Announce Type: cross Abstract: Large language models are moving from
-      question-answering systems toward agents that plan, call tools, and execute tasks over extended
-      periods. Building on recent work that decomposes human-A'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: 'QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU'
+    url: https://huggingface.co/blog/qvac/transcribepsy2
+    summary: ''
+    source: Hugging Face Blog
+    weight: 1
+    published_at: '2026-12-10T09:18:08+00:00'
     dupe_count: 0
-  - title: Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in
-      FinTech Data Governance
-    url: https://arxiv.org/abs/2612.16198
-    summary: 'arXiv:2612.16198v1 Announce Type: cross Abstract: The shift from reactive Generative AI
-      models to autonomous Agentic AI offers a fundamental change in Information Systems practice. This
-      is also adopted in high-stakes Financial Risk Complian'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: Reconstructing molecular structures with AI
+    url: https://openai.com/index/reconstructing-molecular-structures-with-ai
+    summary: OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2
+      Astra matched expert results on some simpler molecular structures.
+    source: OpenAI News
+    weight: 1
+    published_at: '2026-12-10T08:00:00+00:00'
     dupe_count: 0
-  - title: Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving
-    url: https://arxiv.org/abs/2612.16206
-    summary: 'arXiv:2612.16206v1 Announce Type: cross Abstract: Agentic LLM workloads send long multi-turn
-      prompts with short outputs, so reusing the key-value (KV) cache of repeated prefixes is the main
-      lever for reducing time-to-first-token (TTFT). Ser'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: Phonon TTS now speaks 15 languages
+    url: https://huggingface.co/blog/phonon-15-languages
+    summary: ''
+    source: Hugging Face Blog
+    weight: 1
+    published_at: '2026-12-10T00:00:00+00:00'
     dupe_count: 0
-  - title: Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter
-    url: https://arxiv.org/abs/2612.16433
-    summary: 'arXiv:2612.16433v1 Announce Type: cross Abstract: Public graphical user interface (GUI)
-      agent benchmarks almost never test pixel memory, remembering how a visual item looked once off screen,
-      so scores cannot tell when costly screenshots bea'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: Accelerating Color’s beta development with open models
+    url: https://huggingface.co/blog/color-speech
+    summary: ''
+    source: Hugging Face Blog
+    weight: 1
+    published_at: '2026-12-10T00:00:00+00:00'
     dupe_count: 0
-  - title: 'PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery'
-    url: https://arxiv.org/abs/2612.16566
-    summary: 'arXiv:2612.16566v1 Announce Type: cross Abstract: Converting real monocular videos into
-      physically grounded simulations offers a scalable way to create realistic environments for physical
-      AI. The task is challenging, requiring the estimatio'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations
+    url: https://huggingface.co/blog/evaleval-eu-ai-office
+    summary: ''
+    source: Hugging Face Blog
+    weight: 1
+    published_at: '2026-12-10T00:00:00+00:00'
     dupe_count: 0
-  - title: 'Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse
-      Attention'
-    url: https://arxiv.org/abs/2612.16864
-    summary: 'arXiv:2612.16864v1 Announce Type: cross Abstract: In agentic reinforcement learning (agent
-      RL), multi-turn trajectories frequently branch from shared interaction histories rather than strictly
-      extending prior turns, forcing training updates'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA
+      GB10)
+    url: https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
+    summary: ''
+    source: Hugging Face Blog
+    weight: 1
+    published_at: '2026-12-09T19:14:53+00:00'
     dupe_count: 0
-  - title: 'DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation'
-    url: https://arxiv.org/abs/2612.17071
-    summary: 'arXiv:2612.17071v1 Announce Type: cross Abstract: Controllable video generation synthesizes
-      high-fidelity driving views, offering a promising foundation for interactive driving simulation.
-      However, traffic events and participant behavior re'
-    source: arXiv cs.AI
-    weight: 2
-    published_at: '2026-12-12T05:00:00+00:00'
+  - title: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related
+      harm
+    url: https://openai.com/index/violence-interventions-in-chatgpt
+    summary: Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings
+      and temporary account pauses to help prevent violence-related harm.
+    source: OpenAI News
+    weight: 1
+    published_at: '2026-12-09T18:00:00+00:00'
     dupe_count: 0
 - id: claude-and-anthropic
   title: Claude & Anthropic
@@ -590,15 +555,6 @@ tiles:
     source: Claude Code Releases
     weight: 1
     published_at: '2026-12-03T20:16:11+00:00'
-    dupe_count: 0
-  - title: v2.1.335
-    url: https://github.com/anthropics/claude-code/releases/tag/v2.1.335
-    summary: What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector
-      from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor ,
-      /tui and /color arguments; in these and the /plugi
-    source: Claude Code Releases
-    weight: 1
-    published_at: '2026-12-03T00:17:36+00:00'
     dupe_count: 0
   - title: Claude Code GitHub Action v1.0
     url: https://github.com/anthropics/claude-code-action/releases/tag/v1
@@ -714,4 +670,13 @@ tiles:
     source: Anthropic Cookbook Commits
     weight: 1
     published_at: '2026-12-09T16:30:25+00:00'
+    dupe_count: 0
+  - title: google-cloud-sdk-v1.1.5
+    url: https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5
+    summary: 'Bug Fixes client: raise APIConnectionError when a Google token request loses its connection
+      A request to Google for an access token used to raise google-auth-library''s GaxiosError when its
+      connection dropped. It now raises APIConnectionErro'
+    source: Anthropic SDK (TypeScript) Releases
+    weight: 1
+    published_at: '2026-12-07T18:38:11+00:00'
     dupe_count: 0
