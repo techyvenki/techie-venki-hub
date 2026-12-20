@@ -1,207 +1,275 @@
-generated_at: '2026-12-19T11:08:52.214531+00:00'
+generated_at: '2026-12-20T11:08:39.867506+00:00'
 tiles:
 - id: general-tech
   title: General Tech
   items:
-  - title: Cybersecurity leaders are not alright
-    url: https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/
-    summary: A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out
-      about their ability to defend against cybercriminal and government attackers. Some believe the worst
-      is yet to come.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-19T02:45:00+00:00'
-    dupe_count: 0
-  - title: Expanding our safeguards on AI research
-    url: https://www.anthropic.com/news/expanding-safeguards-ai-research
-    summary: 'Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL:
-      https://news.ycombinator.com/item?id=50960304 Points: 537 # Comments: 564'
+  - title: Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s
+    url: https://compute.cheap/models/deepseek-v4-1-flash
+    summary: 'Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876
+      Points: 423 # Comments: 185'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-19T01:45:19+00:00'
+    published_at: '2026-12-20T02:44:21+00:00'
     dupe_count: 0
-  - title: What Colossal didn’t say about its dire wolves
-    url: https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/
-    summary: The dire wolf story is coming apart.
+  - title: 'Claudnt: A chatbot that refuses every request'
+    url: https://www.daniellitt.com/research-preview/
+    summary: 'Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693
+      Points: 307 # Comments: 57'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-20T02:16:33+00:00'
+    dupe_count: 0
+  - title: Don't pay Claude API rates
+    url: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+    summary: 'Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL:
+      https://news.ycombinator.com/item?id=50971112 Points: 791 # Comments: 363'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-19T22:47:07+00:00'
+    dupe_count: 0
+  - title: 'Review: With Dune Part III, we have a sci-fi trilogy for the ages'
+    url: https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/
+    summary: The vibes are great. Just don't think too hard about the glaring inconsistencies in plot,
+      Paul Atreides's arc
+    source: Ars Technica
+    weight: 1
+    published_at: '2026-12-19T21:46:30+00:00'
+    dupe_count: 0
+  - title: Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban
+    url: https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/
+    summary: NYC passed a separate ban on December 12.
     source: TechCrunch
     weight: 1
-    published_at: '2026-12-19T01:10:18+00:00'
+    published_at: '2026-12-19T21:26:42+00:00'
     dupe_count: 0
-  - title: Linux app support fixes one of the Googlebooks’ biggest problems
-    url: https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
-    summary: 'Googlebooks finally have something they should have launched with: a full desktop version
-      of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited
-      to mobile browsers. The version of Chrome for Android '
+  - title: FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’
+    url: https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
+    summary: An air traffic controller with the Federal Aviation Administration said the “hasty integration”
+      of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-19T20:43:28+00:00'
+    dupe_count: 0
+  - title: Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
+    url: https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+    summary: Anthropic said, "We expect this approach to be unpopular."
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-19T20:05:57+00:00'
+    dupe_count: 0
+  - title: 'Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code'
+    url: https://news.ycombinator.com/item?id=50968353
+    summary: I'm a postdoc and work in biomedical research. Our group focuses on computational analysis
+      of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI
+      and OpenCode for most of my code for some time n
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-19T18:29:30+00:00'
+    dupe_count: 0
+  - title: The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free
+    url: https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/
+    summary: For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware
+      the allure of its app store.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-19T18:00:00+00:00'
+    dupe_count: 0
+  - title: These are our favorite on-sale gifts you can still grab ahead of Christmas
+    url: https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026
+    summary: With Christmas around the corner and Black Friday behind us, you might think you’ve missed
+      your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of
+      our favorite gifts are getting steep discounts right
     source: The Verge
     weight: 1
-    published_at: '2026-12-18T23:47:42+00:00'
+    published_at: '2026-12-19T18:00:00+00:00'
     dupe_count: 0
-  - title: a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse
-    url: https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
-    summary: Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him
-      about AI (and he has his list), cybersecurity doesn't scare him.
+  - title: The best gadgets to make traveling easier this holiday season
+    url: https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/
+    summary: Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but
+      having the right gadgets and accessories can make any journey more comfortable and convenient.
     source: TechCrunch
     weight: 1
-    published_at: '2026-12-18T23:43:27+00:00'
+    published_at: '2026-12-19T17:23:18+00:00'
     dupe_count: 0
-  - title: Chemists turn carbon dioxide from the air into recyclable plastic
-    url: https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/
-    summary: During recycling, the carbon dioxide gets captured into a mineral.
-    source: Ars Technica
-    weight: 1
-    published_at: '2026-12-18T23:23:02+00:00'
-    dupe_count: 0
-  - title: Three bugs in Anthropic's verified Rattle parser
-    url: https://modulovalue.com/blog/bugs-in-a-verified-parser/
-    summary: 'Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822
-      Points: 479 # Comments: 115'
+  - title: MIT + NO CLAUDE License (MITNC-1.0)
+    url: https://github.com/the-shop/mitnc
+    summary: 'Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598
+      Points: 1927 # Comments: 450'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-18T23:17:24+00:00'
+    published_at: '2026-12-19T16:14:51+00:00'
     dupe_count: 0
-  - title: ChatGPT’s Skydive voice control is now on Windows
-    url: https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
-    summary: OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week,
-      but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company
-      is also opening up Skydive access to more affor
+  - title: 1Password to stop using Linux devices after fake job interview led to breach
+    url: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662
+    summary: 'Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662
+      Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 380 # Comments: 347'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-19T15:15:45+00:00'
+    dupe_count: 0
+  - title: The Verge’s 2026 holiday gift guide for kids
+    url: https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026
+    summary: Buying a great gift for a friend or loved one can be tricky, but kids can be even harder.
+      Toy and game trends change far too often, and with so many age ranges and play styles to consider,
+      finding a holiday gift that will delight the little
     source: The Verge
     weight: 1
-    published_at: '2026-12-18T23:04:08+00:00'
+    published_at: '2026-12-19T15:00:00+00:00'
     dupe_count: 0
-  - title: PBS station learned “important lessons” after losing access to 50TB of data
-    url: https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/
-    summary: Nine PBS couldn't access the data after its cloud service provider ghosted it.
-    source: Ars Technica
-    weight: 1
-    published_at: '2026-12-18T22:55:08+00:00'
-    dupe_count: 0
-  - title: FTC and DOJ say that reverse acquihires need to go through antitrust review
-    url: https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
-    summary: Deals where one company acquires both talent and technology from another have become common
-      for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission
-      (FTC) and the Department of Justice (DOJ) is
+  - title: The year AI got better, and the backlash got worse
+    url: https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
+    summary: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where
+      we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the
+      year AI went from chatbots to agents, when the models
     source: The Verge
     weight: 1
-    published_at: '2026-12-18T22:37:33+00:00'
+    published_at: '2026-12-19T15:00:00+00:00'
     dupe_count: 0
-  - title: Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates
-    url: https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/
-    summary: In venture, one great fund rarely guarantees the next, and breaking up with a manager is
-      a lot harder than it sounds.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-18T22:30:13+00:00'
-    dupe_count: 0
-  - title: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension
-    url: https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
-    summary: The digital rights group also introduced a free browser extension that removes AI-generated
-      summaries from Google and Bing.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-18T22:19:44+00:00'
-    dupe_count: 0
-  - title: Mom sues Google, says Gemini urged teen daughter to run away
-    url: https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
-    summary: 'Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”'
-    source: Ars Technica
-    weight: 1
-    published_at: '2026-12-18T21:59:31+00:00'
-    dupe_count: 0
-  - title: GTA VI Now Playable at 30 FPS on Linux
-    url: https://portwatch-vi.xyz/
-    summary: 'Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790
-      Points: 452 # Comments: 409'
+  - title: What code looks like when you're blind
+    url: https://quin.fyi/posts/what-code-looks-like.html
+    summary: 'Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110
+      Points: 376 # Comments: 42'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-18T21:47:17+00:00'
+    published_at: '2026-12-19T14:10:05+00:00'
     dupe_count: 0
-  - title: Muse Glimmer 1.5
-    url: https://dev.meta.ai/models/muse-glimmer
-    summary: 'https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517
-      Points: 561 # Comments: 176'
+  - title: Anthropic is becoming one of the greatest threats to scientific freedom
+    url: https://twitter.com/mark_k/status/2134189805395120497
+    summary: 'See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083
+      Points: 2476 # Comments: 834'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-18T21:24:54+00:00'
+    published_at: '2026-12-19T14:06:24+00:00'
     dupe_count: 0
-  - title: Here's the roadmap for Starship's first flight from Florida's Space Coast
-    url: https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/
-    summary: Fueling tests, engine integration, static fires, and another transoceanic shipment await.
-    source: Ars Technica
+  - title: Of course AI can’t make GTA VI
+    url: https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
+    summary: The biggest and most influential piece of culture from this year is notable in large part
+      because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game
+      ever in the US, is a huge technical achievement, bu
+    source: The Verge
     weight: 1
-    published_at: '2026-12-18T21:06:44+00:00'
+    published_at: '2026-12-19T14:00:00+00:00'
     dupe_count: 0
-  - title: New versions of CockroachDB are going to be closed source
-    url: https://www.cockroachlabs.com/blog/source-code-protection/
-    summary: 'Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123
-      Points: 362 # Comments: 220'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-18T20:50:26+00:00'
-    dupe_count: 0
-  - title: State Department takes systems offline amid cybersecurity investigation
-    url: https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/
-    summary: The shutdown comes amid active exploitation of a critical Windows flaw.
-    source: Ars Technica
+  - title: It sure looks like LG tried to cheat on TV benchmarks earlier this year
+    url: https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware
+    summary: 'A video from product test site Rtings this week found something suspicious buried in the
+      firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances
+      of Rtings'' name alongside references to its measur'
+    source: The Verge
     weight: 1
-    published_at: '2026-12-18T20:48:59+00:00'
+    published_at: '2026-12-19T14:00:00+00:00'
     dupe_count: 0
-  - title: Anthropic wants to pace AI development. Wall Street is betting on acceleration.
-    url: https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
-    summary: Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety
-      researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful
-      AI models.
-    source: TechCrunch
+  - title: Our favorite Installer things of 2026
+    url: https://www.theverge.com/tech/1059462/best-things-installer-2026
+    summary: Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in
+      the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at
+      the Installer homepage.) This week, I've been readin
+    source: The Verge
     weight: 1
-    published_at: '2026-12-18T20:48:26+00:00'
-    dupe_count: 0
-  - title: 'Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)'
-    url: https://github.com/V3sr/chonk.cpp
-    summary: 'Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530
-      Points: 315 # Comments: 94'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-18T19:57:18+00:00'
+    published_at: '2026-12-19T13:00:00+00:00'
     dupe_count: 0
 - id: quantum-computing
   title: Quantum Computing
   items:
-  - title: PhiWorks Raises $2 Million Pre-Seed Round to Commercialize Rottnest Quantum Kernel
-    url: https://quantumcomputingreport.com/phiworks-raises-2-million-pre-seed-round-to-commercialize-rottnest-quantum-kernel/
-    summary: PhiWorks, a spin-out from the Centre for Quantum Software and Information at the University
-      of Technology Sydney (UTS), has closed a $2 million USD pre-seed funding round led by Ground State
-      Ventures (formerly QDNL Participations). The comp
+  - title: Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citing AI-Driven
+      Cryptographic Threats
+    url: https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/
+    summary: Microsoft has announced a major acceleration of its post-quantum cryptography (PQC) transition
+      timeline, moving its target date for migrating critical products and services to hybrid cryptography
+      from 2029 to the end of 2027. The decision i
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-19T01:36:43+00:00'
+    published_at: '2026-12-19T19:46:39+00:00'
     dupe_count: 0
-  - title: Elevate Quantum and Quantum Machines Establish Open Testbed Pairing 27-Qubit IBM Quantum Falcon
-      Chip with Third-Party Control
-    url: https://quantumcomputingreport.com/elevate-quantum-and-quantum-machines-establish-open-testbed-pairing-27-qubit-ibm-quantum-falcon-chip-with-third-party-control/
-    summary: Elevate Quantum and Quantum Machines are establishing an open quantum hardware testbed in
-      Albuquerque, New Mexico, utilizing a 27-qubit IBM Quantum Falcon processor integrated with Quantum
-      Machines control electronics. They will be taking a
+  - title: 'Who’s News: Strategic Appointments at Equal1, NVision, eleQtron, UBC Blusson QMI, QuSecure,
+      and Zapata Quantum'
+    url: https://quantumcomputingreport.com/whos-news-strategic-appointments-at-equal1-nvision-eleqtron-ubc-blusson-qmi-qusecure-and-zapata-quantum/
+    summary: Recent strategic appointments in the quantum technology sector include Kelyn Brannon as CFO
+      at Equal1, Dr. Marko Lončar joining NVision's Scientific Advisory Board, and eleQtron establishing
+      its inaugural SAB with prominent quantum research
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-19T00:21:22+00:00'
-    dupe_count: 1
-  - title: Atom Computing Opens Toronto Research and Development Office for Quantum Photonics
-    url: https://quantumcomputingreport.com/atom-computing-opens-toronto-research-and-development-office-for-quantum-photonics/
-    summary: Atom Computing, a Boulder, Colorado-based developer of neutral-atom quantum computers, is
-      opening a new research and development office in Toronto, Ontario. The facility expands the company's
-      international operations and is designated to ad
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-12-18T22:35:01+00:00'
+    published_at: '2026-12-19T17:22:44+00:00'
     dupe_count: 0
-  - title: Silicon Quantum Computing and Maybell Quantum Partner on Modular Cryogenic Infrastructure for
-      2027 Sydney Deployment
-    url: https://quantumcomputingreport.com/silicon-quantum-computing-and-maybell-quantum-partner-on-modular-cryogenic-infrastructure-for-2027-sydney-deployment/
-    summary: Silicon Quantum Computing (SQC) has entered into a multi-year agreement with Maybell Quantum
-      to deploy the ColdCloud cryogenic cooling platform at SQC's facility in Sydney, Australia, in 2027.
-      The infrastructure deployment supports SQC's st
+  - title: KPMG and TRENDONE Publish “Quantum Action is now” Financial Services Study Mapping PQC Compliance
+      and Hybrid Pilot Benchmarks
+    url: https://quantumcomputingreport.com/kpmg-and-trendone-publish-quantum-action-is-now-financial-services-study-mapping-pqc-compliance-and-hybrid-pilot-benchmarks/
+    summary: KPMG and TRENDONE’s 2026 study reveals that only 4% of European financial firms have a quantum
+      strategy, despite upcoming EU mandates requiring PQC migration by 2030 and 2035. The report highlights
+      emerging hybrid classical-quantum applicat
     source: Quantum Computing Report
     weight: 1
-    published_at: '2026-12-18T21:33:13+00:00'
+    published_at: '2026-12-19T16:40:59+00:00'
+    dupe_count: 0
+  - title: Forschungszentrum Jülich and NTT Discover Chiral-Anomaly Transport Signatures in CMOS-Compatible
+      Group-IV Semiconductor
+    url: https://quantumcomputingreport.com/forschungszentrum-julich-and-ntt-discover-chiral-anomaly-transport-signatures-in-cmos-compatible-group-iv-semiconductor/
+    summary: Researchers from Forschungszentrum Jülich, NTT, and partner institutions demonstrated chiral-anomaly
+      transport signatures—including negative longitudinal magnetoresistance and a robust planar Hall
+      effect—in carbon-doped germanium-tin alloys
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-19T16:21:53+00:00'
+    dupe_count: 0
+  - title: Germany Commissions QUBE II Quantum Key Distribution CubeSat and Launches 2029 QUBE III Follow-On
+      Mission
+    url: https://quantumcomputingreport.com/germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launches-2029-qube-iii-follow-on-mission/
+    summary: Germany has commissioned the QUBE II quantum key distribution CubeSat at OHB System AG to
+      begin in-orbit optical key exchanges following its May 2026 launch. Additionally, funding has been
+      announced for the QUBE III follow-on mission, sched
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-19T16:10:51+00:00'
+    dupe_count: 0
+  - title: German Industry Association DIVQSec Publishes Position Paper Advocating Phased Hybrid PQC and
+      QKD Deployment
+    url: https://quantumcomputingreport.com/german-industry-association-divqsec-publishes-position-paper-advocating-phased-hybrid-pqc-and-qkd-deployment/
+    summary: The German Industry Association for Quantum Security (DIVQSec) has released a position paper
+      advocating a phased, hybrid deployment combining classical cryptography, post-quantum cryptography
+      (PQC), and quantum key distribution (QKD). The c
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-19T16:03:15+00:00'
+    dupe_count: 0
+  - title: Germany Launches €9.08 Million ($9.7 Million USD) OrQa Consortium to Accelerate Quantum Communication
+      Technology Transfer
+    url: https://quantumcomputingreport.com/germany-launches-e9-08-million-9-7-million-usd-orqa-consortium-to-accelerate-quantum-communication-technology-transfer/
+    summary: Germany has launched the €9.08 million OrQa consortium, a four-year initiative coordinated
+      by Fraunhofer IOF and PTB to accelerate the integration of quantum communication research into operational
+      networks. The 13-partner project focuses o
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-19T15:55:09+00:00'
+    dupe_count: 0
+  - title: Quantinuum’s Three Helios Preprints Signal Shift From 2D Benchmarking to 3D Physics and Adaptive
+      Execution
+    url: https://quantumcomputingreport.com/quantinuums-three-helios-preprints-signal-shift-from-2d-benchmarking-to-3d-physics-and-adaptive-execution/
+    summary: Quantinuum’s December 2026 preprints highlight breakthroughs on the 98-qubit Helios processor,
+      moving beyond 2D benchmarks to 3D physics and adaptive execution. Two studies use all-to-all connectivity
+      to simulate 3D spin ice and 3+1D lattic
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-19T15:44:38+00:00'
+    dupe_count: 0
+  - title: Moth Benchmarks Quantum-Powered Go Feature Layer Across Quantinuum’s Helios and IBM’s Nighthawk
+      r2
+    url: https://quantumcomputingreport.com/moth-benchmarks-quantum-powered-go-feature-layer-across-quantinuums-helios-and-ibms-nighthawk-r2/
+    summary: Moth has benchmarked its hybrid Go-playing system, MothGo, on Quantinuum’s Helios and IBM’s
+      Nighthawk r2 processors by integrating quantum-generated board-influence maps into a neural network.
+      While the system currently matches an amateur c
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-19T15:12:44+00:00'
+    dupe_count: 0
+  - title: Alice & Bob’s “Shor Cuts” Paper Trims Logical Qubits, Toffoli Gates, and Shots for Factoring
+      RSA-2048
+    url: https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048/
+    summary: Researchers from Alice & Bob and CISPA have released the "Shor Cuts" paper, significantly
+      reducing the logical qubits, Toffoli gates, and shots required to factor RSA-2048 using Shor's algorithm.
+      By optimizing classical pre-processing, quan
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-19T14:46:51+00:00'
     dupe_count: 0
   - title: EigenOrbit Reruns Quantum Resource Estimates for RSA-2048 and Lattice Attacks
     url: https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resource-estimates-rsa-2048-lattice-attacks/
@@ -212,34 +280,14 @@ tiles:
     weight: 1
     published_at: '2026-12-18T19:00:09+00:00'
     dupe_count: 0
-  - title: AFOSR and LPS Open FY2027 INQS Solicitation Targeting Up to Eight Novel Qubit Awards for Fault-Tolerant
-      Systems
-    url: https://quantumcomputingreport.com/afosr-and-lps-open-fy2027-inqs-solicitation-targeting-up-to-eight-novel-qubit-awards-for-fault-tolerant-systems/
-    summary: 'The AFOSR and LPS opened the FY2027 INQS solicitation to fund up to eight awards for non-incremental
-      qubit architectures supporting fault-tolerant quantum computing. The program features two tiers:
-      Level 1 provides up to $300,000 over two y'
-    source: Quantum Computing Report
+  - title: Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico
+    url: https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/
+    summary: Insider Brief Quantum Machines and Elevate Quantum are developing an open quantum testbed
+      in Albuquerque, New Mexico, combining a 27-qubit IBM Quantum Falcon chip with Quantum Machines‘
+      control electronics. The system will allow startups, r
+    source: The Quantum Insider
     weight: 1
-    published_at: '2026-12-18T17:13:10+00:00'
-    dupe_count: 0
-  - title: Zapata Quantum Launches Dynamic Q-Day Clock Modeling 2030 ECC and 2031 RSA-2048 Threat Horizons
-    url: https://quantumcomputingreport.com/zapata-quantum-launches-dynamic-q-day-clock-modeling-2030-ecc-and-2031-rsa-2048-threat-horizons/
-    summary: Zapata Quantum has launched a dynamic Q-Day Clock dashboard estimating that elliptic-curve
-      cryptography (secp256k1) and RSA-2048 could be broken by 2030 and 2031, respectively. Powered by
-      the Quantum Pilot platform, the tool continuously up
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-12-18T16:28:39+00:00'
-    dupe_count: 0
-  - title: Google Quantum AI and KTH Estimate Parallelized Quantum Fleet Could Cut secp256k1 On-Spend
-      Attack Time to 21 Seconds
-    url: https://quantumcomputingreport.com/google-quantum-ai-and-kth-estimate-parallelized-quantum-fleet-could-cut-secp256k1-on-spend-attack-time-to-21-seconds/
-    summary: Researchers from Google Quantum AI and KTH estimate that parallelizing Shor's algorithm across
-      a fleet of quantum computers could reduce the attack time on secp256k1 private keys to just 21 seconds.
-      This dramatic speedup significantly incre
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-12-18T16:21:06+00:00'
+    published_at: '2026-12-18T14:38:59+00:00'
     dupe_count: 0
   - title: Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring
     url: https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/
@@ -249,36 +297,6 @@ tiles:
     source: The Quantum Insider
     weight: 1
     published_at: '2026-12-18T14:15:00+00:00'
-    dupe_count: 0
-  - title: Sparrow Quantum Completes First Asian Hardware Installation at Singapore’s Centre for Quantum
-      Technologies
-    url: https://quantumcomputingreport.com/sparrow-quantum-completes-first-asian-hardware-installation-at-singapores-centre-for-quantum-technologies/
-    summary: 'Danish photonic developer Sparrow Quantum installed its first Asian hardware system at Singapore’s
-      Centre for Quantum Technologies, featuring an MoU for quantum communication research. The modular
-      platform uses the Sparrow Core chip inside '
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-12-18T13:03:29+00:00'
-    dupe_count: 0
-  - title: Sparrow Quantum to Lead DKK 79.75 Million ($11.4 Million USD) OPTIC Copenhagen Photonic Quantum
-      Test Centre
-    url: https://quantumcomputingreport.com/sparrow-quantum-to-lead-dkk-79-75-million-11-4-million-usd-optic-copenhagen-photonic-quantum-test-centre/
-    summary: Sparrow Quantum will lead a four-member consortium to establish OPTIC Copenhagen, a shared
-      photonic quantum testing and integration facility backed by $11.4 million USD. Scheduled to open
-      in 2029, the center aims to eliminate industry bottl
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-12-18T12:56:42+00:00'
-    dupe_count: 0
-  - title: Swiss Quantum Initiative Commits CHF 30 Million ($34.57 Million USD) Across Four National TRL-Enhancing
-      Quantum Platforms
-    url: https://quantumcomputingreport.com/swiss-quantum-initiative-commits-chf-30-million-34-57-million-usd-across-four-national-trl-enhancing-quantum-platforms/
-    summary: 'The Swiss Quantum Initiative is investing CHF 30 million across four public-private platforms
-      to accelerate quantum communication, computing, and sensing technologies toward industrial deployment
-      by 2029. These mission-driven projects pair '
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-12-18T12:42:07+00:00'
     dupe_count: 0
   - title: Scientists Demonstrate Quantum Spin Control Inside Living Human Cells at Room Temperature
     url: https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature/
@@ -386,14 +404,6 @@ tiles:
     weight: 1
     published_at: '2026-12-14T00:00:00+00:00'
     dupe_count: 0
-  - title: How Mazda and OpenAI are rethinking automotive design with Astra
-    url: https://openai.com/index/mazda-openai-automotive-design-astra
-    summary: Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash
-      components, improve aerodynamics, and inform future research.
-    source: OpenAI News
-    weight: 1
-    published_at: '2026-12-09T16:00:00+00:00'
-    dupe_count: 0
   - title: v0.36.0rc1
     url: https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1
     summary: '[CI/Build] Backport CUDA release runtime locks and torch backend sele…'
@@ -500,6 +510,13 @@ tiles:
     weight: 1
     published_at: '2026-12-17T00:00:00+00:00'
     dupe_count: 0
+  - title: Hugging Face Memo Series
+    url: https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
+    summary: ''
+    source: Hugging Face Blog
+    weight: 1
+    published_at: '2026-12-16T12:20:44+00:00'
+    dupe_count: 0
 - id: claude-and-anthropic
   title: Claude & Anthropic
   items:
@@ -562,13 +579,6 @@ tiles:
     source: Claude Code Action Releases
     weight: 1
     published_at: '2026-12-12T02:23:19+00:00'
-    dupe_count: 0
-  - title: Add a pull request review crew quickstart (#578)
-    url: https://github.com/anthropics/claude-quickstarts/commit/e8af19b80b483eb805b54e1559a3498a32006535
-    summary: 'Add a pull request review crew quickstart (#578) Co-authored-by: omeedmariani <274383615+omeedmariani@users.noreply.github.com>'
-    source: Anthropic Quickstarts Commits
-    weight: 1
-    published_at: '2026-12-09T16:30:55+00:00'
     dupe_count: 0
   - title: sdk-v1.23.0
     url: https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0
@@ -668,3 +678,11 @@ tiles:
     weight: 1
     published_at: '2026-12-16T16:42:17+00:00'
     dupe_count: 4
+  - title: 'docs: update PR review notebooks and require claude-agent-sdk 0.2.192…'
+    url: https://github.com/anthropics/claude-cookbooks/commit/6456e20168a6041444f863c702f8b742497b27a1
+    summary: 'docs: update PR review notebooks and require claude-agent-sdk 0.2.192 (#1022) Squash merge
+      of 2 commits'
+    source: Anthropic Cookbook Commits
+    weight: 1
+    published_at: '2026-12-15T18:39:55+00:00'
+    dupe_count: 0
