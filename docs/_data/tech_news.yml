@@ -1,8 +1,100 @@
-generated_at: '2026-12-26T11:08:50.795770+00:00'
+generated_at: '2026-12-27T11:10:46.161740+00:00'
 tiles:
 - id: general-tech
   title: General Tech
   items:
+  - title: North Korean crypto hacks are reportedly powered by AI and social engineering
+    url: https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
+    summary: vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this
+      fall, North Korean hackers had reportedly compromised the computers of at least five workers at
+      the crypto exchange.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-26T21:30:32+00:00'
+    dupe_count: 0
+  - title: It’s a tough time for influencers
+    url: https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/
+    summary: There’s been a sharp downturn in the financial prospects for most influencers.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-26T20:56:38+00:00'
+    dupe_count: 0
+  - title: Filling arbitrary shapes with non-overlapping procedural floral patterns
+    url: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/
+    summary: 'Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/
+      Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 337 # Comments: 27'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-26T20:01:22+00:00'
+    dupe_count: 0
+  - title: Study finds AI chatbots abandon safe medical advice when users push back
+    url: https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
+    summary: While AI chatbots can offer solid medical advice when first asked, they will often abandon
+      that advice in the face of user resistance, according to a new study.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-26T18:25:12+00:00'
+    dupe_count: 0
+  - title: Frontier AI arrives in laptop-sized open models approximately 11 months later
+    url: https://epoch.ai/data-insights/laptop-open-models-eci-gap
+    summary: 'Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875
+      Points: 1054 # Comments: 408'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-26T16:19:19+00:00'
+    dupe_count: 0
+  - title: The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup
+      Battlefield
+    url: https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/
+    summary: Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.
+      Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along
+      with a note on what makes them special.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-26T16:00:00+00:00'
+    dupe_count: 0
+  - title: The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield
+    url: https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/
+    summary: Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.
+      Here are the best startups in the food/agtech and clean energy categories.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-26T15:00:00+00:00'
+    dupe_count: 0
+  - title: 'The bitter lesson of biology: Compute doesn’t always win'
+    url: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology
+    summary: 'Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL:
+      https://news.ycombinator.com/item?id=51061657 Points: 402 # Comments: 408'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-26T14:51:39+00:00'
+    dupe_count: 0
+  - title: One company says Congress just gave it a green light for deep-sea mining
+    url: https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit
+    summary: The Trump administration just certified one company's plans to mine the deep sea, the latest
+      step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers
+      from other countries have criticized the Trump ad
+    source: The Verge
+    weight: 1
+    published_at: '2026-12-26T13:00:00+00:00'
+    dupe_count: 0
+  - title: Europe finally builds world-class EVs — but will Americans pay the price?
+    url: https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs
+    summary: Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the
+      real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the
+      road before you recharge, especially around town. I
+    source: The Verge
+    weight: 1
+    published_at: '2026-12-26T12:00:00+00:00'
+    dupe_count: 0
+  - title: Pill designed to remove radioactive metals well tolerated in first human trial
+    url: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial
+    summary: 'Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial
+      Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 327 # Comments: 76'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-26T00:31:37+00:00'
+    dupe_count: 0
   - title: A look back at the European unicorns of 2026
     url: https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/
     summary: 57 new unicorns were born out of Europe in 2026 — more than one a week.
@@ -19,71 +111,13 @@ tiles:
     weight: 1
     published_at: '2026-12-25T23:25:29+00:00'
     dupe_count: 0
-  - title: End of an Era
-    url: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era
-    summary: 'Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL:
-      https://news.ycombinator.com/item?id=51054158 Points: 463 # Comments: 411'
+  - title: 'Roughly Here: Finds where you are from network delay alone'
+    url: https://roughlyhere.com/
+    summary: 'Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815
+      Points: 311 # Comments: 131'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-25T21:29:57+00:00'
-    dupe_count: 0
-  - title: Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails
-    url: https://twitter.com/_sholtodouglas/status/2136543791209455758
-    summary: 'Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL:
-      https://news.ycombinator.com/item?id=51053188 Points: 388 # Comments: 247'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-25T19:58:31+00:00'
-    dupe_count: 0
-  - title: 'Ask HN: What fiction books have you been reading in 2026?'
-    url: https://news.ycombinator.com/item?id=51053147
-    summary: Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested
-      in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently
-      published novels, serious literary work
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-25T19:53:20+00:00'
-    dupe_count: 0
-  - title: Freenet 1.0
-    url: https://freenet.org/about/news/freenet-1-0/
-    summary: 'Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051
-      Points: 1158 # Comments: 394'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-25T18:01:56+00:00'
-    dupe_count: 0
-  - title: Inference Cooperative
-    url: https://docs.inference.coop/
-    summary: 'Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669
-      Points: 377 # Comments: 128'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-25T15:49:54+00:00'
-    dupe_count: 0
-  - title: 'Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?'
-    url: https://news.ycombinator.com/item?id=51050528
-    summary: 'Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section
-      10 says about my inputs and outputs: To improve the Services and conduct research (excluding model
-      training) Section 2 says: ...to train and improv'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-25T15:34:21+00:00'
-    dupe_count: 0
-  - title: Found a backdoor on my NixOS laptop
-    url: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793
-    summary: 'Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793
-      Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 606 # Comments: 475'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-25T14:59:10+00:00'
-    dupe_count: 0
-  - title: The Grug Brained Developer (2022)
-    url: https://grugbrain.dev/
-    summary: 'Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398
-      Points: 669 # Comments: 207'
-    source: Hacker News (300+ points)
-    weight: 2
-    published_at: '2026-12-25T13:35:44+00:00'
+    published_at: '2026-12-25T20:55:43+00:00'
     dupe_count: 0
   - title: I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good
     url: https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
@@ -136,41 +170,58 @@ tiles:
     weight: 1
     published_at: '2026-12-24T18:44:38+00:00'
     dupe_count: 0
-  - title: Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul
-    url: https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
-    summary: 'Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with
-      new software that it calls a "rebirth" for the poorly received hardware. OS3 - which it calls an
-      "agentic operating system" - arrives on the R1 having '
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-24T18:00:00+00:00'
-    dupe_count: 0
-  - title: Maven Pet tracks your dog’s vitals so you can chew them over with AI
-    url: https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/
-    summary: Maven Pet turns your pet's collar into a Fitbit with a chatbot.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-24T16:38:02+00:00'
-    dupe_count: 0
-  - title: Why tech made us feel insane this year
-    url: https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/
-    summary: The eccentricities of the tech industry are getting a little less amusing each year, especially
-      as AI becomes more ubiquitous offline.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-24T16:01:28+00:00'
-    dupe_count: 0
-  - title: Roblox to pay $75M to settle Texas child safety lawsuit
-    url: https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/
-    summary: Under the terms of the settlement, Roblox must implement changes to protect children from
-      sexual predators, inappropriate content, and other online harms.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-24T15:40:17+00:00'
-    dupe_count: 0
 - id: quantum-computing
   title: Quantum Computing
   items:
+  - title: Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and
+      Packaging Infrastructure
+    url: https://quantumcomputingreport.com/seoul-allocates-krw-63-1-billion-47-1m-through-2030-for-industrial-quantum-adoption-and-packaging-infrastructure/
+    summary: Seoul has announced a KRW 63.1 billion (~$47.1 million) quantum industry promotion plan through
+      2030 to drive industrial adoption, infrastructure development, and workforce training. Designated
+      as a national quantum computing cluster, the c
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-27T01:16:24+00:00'
+    dupe_count: 0
+  - title: Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati, Target 65
+      Qubits in Mid-2027
+    url: https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027/
+    summary: Srsti Quantum and SRMIST unveiled India's domestically developed 10-qubit superconducting
+      transmon processor in Amaravati, targeting 65 qubits by mid-2027 and 100 qubits by the end of 2027.
+      The Quantum Leap Day event also featured announcem
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-27T01:03:31+00:00'
+    dupe_count: 0
+  - title: USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration
+    url: https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration/
+    summary: The U.S.-China Economic and Security Review Commission's 2026 report urges Congress to mandate
+      and fund an accelerated, binding federal migration to post-quantum cryptography. Citing severe agency
+      readiness gaps and ongoing "Harvest Now, De
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-27T00:16:22+00:00'
+    dupe_count: 0
+  - title: Waseda, RIKEN, and NICT Couple Over 100 Individually Addressable Atoms to a Single Optical
+      Nanofiber
+    url: https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber/
+    summary: Researchers from Waseda University, RIKEN, and NICT have coupled an average of 155 individually
+      addressable cesium atoms to a single optical nanofiber using holographic optical tweezers. This
+      architecture achieves long trap lifetimes withou
+    source: Quantum Computing Report
+    weight: 1
+    published_at: '2026-12-26T23:53:06+00:00'
+    dupe_count: 0
+  - title: Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just
+      toys”?
+    url: https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/
+    summary: Insider brief Scott Pakin, a computer scientist at Los Alamos National Laboratory and chief
+      scientist on the Quantum Science Center’s leadership team, calls today’s quantum computers “interesting
+      toys” and “physics experiments” in the lates
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-26T13:04:10+00:00'
+    dupe_count: 0
   - title: TQI’s Top Quantum Research Stories of 2026
     url: https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/
     summary: 'Research is centered at the heart of the quantum industry. It’s not a complete exaggeration
@@ -276,26 +327,6 @@ tiles:
     weight: 1
     published_at: '2026-12-22T22:47:33+00:00'
     dupe_count: 0
-  - title: Podcast with Nicholas Sergeant, Vice President – General Manager Quantum Technology Solutions
-      at GlobalFoundries
-    url: https://quantumcomputingreport.com/podcast-with-nicholas-sergeant-vice-president-general-manager-quantum-technology-solutions-at-globalfoundries/
-    summary: Nicholas Sergeant explains what changes when quantum hardware moves from 4-, 6- and 8-inch
-      lab lines into a 300-millimeter foundry. He argues that the main gain is reliability and performance
-      as qubit counts grow, with lower prices coming a
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-12-22T22:10:20+00:00'
-    dupe_count: 0
-  - title: Infleqtion to Acquire Rydberg Technologies and Its Berlin Photonics Affiliate to Scale Quantum
-      RF Sensing
-    url: https://quantumcomputingreport.com/infleqtion-to-acquire-rydberg-technologies-and-its-berlin-photonics-affiliate-to-scale-quantum-rf-sensing/
-    summary: Infleqtion has agreed to acquire Rydberg Technologies and its German affiliate, Rydberg Photonics,
-      to scale neutral-atom quantum radio-frequency sensing for commercial and national security markets.
-      The deal integrates Rydberg's precision R
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-12-22T22:09:22+00:00'
-    dupe_count: 1
   - title: From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum
       Ambitions
     url: https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions/
@@ -305,6 +336,15 @@ tiles:
     source: The Quantum Insider
     weight: 1
     published_at: '2026-12-22T13:28:47+00:00'
+    dupe_count: 0
+  - title: Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing
+    url: https://thequantuminsider.com/2026/12/22/infleqtion-agrees-acquire-rydberg-technologies/
+    summary: Insider Brief Infleqtion has signed a definitive agreement to acquire Rydberg Technologies
+      and its Berlin-based affiliate, Rydberg Photonics, to expand its quantum RF sensing capabilities.
+      The proposed acquisition combines the companies’ Ry
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-22T13:21:19+00:00'
     dupe_count: 0
   - title: Aalto University Secures €16.5 Million for Quantum and Space Research
     url: https://thequantuminsider.com/2026/12/22/aalto-university-16-5-million-quantum-space-research/
@@ -323,35 +363,6 @@ tiles:
     source: The Quantum Insider
     weight: 1
     published_at: '2026-12-22T12:55:10+00:00'
-    dupe_count: 0
-  - title: TQI’s 5 Most-Read Quantum Security Stories of 2026
-    url: https://thequantuminsider.com/2026/12/22/tqis-5-most-read-quantum-security-stories-of-2026/
-    summary: As artificial intelligence and quantum computing matured in 2026, cryptography was — by no
-      means an exaggeration and perhaps an understatement — one of the biggest topics in the quantum industry
-      and unquestionably the biggest story in the q
-    source: The Quantum Insider
-    weight: 1
-    published_at: '2026-12-22T12:43:40+00:00'
-    dupe_count: 0
-  - title: U.S. Department of Energy FY 2027 Open Solicitation Funds Quantum Routing, Materials, Bioimaging,
-      and Nuclear Physics QIS
-    url: https://quantumcomputingreport.com/u-s-department-of-energy-fy-2027-open-solicitation-funds-quantum-routing-materials-bioimaging-and-nuclear-physics-qis/
-    summary: The U.S. Department of Energy's FY 2027 Open Solicitation allocates approximately $400 million
-      across six core program offices to fund research in Quantum Information Science, including quantum
-      routing, materials, bioimaging, and nuclear ph
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-12-22T00:05:26+00:00'
-    dupe_count: 0
-  - title: IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit
-      Processor
-    url: https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor/
-    summary: 'The IBM Silicon Spin Qubit Team demonstrated multi-round quantum error correction across
-      three codes on an 18-qubit silicon processor using a cryoCMOS controller. By mitigating spin-state
-      leakage with reset-if-leaked units, they stabilized '
-    source: Quantum Computing Report
-    weight: 1
-    published_at: '2026-12-21T23:32:32+00:00'
     dupe_count: 0
 - id: ai-and-llms
   title: AI & LLMs
@@ -515,15 +526,6 @@ tiles:
 - id: claude-and-anthropic
   title: Claude & Anthropic
   items:
-  - title: v2.1.349
-    url: https://github.com/anthropics/claude-code/releases/tag/v2.1.349
-    summary: What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and
-      Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues
-      Added Claude Platform, a built
-    source: Claude Code Releases
-    weight: 1
-    published_at: '2026-12-16T18:15:07+00:00'
-    dupe_count: 0
   - title: v2.1.353
     url: https://github.com/anthropics/claude-code/releases/tag/v2.1.353
     summary: 'What''s changed Skills from MCP servers are now generally available Added earlier_results
