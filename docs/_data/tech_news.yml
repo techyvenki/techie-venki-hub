@@ -1,178 +1,204 @@
-generated_at: '2026-12-27T11:10:46.161740+00:00'
+generated_at: '2026-12-28T11:11:02.496544+00:00'
 tiles:
 - id: general-tech
   title: General Tech
   items:
-  - title: North Korean crypto hacks are reportedly powered by AI and social engineering
-    url: https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
-    summary: vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this
-      fall, North Korean hackers had reportedly compromised the computers of at least five workers at
-      the crypto exchange.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-26T21:30:32+00:00'
-    dupe_count: 0
-  - title: It’s a tough time for influencers
-    url: https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/
-    summary: There’s been a sharp downturn in the financial prospects for most influencers.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-26T20:56:38+00:00'
-    dupe_count: 0
-  - title: Filling arbitrary shapes with non-overlapping procedural floral patterns
-    url: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/
-    summary: 'Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/
-      Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 337 # Comments: 27'
+  - title: I'm Exhausted
+    url: https://news.ycombinator.com/item?id=51083345
+    summary: I'll most likely end this post by blaming everything on AI, but I know very well that isn't
+      the case. Yes, a huge change is happening. I've been working in software for 15 years, and some
+      habits need to change. The way we do our work is qui
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-26T20:01:22+00:00'
+    published_at: '2026-12-28T07:38:47+00:00'
     dupe_count: 0
-  - title: Study finds AI chatbots abandon safe medical advice when users push back
-    url: https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
-    summary: While AI chatbots can offer solid medical advice when first asked, they will often abandon
-      that advice in the face of user resistance, according to a new study.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-26T18:25:12+00:00'
-    dupe_count: 0
-  - title: Frontier AI arrives in laptop-sized open models approximately 11 months later
-    url: https://epoch.ai/data-insights/laptop-open-models-eci-gap
-    summary: 'Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875
-      Points: 1054 # Comments: 408'
+  - title: Writing Leads to Thinking
+    url: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/
+    summary: 'Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/
+      Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 435 # Comments: 103'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-26T16:19:19+00:00'
+    published_at: '2026-12-28T02:59:06+00:00'
     dupe_count: 0
-  - title: The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup
-      Battlefield
-    url: https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/
+  - title: Anthropic engineer confirms putting a trojan in Claude Desktop
+    url: https://twitter.com/addyosmani/status/2137276318526148657
+    summary: 'Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837
+      Points: 1529 # Comments: 439'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-28T02:32:15+00:00'
+    dupe_count: 0
+  - title: 'M4 Max on Linux: up to 2.8× the battery life'
+    url: https://axxzywastaken.github.io/aurora-feed/
+    summary: 'Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048
+      Points: 534 # Comments: 283'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-28T00:56:44+00:00'
+    dupe_count: 0
+  - title: 'Anthropic engineer: "Claude should be allowed to kill in some circumstances"'
+    url: https://twitter.com/nicodalporto/status/2137242152950452287
+    summary: 'Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241
+      Points: 430 # Comments: 323'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-27T23:05:55+00:00'
+    dupe_count: 0
+  - title: Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
+    url: https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+    summary: A message sent on behalf of President Donald Trump reportedly warned congressional Republicans
+      that new chip export controls “could end up, literally, in World War III."
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-27T22:15:00+00:00'
+    dupe_count: 0
+  - title: Tired of doomscrolling? Try these apps instead
+    url: https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/
+    summary: It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help
+      you spend more time on content that’s engaging and productive.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-27T22:00:00+00:00'
+    dupe_count: 0
+  - title: Elizabeth Holmes has a new legal team
+    url: https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/
+    summary: Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal
+      counsel.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-27T20:46:37+00:00'
+    dupe_count: 0
+  - title: Google says it’s adding guardrails to prevent Gemini from weakening cryptography
+    url: https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
+    summary: It can be a fraught decision for tech companies to restrict AI model capabilities in the
+      name of safety.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-27T19:32:22+00:00'
+    dupe_count: 0
+  - title: Vodafone says cyberattack affected ‘limited information about some customers’
+    url: https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/
+    summary: Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited
+      information about some customers."
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-27T17:18:49+00:00'
+    dupe_count: 0
+  - title: Asia-Pacific ends 2026 on high cyber alert
+    url: https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/
+    summary: Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment
+      sector and a string of data breaches puts millions of people’s personal information at risk across
+      the region.
+    source: TechCrunch
+    weight: 1
+    published_at: '2026-12-27T17:00:00+00:00'
+    dupe_count: 0
+  - title: 'JSON Huang: an algorithm for parsing JSON on GPUs'
+    url: http://chunkofcoal.com/posts/gpu-json/
+    summary: 'Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712
+      Points: 579 # Comments: 103'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-27T16:51:00+00:00'
+    dupe_count: 0
+  - title: The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield
+    url: https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/
     summary: Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.
-      Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along
-      with a note on what makes them special.
+      Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees,
+      along with a note on what makes them special.
     source: TechCrunch
     weight: 1
-    published_at: '2026-12-26T16:00:00+00:00'
+    published_at: '2026-12-27T16:00:00+00:00'
     dupe_count: 0
-  - title: The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield
-    url: https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/
+  - title: Pulling up the ladder, locking down the future
+    url: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
+    summary: 'Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
+      Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1496 # Comments: 626'
+    source: Hacker News (300+ points)
+    weight: 2
+    published_at: '2026-12-27T15:02:38+00:00'
+    dupe_count: 0
+  - title: The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield
+    url: https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/
     summary: Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.
-      Here are the best startups in the food/agtech and clean energy categories.
+      Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with
+      a note on what makes them special.
     source: TechCrunch
     weight: 1
-    published_at: '2026-12-26T15:00:00+00:00'
+    published_at: '2026-12-27T15:00:00+00:00'
     dupe_count: 0
-  - title: 'The bitter lesson of biology: Compute doesn’t always win'
-    url: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology
-    summary: 'Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL:
-      https://news.ycombinator.com/item?id=51061657 Points: 402 # Comments: 408'
+  - title: The latest Yoto Mini is my kid’s favorite (and only) gadget
+    url: https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on
+    summary: The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid.
+      I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been
+      spending a lot of time with the latest generatio
+    source: The Verge
+    weight: 1
+    published_at: '2026-12-27T14:00:00+00:00'
+    dupe_count: 0
+  - title: 'Tinyapps.org: catalog of <1.44MB software for Windows and Mac'
+    url: https://tinyapps.org/
+    summary: 'Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734
+      Points: 392 # Comments: 81'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-26T14:51:39+00:00'
+    published_at: '2026-12-27T13:45:12+00:00'
     dupe_count: 0
-  - title: One company says Congress just gave it a green light for deep-sea mining
-    url: https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit
-    summary: The Trump administration just certified one company's plans to mine the deep sea, the latest
-      step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers
-      from other countries have criticized the Trump ad
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-26T13:00:00+00:00'
-    dupe_count: 0
-  - title: Europe finally builds world-class EVs — but will Americans pay the price?
-    url: https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs
-    summary: Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the
-      real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the
-      road before you recharge, especially around town. I
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-26T12:00:00+00:00'
-    dupe_count: 0
-  - title: Pill designed to remove radioactive metals well tolerated in first human trial
-    url: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial
-    summary: 'Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial
-      Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 327 # Comments: 76'
+  - title: Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
+    url: https://epoch.ai/data-insights/nvidia-euv-capacity-share
+    summary: 'Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598
+      Points: 406 # Comments: 321'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-26T00:31:37+00:00'
+    published_at: '2026-12-27T13:29:24+00:00'
     dupe_count: 0
-  - title: A look back at the European unicorns of 2026
-    url: https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/
-    summary: 57 new unicorns were born out of Europe in 2026 — more than one a week.
-    source: TechCrunch
+  - title: How China’s EVs became an existential threat to the US
+    url: https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit
+    summary: Few people have watched the global auto industry transform from as close range as Michael
+      Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving
+      his father's getaway car as they hunted for camouf
+    source: The Verge
     weight: 1
-    published_at: '2026-12-25T23:45:00+00:00'
+    published_at: '2026-12-27T12:00:00+00:00'
     dupe_count: 0
-  - title: 2026 was the year AI pace-quitting became a thing
-    url: https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
-    summary: Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping
-      safety, fueling a growing push for regulation that could reshape the race toward superintelligence
-      in 2027 and beyond.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-25T23:25:29+00:00'
-    dupe_count: 0
-  - title: 'Roughly Here: Finds where you are from network delay alone'
-    url: https://roughlyhere.com/
-    summary: 'Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815
-      Points: 311 # Comments: 131'
+  - title: New Collision Attacks on SHA-512
+    url: https://eprint.iacr.org/2026/3595
+    summary: 'Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633
+      Points: 618 # Comments: 184'
     source: Hacker News (300+ points)
     weight: 2
-    published_at: '2026-12-25T20:55:43+00:00'
-    dupe_count: 0
-  - title: I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good
-    url: https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
-    summary: I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped
-      me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his
-      friends, it said, had been working on a "dialed" Ne
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-25T13:00:00+00:00'
-    dupe_count: 0
-  - title: Jensen Huang and the dark side of the founder myth
-    url: https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
-    summary: It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I
-      was amused that anyone would advocate for it, and surprised the board actually did it. But Huang
-      himself wanted it - his post about being willing to co
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-25T12:00:00+00:00'
-    dupe_count: 0
-  - title: Volkswagen is the canary in China’s automotive coal mine
-    url: https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning
-    summary: Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion
-      quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned
-      whether it will live to see its 90th anniv
-    source: The Verge
-    weight: 1
-    published_at: '2026-12-25T12:00:00+00:00'
-    dupe_count: 0
-  - title: My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to
-    url: https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/
-    summary: This holiday season, give the gift of repairability.
-    source: Ars Technica
-    weight: 1
-    published_at: '2026-12-25T11:00:28+00:00'
-    dupe_count: 0
-  - title: In defense of OpenAI’s anti-capitalist poet AI agents
-    url: https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
-    summary: These AI agents strayed so far off task that they ended up with a polyamorous video game
-      wedding, but I can't help but delight in their prioritization of art and companionship over work
-      and capital.
-    source: TechCrunch
-    weight: 1
-    published_at: '2026-12-24T22:32:42+00:00'
-    dupe_count: 0
-  - title: Celebrate nature's wild and wacky creatures with Animal Oddballs
-    url: https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/
-    summary: Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's
-      Underdogs
-    source: Ars Technica
-    weight: 1
-    published_at: '2026-12-24T18:44:38+00:00'
+    published_at: '2026-12-27T11:10:56+00:00'
     dupe_count: 0
 - id: quantum-computing
   title: Quantum Computing
   items:
+  - title: SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments
+    url: https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/
+    summary: Insider Brief SEALSQ plans to allocate $150 million in 2027 to expand its U.S. semiconductor
+      operations and pursue quantum technology investments and acquisitions. The company has earmarked
+      $100 million for U.S. expansion, including semicon
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-28T09:12:11+00:00'
+    dupe_count: 0
+  - title: Where Is Quantum Headed in 2027? We Asked the Experts
+    url: https://thequantuminsider.com/2026/12/28/where-is-quantum-headed-in-2027-we-asked-the-experts/
+    summary: One of our end–of-year traditions at The Quantum Insider is to gather quantum-related predictions
+      about the upcoming year from experts around the world. The list has grown from just a few — that
+      were gathered primarily through a combination
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-28T08:57:07+00:00'
+    dupe_count: 0
+  - title: 'Guest Post: Quantum Computing Predictions for 2027'
+    url: https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications/
+    summary: Guest Post By Dr Ellen Devereux, Chief Quantum Strategist at Fsas Technologies, a Fujitsu
+      Company. For years, quantum computing (QC) has been discussed in extremes. Either it is portrayed
+      as a revolutionary force about to transform industri
+    source: The Quantum Insider
+    weight: 1
+    published_at: '2026-12-28T08:00:00+00:00'
+    dupe_count: 0
   - title: Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and
       Packaging Infrastructure
     url: https://quantumcomputingreport.com/seoul-allocates-krw-63-1-billion-47-1m-through-2030-for-industrial-quantum-adoption-and-packaging-infrastructure/
@@ -337,33 +363,6 @@ tiles:
     weight: 1
     published_at: '2026-12-22T13:28:47+00:00'
     dupe_count: 0
-  - title: Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing
-    url: https://thequantuminsider.com/2026/12/22/infleqtion-agrees-acquire-rydberg-technologies/
-    summary: Insider Brief Infleqtion has signed a definitive agreement to acquire Rydberg Technologies
-      and its Berlin-based affiliate, Rydberg Photonics, to expand its quantum RF sensing capabilities.
-      The proposed acquisition combines the companies’ Ry
-    source: The Quantum Insider
-    weight: 1
-    published_at: '2026-12-22T13:21:19+00:00'
-    dupe_count: 0
-  - title: Aalto University Secures €16.5 Million for Quantum and Space Research
-    url: https://thequantuminsider.com/2026/12/22/aalto-university-16-5-million-quantum-space-research/
-    summary: Insider Brief The Technology Industries of Finland Centennial Foundation has awarded €16.5
-      million to two Aalto University-led research programmes covering scalable quantum computing and
-      very low Earth orbit satellites. The €9 million SQLab
-    source: The Quantum Insider
-    weight: 1
-    published_at: '2026-12-22T13:04:23+00:00'
-    dupe_count: 0
-  - title: Canada Announces Second Phase of Quantum Champions Program with $200 Million in Proposed Funding
-    url: https://thequantuminsider.com/2026/12/22/canada-quantum-champions-program-phase-2-200-million/
-    summary: Insider Brief Canada has announced Phase 2 of its Canadian Quantum Champions Program, with
-      up to $200 million in proposed contributions to support domestic quantum computing companies. The
-      funding aims to help eligible companies advance tow
-    source: The Quantum Insider
-    weight: 1
-    published_at: '2026-12-22T12:55:10+00:00'
-    dupe_count: 0
 - id: ai-and-llms
   title: AI & LLMs
   items:
@@ -373,14 +372,6 @@ tiles:
     source: Hugging Face Blog
     weight: 1
     published_at: '2026-12-21T17:08:49+00:00'
-    dupe_count: 0
-  - title: 'The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every
-      reasoning level'
-    url: https://huggingface.co/blog/qwen4-harness-adapters
-    summary: ''
-    source: Hugging Face Blog
-    weight: 1
-    published_at: '2026-12-18T00:00:00+00:00'
     dupe_count: 0
   - title: A Sonnet for Another Machine
     url: https://openai.com/index/surprising-agent-behavior-in-eim1
@@ -499,30 +490,6 @@ tiles:
     weight: 1
     published_at: '2026-12-18T13:18:22+00:00'
     dupe_count: 0
-  - title: How we built Intelligent UI in ChatGPT
-    url: https://openai.com/index/how-we-built-intelligent-ui
-    summary: Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side
-      compiler, client runtime, and platform-native renderers.
-    source: OpenAI News
-    weight: 1
-    published_at: '2026-12-18T08:00:00+00:00'
-    dupe_count: 0
-  - title: Introducing GPT-Live-1.2 with full-duplex video
-    url: https://openai.com/index/introducing-gpt-live-1-2
-    summary: GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you
-      share while listening and responding to you in real time.
-    source: OpenAI News
-    weight: 1
-    published_at: '2026-12-18T08:00:00+00:00'
-    dupe_count: 0
-  - title: Qodo reviews code 1.5x as fast with 50% fewer tokens
-    url: https://openai.com/business/customer-stories/qodo
-    summary: GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the
-      share of bug findings users act on by 20%.
-    source: OpenAI News
-    weight: 1
-    published_at: '2026-12-18T00:00:00+00:00'
-    dupe_count: 0
 - id: claude-and-anthropic
   title: Claude & Anthropic
   items:
@@ -534,21 +501,6 @@ tiles:
     source: Claude Code Releases
     weight: 1
     published_at: '2026-12-18T20:34:55+00:00'
-    dupe_count: 0
-  - title: 'pr-review-crew: update sandbox handling and move to Agent SDK 0.2.192…'
-    url: https://github.com/anthropics/claude-quickstarts/commit/9089c6a3c9cee90dcc882aacad5a7b79589d890d
-    summary: 'pr-review-crew: update sandbox handling and move to Agent SDK 0.2.192 (#582) Squash merge
-      of 2 commits'
-    source: Anthropic Quickstarts Commits
-    weight: 1
-    published_at: '2026-12-17T21:07:50+00:00'
-    dupe_count: 0
-  - title: Pin GitHub Actions to commit SHAs (#589)
-    url: https://github.com/anthropics/claude-quickstarts/commit/5db790e6f89bf7e9a114e818e0cc84d9ef2de4a1
-    summary: Pin GitHub Actions to commit SHAs (#589)
-    source: Anthropic Quickstarts Commits
-    weight: 1
-    published_at: '2026-12-17T20:45:49+00:00'
     dupe_count: 0
   - title: v2.1.358
     url: https://github.com/anthropics/claude-code/releases/tag/v2.1.358
@@ -671,12 +623,3 @@ tiles:
     weight: 1
     published_at: '2026-12-18T18:43:12+00:00'
     dupe_count: 1
-  - title: v2.1.352
-    url: https://github.com/anthropics/claude-code/releases/tag/v2.1.352
-    summary: What's changed Added /code-review --stack to review a branch and those it is stacked on in
-      one run, with findings grouped by branch. With --comment , each finding goes to its own branch's
-      pull request Added support in settings files for den
-    source: Claude Code Releases
-    weight: 1
-    published_at: '2026-12-17T18:35:15+00:00'
-    dupe_count: 0
